@@ -35,7 +35,7 @@
   "apps.videofix.feature.3": "Elige una frecuencia constante de 24, 25, 30 o 60 FPS y procesa varios vídeos.",
   "apps.videofix.feature.4": "Elige la resolución, fija un tamaño máximo opcional o extrae el audio AAC como M4A.",
   "apps.audio-compressor.benefit": "Comprime, recorta y convierte audio",
-  "apps.audio-compressor.access": "Se incluye una exportación completada. La grabación y la reproducción son gratuitas. Las siguientes exportaciones y las herramientas Pro requieren una compra de por vida o un plan mensual con renovación automática. Las exportaciones fallidas o canceladas no consumen la prueba.",
+  "apps.audio-compressor.access": "Se incluye una exportación completada. La grabación y la reproducción son gratuitas. Las siguientes exportaciones y las herramientas Pro requieren una compra de por vida o un plan mensual o anual con renovación automática. Las exportaciones fallidas o canceladas no consumen la prueba.",
   "apps.audio-compressor.caveat": "La compresión de archivos cambia el tamaño del archivo codificado. Es distinta de la compresión del rango dinámico de una grabación.",
   "apps.audio-compressor.feature.0": "Comprime MP3, M4A, WAV, AAC y otros archivos de audio compatibles.",
   "apps.audio-compressor.feature.1": "Convierte audio, extrae el sonido de vídeos y corta fragmentos.",

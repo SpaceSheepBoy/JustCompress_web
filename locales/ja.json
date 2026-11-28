@@ -35,7 +35,7 @@
   "apps.videofix.feature.3": "24・25・30・60 FPSの固定フレームレートを選び、複数の動画を処理できます。",
   "apps.videofix.feature.4": "出力解像度や任意の最大ファイルサイズを指定し、AAC音声をM4Aとして抽出することもできます。",
   "apps.audio-compressor.benefit": "音声の圧縮・トリミング・形式変換",
-  "apps.audio-compressor.access": "書き出しは1回成功するまで無料で試せます。録音と再生は無料です。追加の書き出しやProツールには買い切り、または自動更新の月額プランが必要です。失敗やキャンセルは無料回数に含まれません。",
+  "apps.audio-compressor.access": "書き出しは1回成功するまで無料で試せます。録音と再生は無料です。追加の書き出しやProツールには買い切り、または自動更新の月額プランまたは年額プランが必要です。失敗やキャンセルは無料回数に含まれません。",
   "apps.audio-compressor.caveat": "ファイル圧縮は、エンコードされたファイルのサイズを変える処理です。録音の音量差を抑えるダイナミックレンジ圧縮とは異なります。",
   "apps.audio-compressor.feature.0": "MP3・M4A・WAV・AACなど、対応する音声ファイルを圧縮できます。",
   "apps.audio-compressor.feature.1": "音声形式の変換、動画からの音声抽出、クリップのカットができます。",

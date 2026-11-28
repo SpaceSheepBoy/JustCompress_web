@@ -79,7 +79,7 @@
         "Use pitch, tempo and metronome tools.",
         "Compress audio files and choose the output quality."
       ],
-      "access": "One successful export is included. Recording and playback are free. Further exports and Pro tools require Lifetime or an auto-renewing Monthly plan. Failed or cancelled exports do not use the allowance.",
+      "access": "One successful export is included. Recording and playback are free. Further exports and Pro tools require Lifetime Unlock or an active monthly or yearly subscription. Failed or cancelled exports do not use the allowance.",
       "caveat": "File compression changes encoded size. It is different from reducing the dynamic range of a recording.",
       "version": "1.1.8",
       "minimum_os": "17.0",

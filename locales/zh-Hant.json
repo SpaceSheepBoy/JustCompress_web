@@ -35,7 +35,7 @@
   "apps.videofix.feature.3": "選擇恆定的 24、25、30 或 60 FPS 幀率，並處理多個影片。",
   "apps.videofix.feature.4": "選擇輸出解析度、設定可選的檔案大小上限，或將 AAC 音訊提取為 M4A。",
   "apps.audio-compressor.benefit": "壓縮、裁剪和轉換音訊",
-  "apps.audio-compressor.access": "包含 1 次成功匯出。錄音和播放免費。後續匯出和 Pro 工具需要買斷或自動續訂的月繳方案。失敗或取消的匯出不消耗免費次數。",
+  "apps.audio-compressor.access": "包含 1 次成功匯出。錄音和播放免費。後續匯出和 Pro 工具需要買斷或自動續訂的月繳或年繳方案。失敗或取消的匯出不消耗免費次數。",
   "apps.audio-compressor.caveat": "檔案壓縮改變編碼後的檔案大小，與縮小錄音音量動態範圍的壓縮不同。",
   "apps.audio-compressor.feature.0": "壓縮 MP3、M4A、WAV、AAC 等支援的音訊檔案。",
   "apps.audio-compressor.feature.1": "轉換音訊格式、從影片提取聲音，以及剪下片段。",

@@ -35,7 +35,7 @@
   "apps.videofix.feature.3": "24, 25, 30, 60 FPS 중 고정 프레임률을 선택하고 여러 영상을 처리할 수 있습니다.",
   "apps.videofix.feature.4": "출력 해상도와 선택적인 최대 파일 크기를 설정하거나 AAC 오디오를 M4A로 추출할 수 있습니다.",
   "apps.audio-compressor.benefit": "오디오 압축, 자르기, 형식 변환",
-  "apps.audio-compressor.access": "성공한 내보내기 1회가 포함됩니다. 녹음과 재생은 무료입니다. 추가 내보내기와 Pro 도구에는 평생 이용권 또는 자동 갱신 월간 요금제가 필요합니다. 실패하거나 취소한 내보내기는 무료 횟수에 포함되지 않습니다.",
+  "apps.audio-compressor.access": "성공한 내보내기 1회가 포함됩니다. 녹음과 재생은 무료입니다. 추가 내보내기와 Pro 도구에는 평생 이용권 또는 자동 갱신되는 월간 또는 연간 구독이 필요합니다. 실패하거나 취소한 내보내기는 무료 횟수에 포함되지 않습니다.",
   "apps.audio-compressor.caveat": "파일 압축은 인코딩된 파일의 크기를 바꾸는 작업입니다. 녹음의 다이내믹 레인지를 줄이는 오디오 압축과는 다릅니다.",
   "apps.audio-compressor.feature.0": "MP3, M4A, WAV, AAC 등 지원되는 오디오 파일을 압축합니다.",
   "apps.audio-compressor.feature.1": "오디오 형식 변환, 동영상에서 소리 추출, 클립 자르기가 가능합니다.",
