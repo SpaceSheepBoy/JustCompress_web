@@ -36,11 +36,11 @@ def normalize_audio_mac_disclosure(s):
   text=para.get_text(' ',strip=True)
   if text.startswith('Audio Compressor is provided by Space Sheep Studio.'):
    para.string='Audio Compressor is provided by Space Sheep Studio and is available for iOS and native macOS through the same App Store listing. Audio and video processing happens locally; selected media and recordings are not uploaded to a developer server or a third-party AI service.'
-  elif text.startswith('The iOS and native macOS versions are being consolidated'):
-   para.string='The iOS and native macOS versions share one universal-purchase app record. The same approved Lifetime purchase or active Monthly subscription provides the corresponding Pro access on both platforms through the same Apple Account; use Restore Purchases when needed. Lifetime is a one-time purchase. Monthly renews automatically until cancelled in Apple Account settings. Apple processes payments. Local files and preferences do not transfer through Restore Purchases.'
+  elif text.startswith(('The iOS and native macOS versions are being consolidated', 'The iOS and native macOS versions share one universal-purchase app record')):
+   para.string='You can use Pro on iOS and Mac with the same Apple Account. Choose Restore Purchases to recover your Lifetime Unlock or an active monthly or yearly subscription. Lifetime Unlock is a one-time purchase. Subscriptions renew automatically until you cancel them in your Apple Account settings. Apple handles payment. Your audio files and preferences stay on each device.'
   elif text.startswith('Updated October 15, 2026.'):
    for node in para.find_all(string=True):
-    if 'Updated October 15, 2026.' in node:node.replace_with(str(node).replace('Updated October 15, 2026.','Updated October 26, 2026.'))
+    if 'Updated October 15, 2026.' in node:node.replace_with(str(node).replace('Updated October 15, 2026.','Updated November 28, 2026.'))
 
 for p in pages:
  if not p.resolve().is_relative_to(ROOT) or p.suffix!='.html':raise ValueError('Expected a site HTML path')
