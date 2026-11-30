@@ -15,11 +15,13 @@ DATE='2026-10-22'
 def ld(value):
  return '<script type="application/ld+json">'+json.dumps({'@context':'https://schema.org',**value},ensure_ascii=False).replace('</','<\\/')+'</script>'
 
-def cta(app):
+def cta(app, store_link=None):
  p=PRODUCTS[app]
  if app!='mac' and not (ROOT/'assets/brand/app-store-badges/en.svg').is_file():
   raise ValueError('Official English App Store badge asset is required before generating tutorial pages')
  url=p['url']+('?utm_source='+('justcaptions' if CAPTIONS else 'justcompress')+'&utm_medium=guide&utm_campaign=tutorial-library' if app!='mac' else '')
+ if store_link:
+  url=store_link
  label='Download for Mac <span aria-hidden="true">↗</span>' if app=='mac' else '<img src="/assets/brand/app-store-badges/en.svg" width="240" height="80" alt="Download on the App Store">'
  button_class='guide-button' if app=='mac' else 'guide-store-badge'
  # English tutorial output uses the shared official English badge asset.
@@ -71,10 +73,10 @@ for g in GUIDES:
  steps=('<section><h2>Follow these steps</h2><ol>'+''.join('<li>'+E(t)+'</li>' for t in g['steps'])+'</ol></section>') if g.get('steps') else ''
  shot=(f'<figure class="guide-store-shot"><img src="{E(PRODUCTS[g["app"]]["screenshots"][0])}" alt="{E(PRODUCTS[g["app"]]["name"])} official App Store screenshot" loading="lazy"><figcaption>Current App Store screenshot for {E(PRODUCTS[g["app"]]["name"])}. The video may show an earlier version.</figcaption></figure>') if not CAPTIONS and PRODUCTS[g['app']].get('screenshots') else ''
  body=f'''<header class="guide-heading"><p class="guide-eyebrow">{'MAC' if g['app']=='mac' else 'IPHONE'} GUIDE · UPDATED {E(updated)}</p><h1>{E(g['title'])}</h1><p class="guide-lede">{E(g['summary'])}</p></header>
-{cta(g['app']) if g['app'] != 'mac' else ''}
-<article class="guide-article">{video(g['video']) if g.get('video') else ''}{steps}{shot}{sections}{sources}<section class="guide-faq"><h2>Common questions</h2>{faqs}</section>{cta(g['app'])}<section><h2>Related guides and tools</h2><ul>{related}</ul><p><a href="/guides/">Browse all guides →</a></p></section></article>'''
+{cta(g['app'], g.get('store_link')) if g['app'] != 'mac' else ''}
+<article class="guide-article">{video(g['video']) if g.get('video') else ''}{steps}{shot}{sections}{sources}<section class="guide-faq"><h2>Common questions</h2>{faqs}</section>{cta(g['app'], g.get('store_link'))}<section><h2>Related guides and tools</h2><ul>{related}</ul><p><a href="/guides/">Browse all guides →</a></p></section></article>'''
  if g.get('layout'):
-  body=(ROOT/'scripts/guide-layouts'/g['layout']).read_text().replace('{{CTA}}',cta(g['app'])).replace('{{DATE}}',E(updated))
+  body=(ROOT/'scripts/guide-layouts'/g['layout']).read_text().replace('{{CTA}}',cta(g['app'], g.get('store_link'))).replace('{{DATE}}',E(updated))
  dest=ROOT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page(path,g['title'],g['summary'],body,schema))
 body=f'<header class="guide-heading"><p class="guide-eyebrow">REAL APP WALKTHROUGHS</p><h1>{"Video caption guides for Mac and iPhone" if CAPTIONS else "iPhone video, audio and photo guides"}</h1><p class="guide-lede">Watch the tutorial, follow the written steps and open the app for the task.</p></header>'
 if CAPTIONS:
