@@ -946,6 +946,94 @@
       "locales": [],
       "translation_date": "2026-11-28",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "hdr-video-white-title-looks-gray",
+      "slug": "guides/hdr-video-white-title-looks-gray",
+      "component": "article-hdr-video-white-title-looks-gray",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "pdf-watermark-client-review-copy",
+      "slug": "guides/pdf-watermark-client-review-copy",
+      "component": "article-pdf-watermark-client-review-copy",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "live-photo-to-still-jpeg-iphone",
+      "slug": "guides/live-photo-to-still-jpeg-iphone",
+      "component": "article-live-photo-to-still-jpeg-iphone",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compare-two-photos-side-by-side-iphone",
+      "slug": "guides/compare-two-photos-side-by-side-iphone",
+      "component": "article-compare-two-photos-side-by-side-iphone",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "convert-60-fps-to-30-fps-iphone",
+      "slug": "guides/convert-60-fps-to-30-fps-iphone",
+      "component": "article-convert-60-fps-to-30-fps-iphone",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "readable-captions-fewer-word-flashes",
+      "slug": "guides/readable-captions-fewer-word-flashes",
+      "component": "article-readable-captions-fewer-word-flashes",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "dark-selfie-window-behind-you",
+      "slug": "guides/dark-selfie-window-behind-you",
+      "component": "article-dark-selfie-window-behind-you",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "export-slow-practice-clip-iphone",
+      "slug": "guides/export-slow-practice-clip-iphone",
+      "component": "article-export-slow-practice-clip-iphone",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-portfolio-pdf-iphone",
+      "slug": "guides/compress-portfolio-pdf-iphone",
+      "component": "article-compress-portfolio-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "wall-print-240-vs-300-ppi",
+      "slug": "guides/wall-print-240-vs-300-ppi",
+      "component": "article-wall-print-240-vs-300-ppi",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "separate-iphone-app-block-schedules",
+      "slug": "guides/separate-iphone-app-block-schedules",
+      "component": "article-separate-iphone-app-block-schedules",
+      "locales": [],
+      "translation_date": "2026-11-30",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

@@ -13012,5 +13012,1193 @@
       "provenance": "Built-in imagegen, 2026-11-28. Original and full prompt retained in growth/output/seo-agent/2026-11-28/."
     },
     "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
+  },
+  {
+    "slug": "guides/hdr-video-white-title-looks-gray",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why White Titles Look Gray Over HDR Video",
+    "description": "See why white text can look gray against HDR highlights and how to test an SDR source copy before you add titles.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6812821310",
+    "direct": "White titles can look gray when an HDR video plays brighter highlights than the white used for the text. If your final video is SDR, test an SDR source copy before you add the titles.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check which part changes",
+        "body": "Pause where the title crosses a bright window, reflection, or lamp. If the picture stays vivid but the title loses its punch only during playback, check how the player combines the graphic and video."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original HDR clip. Pick one shot where the title problem is easy to see."
+      },
+      {
+        "id": "step-2",
+        "text": "In VideoFix, choose Convert HDR to SDR. Export that clip as an SDR copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Import the copy into an SDR project. Add the same title, export a short sample, and play it in the app or browser your audience will use."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why the same white can look different",
+        "body": "An HDR display can show highlights above the white level used for ordinary SDR graphics. The title can therefore look dim beside a strong highlight. A player may also change how it blends the video and the page around it. A single screenshot cannot show how every screen will display that blend."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the delivery goal in view",
+        "body": "Space Sheep Studio makes VideoFix: HDR Video Converter. It maps HDR footage to standard Rec.709 SDR and exports an H.264 MP4. It works on the video file. Add or revise the title in your editor."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I raise the title brightness?",
+        "body": "Check your delivery format first. For an SDR project, compare the SDR test export before changing the title color."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if delivery must stay HDR?",
+        "body": "Keep your HDR source and use an editor and viewer that let you verify graphics in HDR."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from developer.apple.com",
+        "url": "https://developer.apple.com/documentation/technotes/tn3145-hdr-video-metadata"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://bugs.webkit.org/show_bug.cgi?format=multiple&id=250813"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.11 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/hdr-video-white-title-looks-gray.webp",
+    "figureAlt": "A studio camera frames a yellow lamp and a matte white cue card.",
+    "figureCaption": "AI illustration of ordinary white beside a bright light source. It does not simulate HDR playback.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "hdr-video-white-title-looks-gray",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A studio camera frames a yellow lamp and a matte white cue card.",
+        "caption": "AI illustration of ordinary white beside a bright light source. It does not simulate HDR playback."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/hdr-video-white-title-looks-gray.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/pdf-watermark-client-review-copy",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Watermark a PDF Review Copy for Each Client",
+    "description": "Make separate PDF review copies from one master and check each recipient watermark before sharing on iPhone.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6769761016",
+    "direct": "Make each PDF from the same clean master. Give it a visible recipient watermark and open the finished attachment before you send it.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use a short review label",
+        "body": "Try a short team label such as Lake Studio Review Copy. Put only the information that needs to appear on the document. A short label is easier to read and leaves more room for the page content."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In PDF Watermark & Stamp, open the unmarked master from Files and enter the first recipient label."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose the placement and opacity. Preview a dense page and a sparse page, then export a new PDF."
+      },
+      {
+        "id": "step-3",
+        "text": "Give the new file a clear name. Return to the clean master and repeat for the next recipient. Open each attachment from its message draft to confirm the matching label."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the master easy to find",
+        "body": "Use a separate folder for exports. Include a short recipient code in each exported filename so you can tell the files apart before you open them. Check the watermark inside the PDF as well. A renamed file can still contain the wrong mark."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Know what the label does",
+        "body": "Space Sheep Studio makes PDF Watermark & Stamp. The app can add centered or repeated diagonal text and export a new PDF on iPhone. Process each recipient separately. A visible mark identifies a copy and can be removed by someone with suitable editing tools."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I stamp the same exported PDF again?",
+        "body": "Start with the master each time so an old recipient label cannot remain underneath the new one."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should I use an email address in the mark?",
+        "body": "Use a short label that identifies the expected recipient without exposing unnecessary details."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-9/batch-watermark-one-file-with-100-different-names-1252422"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-purpose-watermark-text/"
+      }
+    ],
+    "figure": "/assets/guides/pdf-watermark-client-review-copy.webp",
+    "figureAlt": "A clean graphic proof sits behind two parallel review copies marked Team A and Team B.",
+    "figureCaption": "AI illustration of two recipient labels applied to copies of the same master.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "pdf-watermark-client-review-copy",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A clean graphic proof sits behind two parallel review copies marked Team A and Team B.",
+        "caption": "AI illustration of two recipient labels applied to copies of the same master."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/pdf-watermark-client-review-copy.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/pdf-purpose-watermark-text/index.html"
+  },
+  {
+    "slug": "guides/live-photo-to-still-jpeg-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Save an iPhone Live Photo as a Still JPEG",
+    "description": "Export a still JPEG copy from an iPhone Live Photo and check that your original still keeps its motion.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6816526877",
+    "direct": "Export a separate JPEG still when you want to share one image from a Live Photo without sending its motion or sound.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the frame first",
+        "body": "If you want a different moment, select a new key photo in Apple Photos before exporting. Check the preview, especially if the subject moved or blinked. Some Apple portrait effects can change when you pick a new key frame."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In PhotoFix, select your Live Photo and choose an SDR photo export."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose to export a still rather than preserve Live Photo motion. Select JPEG as the output format."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the new copy and check the exported file. If you need a standalone attachment, save or share the JPEG itself. Open the original in Photos to check it still plays."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why save a separate file?",
+        "body": "Turning off playback is easy to confuse with delivering a still file. A JPEG gives the recipient a single image with no companion video or audio. It also makes it easier to send the same frame to several places without relying on each app’s share behavior."
+      },
+      {
+        "id": "detail-2",
+        "heading": "When a still is the right choice",
+        "body": "A form, print order or group message may need just one frame. If the movement is part of the story, keep the Live Photo or make a separate motion export. Space Sheep Studio makes PhotoFix: HDR to Normal Photos."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Will the JPEG still move in Photos?",
+        "body": "A standalone JPEG contains one still image."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Does choosing a still delete the original?",
+        "body": "PhotoFix saves a new file. You can keep the original Live Photo with the motion and sound."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/edit-live-photos-iphd8dbb3291/27/ios/27"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1kznsmd/how_to_remove_live_entirely_from_photos/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/live-photo-sdr-keep-motion/"
+      }
+    ],
+    "figure": "/assets/guides/live-photo-to-still-jpeg-iphone.webp",
+    "figureAlt": "A sharp print of a jumping dog sits on a desk next to a contact strip of its run-up and landing.",
+    "figureCaption": "AI illustration of selecting one moment from a short sequence.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "live-photo-to-still-jpeg-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A sharp print of a jumping dog sits on a desk next to a contact strip of its run-up and landing.",
+        "caption": "AI illustration of selecting one moment from a short sequence."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/live-photo-to-still-jpeg-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/live-photo-sdr-keep-motion/index.html"
+  },
+  {
+    "slug": "guides/compare-two-photos-side-by-side-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compare Two Photos Side by Side on iPhone",
+    "description": "Match the crop and scale of two iPhone photos in one side-by-side JPEG or PNG you can save and share with someone else.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6810266264",
+    "direct": "Put both photos in equal side-by-side cells and line up the detail you want to compare. Save the pair as one image if someone else needs to see it.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick one thing to compare",
+        "body": "For two photos of a ceramic sample, start by aligning its rim or handle at the same height. Leave a little room around the edges. If the photos were taken from different angles or under different light, mention that when you share the pair."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Combine Photos, select the two originals and choose a horizontal layout."
+      },
+      {
+        "id": "step-2",
+        "text": "Drag or zoom each image until the same feature is easy to see at a similar size. Keep the order clear so you can refer to the left and right photos."
+      },
+      {
+        "id": "step-3",
+        "text": "Export as JPEG or PNG. Open the saved image at the size your recipient will see and zoom to check the comparison area."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the original files for detail",
+        "body": "The combined file gives both views the same display space. It can still lose fine detail when the two originals are scaled down. If the decision depends on texture, sharpness or exact color, send the originals too. A photo taken under warmer light can change the apparent color of the same object."
+      },
+      {
+        "id": "detail-2",
+        "heading": "What the app exports",
+        "body": "Space Sheep Studio makes Combine Photos: Stitch & Grid. It combines selected photos into one image up to 3000 pixels wide, with separate framing for each photo. It does not synchronize zoom or measure differences in the source files."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I crop before I combine the photos?",
+        "body": "You can frame each photo in the layout. Keep the originals so you can change the crop later."
+      },
+      {
+        "id": "faq-2",
+        "heading": "When should I stack the photos?",
+        "body": "Stack them if two narrow cells would make the comparison area hard to see on a phone."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from apps.apple.com",
+        "url": "https://apps.apple.com/us/app/id6810266264"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ApplePhotos/comments/1xom9mg/compare_2_images_side_by_side_with_the_photos_app/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/mix-portrait-landscape-photos-without-cropping/"
+      }
+    ],
+    "figure": "/assets/guides/compare-two-photos-side-by-side-iphone.webp",
+    "figureAlt": "Two equal side-by-side photos show different ceramic mugs with their rims lined up at the same height.",
+    "figureCaption": "AI illustration of a matched-scale comparison crop.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compare-two-photos-side-by-side-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two equal side-by-side photos show different ceramic mugs with their rims lined up at the same height.",
+        "caption": "AI illustration of a matched-scale comparison crop."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compare-two-photos-side-by-side-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/mix-portrait-landscape-photos-without-cropping/index.html"
+  },
+  {
+    "slug": "guides/convert-60-fps-to-30-fps-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Convert 60 FPS Video to 30 FPS on iPhone",
+    "description": "Make a 30 FPS copy at normal speed. Check the size and motion before replacing or sharing your original video.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6769563339",
+    "direct": "To make a 30 FPS copy without slowing the action, change the export frame rate and leave playback speed at 1×.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Compare the same stretch of motion",
+        "body": "Choose a short sample with a quick pan, a moving pet, or someone crossing the frame. Watch it at normal speed after export. The action should finish at the same moment, even though 30 FPS records fewer frames each second."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the 60 FPS source in Phone Cleaner. Select its video compression or conversion tool."
+      },
+      {
+        "id": "step-2",
+        "text": "Set the output frame rate to 30 FPS and leave the playback speed unchanged. Choose MP4 with H.264 if the receiver asks for it."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a copy and compare the duration, audio sync, fast motion, and actual size with the original."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why the file might stay large",
+        "body": "Bitrate and duration do most of the work in setting file size. Frame rate can affect how efficiently the encoder handles movement, but choosing 30 FPS does not guarantee half the bytes. If you need to meet an upload limit, check the exported file and use the size or quality control separately."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Phone Cleaner: Photo & Video, made by Space Sheep Studio, offers separate controls for frame rate, format and size. It exports a new video so you can check the result before deciding what to keep."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I keep the 60 FPS original?",
+        "body": "Keep it if you might want smooth playback or a slow-motion edit later. The 30 FPS copy has fewer frames."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Why can the new file be bigger?",
+        "body": "A higher export bitrate or a less efficient codec can use more space even at 30 FPS. Compare actual file sizes."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from apps.apple.com",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/DataHoarder/comments/ckju99/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/video-speed-vs-frame-rate/"
+      }
+    ],
+    "figure": "/assets/guides/convert-60-fps-to-30-fps-iphone.webp",
+    "figureAlt": "A tennis player runs across a court while a nearby camera records the movement.",
+    "figureCaption": "AI illustration of a fast-moving subject that makes a useful frame-rate test.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "convert-60-fps-to-30-fps-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A tennis player runs across a court while a nearby camera records the movement.",
+        "caption": "AI illustration of a fast-moving subject that makes a useful frame-rate test."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/convert-60-fps-to-30-fps-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/video-speed-vs-frame-rate/index.html"
+  },
+  {
+    "slug": "guides/readable-captions-fewer-word-flashes",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Captions Move Too Fast? Keep the Phrase on Screen",
+    "description": "Choose readable captions for fast speech. Compare a clean phrase style with one-word animations in a muted preview.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6770354079",
+    "direct": "For fast speech, start with a style that keeps a short phrase visible long enough to read. Preview the busiest part with the sound off.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Try a full phrase first",
+        "body": "A heading, a place name or a number can vanish before a viewer even shifts their eyes to the caption. Give readers a short phrase they can scan together. Keep the part that carries the meaning visible, especially around pauses or a jump cut."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import one talking-head clip in Just Captions and generate its captions."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a clean subtitle style. Review the transcript and correct the words, then preview the fastest line with audio muted."
+      },
+      {
+        "id": "step-3",
+        "text": "If trying a word highlight or animation, compare the same line again. Export the style you can read without stopping."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What to check during a muted preview",
+        "body": "Read the text while also watching what the speaker does. If you miss the final word before the cut, prefer the steadier style. A word highlight can work when the surrounding phrase stays readable. Check your export on a phone at ordinary viewing size."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes Subtitle Maker: Just Captions. Both clean and animated styles are available. Some styles require Pro after any available trial."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I give up word highlights?",
+        "body": "Keep them when the whole caption stays readable and the highlight does not distract from the speaker."
+      },
+      {
+        "id": "faq-2",
+        "heading": "How much text should I show?",
+        "body": "Start with a short phrase that reads naturally in one glance. A longer line may need more time."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/TR/media-accessibility-reqs/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/deaf/comments/17wkofc/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/captions-bright-background-contrast/"
+      }
+    ],
+    "figure": "/assets/guides/readable-captions-fewer-word-flashes.webp",
+    "figureAlt": "A presenter stands beside a demonstration table with one short caption at the bottom of the shot.",
+    "figureCaption": "AI illustration of a short phrase kept visible under the speaker.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "readable-captions-fewer-word-flashes",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A presenter stands beside a demonstration table with one short caption at the bottom of the shot.",
+        "caption": "AI illustration of a short phrase kept visible under the speaker."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/readable-captions-fewer-word-flashes.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/captions-bright-background-contrast/index.html"
+  },
+  {
+    "slug": "guides/dark-selfie-window-behind-you",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Face Dark in a Selfie? Check the Window Behind You",
+    "description": "Change your angle when a bright window makes your selfie dark, then use a little screen fill to lift the remaining shadows.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6778131414",
+    "direct": "Turn toward the window or move it out of the frame. Use gentle screen fill if your face still needs light after you change position.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with the bigger light source",
+        "body": "A bright window behind you can push the camera to expose for the background, leaving your face dark. Face the window at a slight angle for softer light. If the daylight is harsh, use a sheer curtain or move away from direct sunlight."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Move so the window sits beside or in front of you rather than behind you."
+      },
+      {
+        "id": "step-2",
+        "text": "Open GlowPop and check the front-camera preview. Choose a neutral screen color and raise brightness a little if the shadow side still looks dark."
+      },
+      {
+        "id": "step-3",
+        "text": "Look at your cheeks and the background in the preview. Adjust the angle or screen brightness, then take the photo."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When the window must stay in the shot",
+        "body": "Move the phone until the window takes up less of the frame. A phone screen can help at close selfie distance. It has limited power beside direct daylight, so move the scene or wait for softer light if the face still looks too dark."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes GlowPop: Selfie Glow Camera. It lets you adjust screen light with the front-camera preview open."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Does white screen light fix every backlit selfie?",
+        "body": "It adds some light to a nearby face. Changing your position usually has a bigger effect next to a bright window."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should the screen be at full brightness?",
+        "body": "Start low and raise it only enough to lift shadows without distracting glare."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from impact.smhs.gwu.edu",
+        "url": "https://impact.smhs.gwu.edu/sites/g/files/zaskib836/files/2022-03/Video%20Selfies.pdf"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1w83gmw/how_to_fix_bad_lighting_in_selfies_iphone_17e/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/selfie-overhead-light-eye-shadows/"
+      }
+    ],
+    "figure": "/assets/guides/dark-selfie-window-behind-you.webp",
+    "figureAlt": "A woman holds up a phone with a window beside her and daylight falling across her face.",
+    "figureCaption": "AI illustration of a selfie angle that places the window beside the subject.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "dark-selfie-window-behind-you",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A woman holds up a phone with a window beside her and daylight falling across her face.",
+        "caption": "AI illustration of a selfie angle that places the window beside the subject."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/dark-selfie-window-behind-you.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/selfie-overhead-light-eye-shadows/index.html"
+  },
+  {
+    "slug": "guides/export-slow-practice-clip-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Save a Slower Practice Clip on iPhone",
+    "description": "Trim a hard passage and export a slower practice copy in the same key so you can replay it from Files.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6769563659",
+    "direct": "Trim the passage to a separate file and lower the tempo with pitch left alone. Save the result so you can replay the part without finding its timestamp every time.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Leave room to hear the rhythm",
+        "body": "Keep a beat before the difficult notes and a little room after them. A clip cut too close can remove the cue you need for your entrance. Start with one line or riff that you can practice in a few repetitions."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import an audio file you can access on the phone. Trim around the phrase and export that shorter copy."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the short file in the pitch and tempo tool. Lower tempo and leave pitch at its original setting."
+      },
+      {
+        "id": "step-3",
+        "text": "Export the practice clip. Play it from Files or your audio player and check that the first and last notes are intact."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Build back up to the original speed",
+        "body": "Keep the original and label the practice copy by section and speed. Try a modest slowdown first so note attacks remain clear. If a very slow version sounds smeared, use a slightly faster one and practice a shorter phrase. A saved clip is easy to restart, while loop playback depends on the player you use."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes Audio Compressor MP3 Converter. Its trimming and tempo tools let you make the two exports from a local file."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I play the practice clip at the original tempo?",
+        "body": "The saved file plays at the tempo you exported. Keep the original or export a faster copy when you are ready."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Can I import a song that is only in a streaming app?",
+        "body": "Use an audio file you can open in Files or otherwise access for editing. A protected stream may not be available to import."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from apps.apple.com",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/Guitar/comments/sp7ks9/question_how_to_loop_a_section_of_a_song_for/"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pitch-vs-tempo-music-practice/"
+      }
+    ],
+    "figure": "/assets/guides/export-slow-practice-clip-iphone.webp",
+    "figureAlt": "A guitar, a pencil and an open music notebook sit beside a phone on a rehearsal table.",
+    "figureCaption": "AI illustration of a short passage set aside for focused practice.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "export-slow-practice-clip-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A guitar, a pencil and an open music notebook sit beside a phone on a rehearsal table.",
+        "caption": "AI illustration of a short passage set aside for focused practice."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/export-slow-practice-clip-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/pitch-vs-tempo-music-practice/index.html"
+  },
+  {
+    "slug": "guides/compress-portfolio-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a Portfolio PDF Without Losing the Details",
+    "description": "Shrink a portfolio PDF for an application and check its drawings, labels and photos before you submit it.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6769762323",
+    "direct": "Compress a copy of the portfolio, then check the smallest labels and thinnest drawing lines against the original before you submit.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose three pages for your first check",
+        "body": "Pick one detailed plan, one page with small captions, and one photo with fine textures. They reveal different problems. A full-page view can hide thin lines disappearing or photos becoming blocky."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Read the exact size limit from the application before you start. Keep the full-quality PDF."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the portfolio in PDF Compressor, compress it and save a separate copy. Check the actual file size in Files."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the three check pages alongside the original. Zoom in on the plan and labels, then judge photos at the size the reviewer will see."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When compression goes too far",
+        "body": "If the reduced copy meets the limit but makes the work hard to read, use a lighter setting if available. If the file remains too large, return to the source layout. Export suitable image sizes or create a shorter selection if the application permits it. Compress the fresh export rather than repeatedly recompressing the same file."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes PDF Compressor: Sign & Merge. It saves a compressed copy so you can keep the original ready for print or an interview."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I guarantee a particular size?",
+        "body": "Check the saved file against the portal limit. Compression results depend on what is already inside the PDF."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Which pages should I check first?",
+        "body": "Start with your most detailed drawing, then check a page with small labels and a page with a large photo."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/en/pdf/acrobat_reference.pdf"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/architecture/comments/1c59aah/"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/compress-scanned-pdf-readable/"
+      }
+    ],
+    "figure": "/assets/guides/compress-portfolio-pdf-iphone.webp",
+    "figureAlt": "An architecture portfolio is open to a floor plan and a large building photograph.",
+    "figureCaption": "AI illustration of a mixed-content portfolio with fine drawings and large photos.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compress-portfolio-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An architecture portfolio is open to a floor plan and a large building photograph.",
+        "caption": "AI illustration of a mixed-content portfolio with fine drawings and large photos."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-portfolio-pdf-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/wall-print-240-vs-300-ppi",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Is 240 PPI Enough for a Wall Print?",
+    "description": "Check the effective PPI at your chosen wall-print size. Compare a native-pixel copy with a resampled file only if needed.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6822865782",
+    "direct": "A 240 PPI file can work for a wall print. Check the density after cropping and ask the lab whether its 300 PPI setting is a requirement or a suggestion.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Do the arithmetic at the chosen size",
+        "body": "For a 24 × 16 inch print, 5,760 × 3,840 cropped pixels give 240 PPI. The same size at 300 PPI needs 7,200 × 4,800 pixels. Extra pixels made by resampling do not create detail that the camera missed."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Enter the lab’s print dimensions and its requested density in DPI: Photo Print Prep."
+      },
+      {
+        "id": "step-2",
+        "text": "Confirm the final crop. Use the pixel check to decide whether to keep the pixels at a lower density or resample for a strict delivery specification."
+      },
+      {
+        "id": "step-3",
+        "text": "Read the exported pixels and print size in the report. If possible, make a proof and judge it from the distance where the print will hang."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When to keep the native pixels",
+        "body": "If the lab accepts 240 PPI and the original looks sharp, keep the native pixels for the first proof. If it requires a 300 PPI file at the same size, resample once from the original. A smaller print is another option when details need to hold up under close viewing."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes DPI: Photo Print Prep. Its export report shows the actual result so you can check the file before uploading it to a lab."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Does changing the DPI field give me more detail?",
+        "body": "Changing the field can change how a program interprets the print size. The original pixel count stays the same until you resample."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What should I look for in a proof?",
+        "body": "Look at fine textures and edges from the expected viewing distance, then check whether the actual print size matches your order."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/printed-image-resolution.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/photoshop/comments/m54ce4/"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/8x10-print-crop-effective-ppi/"
+      }
+    ],
+    "figure": "/assets/guides/wall-print-240-vs-300-ppi.webp",
+    "figureAlt": "A framed wall photograph hangs beside a side table with a small proof print.",
+    "figureCaption": "AI illustration of judging a large print at its intended viewing distance.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "wall-print-240-vs-300-ppi",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A framed wall photograph hangs beside a side table with a small proof print.",
+        "caption": "AI illustration of judging a large print at its intended viewing distance."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/wall-print-240-vs-300-ppi.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/8x10-print-crop-effective-ppi/index.html"
+  },
+  {
+    "slug": "guides/separate-iphone-app-block-schedules",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Set Separate iPhone App Blocks for Work and Bedtime",
+    "description": "Use two scheduled app blocks with different app selections. Check that needed apps stay available in each time window.",
+    "reviewed": "2026-11-30",
+    "published": "2026-11-30",
+    "appId": "6758529772",
+    "direct": "Create a separate rule for each time window and choose its apps independently. For example, block social apps during work and games before bed.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Write down two different sets",
+        "body": "List the hours and selected apps for each rule. Keep any app you need during that period off the list. The first time you try the setup, leave a clear gap between the two rules so each one is easy to test."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Dying Soon, allow Screen Time access when prompted. Create a scheduled rule for your work hours and select the social apps you want to block."
+      },
+      {
+        "id": "step-2",
+        "text": "If you use Pro, add a second rule for bedtime. Select the apps that tend to keep you up and set the days and times for that rule."
+      },
+      {
+        "id": "step-3",
+        "text": "During each active window, try an app on that rule’s list and an app you need to keep available. Make changes to the rule that covers that window."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check what happens between rules",
+        "body": "At the end of the first window, check that the app is available again before the second starts. This helps distinguish a mistake in the selected times from a second rule or Apple Screen Time restriction. If the two periods must overlap, check the result on your phone before relying on the setup."
+      },
+      {
+        "id": "detail-2",
+        "heading": "About the app",
+        "body": "Space Sheep Studio makes Dying Soon: Screen Time Limit. One scheduled rule is included. Use Pro if you need several recurring rules with distinct app selections."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I test the idea with one rule?",
+        "body": "Yes. Start with the schedule that matters most. Dying Soon includes one scheduled rule and offers multiple rules with Pro."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should both schedules use the same app list?",
+        "body": "Choose the apps you want unavailable in each period. The work list and the bedtime list can serve different needs."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from apps.apple.com",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/IPhoneApps/comments/1t0s4c0/unhook_an_iphone_app_blocker_with_schedules/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/block-apps-at-bedtime-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/separate-iphone-app-block-schedules.webp",
+    "figureAlt": "A desk scene sits beside a nightstand scene to show two routines for the same phone.",
+    "figureCaption": "AI illustration of two time windows with different reasons for blocking apps.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "separate-iphone-app-block-schedules",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A desk scene sits beside a nightstand scene to show two routines for the same phone.",
+        "caption": "AI illustration of two time windows with different reasons for blocking apps."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/separate-iphone-app-block-schedules.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
+    },
+    "discoveryBacklink": "guides/block-apps-at-bedtime-iphone/index.html"
   }
 ]
