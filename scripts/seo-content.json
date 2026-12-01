@@ -14200,5 +14200,1193 @@
       "provenance": "Built-in imagegen, 2026-11-30. Original and full prompt retained in growth/output/seo-agent/2026-11-30/."
     },
     "discoveryBacklink": "guides/block-apps-at-bedtime-iphone/index.html"
+  },
+  {
+    "slug": "guides/merge-pdfs-different-page-sizes-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Are My Merged PDF Pages Different Sizes?",
+    "description": "Merge PDFs on iPhone and check whether different page sizes come from the originals. Find out when a mixed-size PDF needs a new print copy.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6769762323",
+    "direct": "Merging PDFs joins their pages. A small receipt can still be smaller than a full-size form in the merged file.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the originals",
+        "body": "Open both source PDFs and check the same pages in each. A viewer can fit both pages to the screen, even when their paper dimensions differ."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original PDFs in Files. Name them in the order you want them to appear."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Merge in PDF Compressor: Sign & Merge, an iPhone app from Space Sheep Studio. Choose the files, review their order and save the combined PDF as a new file."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the exported file. Check the first and last pages of each source at a readable zoom. Make sure no totals, signatures or margins are cut off."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Screen size and paper size",
+        "body": "Fit to width changes the zoom for each page. A narrow receipt can therefore fill the same screen width as a letter-size form. A viewer that reports page dimensions can tell you whether the pages really have different sizes."
+      },
+      {
+        "id": "detail-2",
+        "heading": "When the recipient needs one paper size",
+        "body": "Many recipients only need one readable attachment. If a form or print service specifies a uniform size, prepare a separate print copy in a tool that can set page size. Preview each page for clipping before you send it."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Does merging scale every page?",
+        "body": "Page order and page size are separate. Check the completed file if the recipient has a size requirement."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should I zoom in before sharing?",
+        "body": "Zoom changes your view. It does not change the PDF you send."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from developer.apple.com",
+        "url": "https://developer.apple.com/documentation/pdfkit/pdfdocument/insert%28_%3Aat%3A%29"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-9/pdfs-importing-as-different-sizes-when-combining-into-one-pdf-file-1290853"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/merge-pdf-section-order/"
+      }
+    ],
+    "figure": "/assets/guides/merge-pdfs-different-page-sizes-iphone.webp",
+    "figureAlt": "A narrow receipt and a full-size form on the same desk.",
+    "figureCaption": "Illustration of two source pages at different physical sizes.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "merge-pdfs-different-page-sizes-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A narrow receipt and a full-size form on the same desk.",
+        "caption": "Illustration of two source pages at different physical sizes."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/merge-pdfs-different-page-sizes-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/merge-pdf-section-order/index.html"
+  },
+  {
+    "slug": "guides/trim-voice-memo-keep-original-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Trim an iPhone Voice Memo and Keep the Original",
+    "description": "Save a separate copy before trimming a Voice Memo. Use iPhone audio trimming to remove unwanted ends while keeping the complete source recording.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6769563659",
+    "direct": "Keep the complete Voice Memo in Voice Memos. Share a copy to Files, then trim that copy and export it with a new name.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Leave a little room",
+        "body": "Start the cut just before the first word or sound you want. End it just after the last sound has faded."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Voice Memos, open the recording’s sharing options and save a copy to Files. Play the copy before editing."
+      },
+      {
+        "id": "step-2",
+        "text": "Import the copy into the trim tool in Audio Compressor MP3 Converter, an iPhone app from Space Sheep Studio. Move the start and end handles around the section you want."
+      },
+      {
+        "id": "step-3",
+        "text": "Listen to both cut points. Save with a suffix such as short or excerpt. Play the saved clip and confirm the full recording still opens separately."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the cut with headphones",
+        "body": "Listen for the start of the first word and the end of the last word. Leave a short pause if the cut sounds abrupt. Trim only the parts you can afford to lose from the excerpt."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the source for later edits",
+        "body": "If the shorter file misses something important, go back to the full recording and create a new excerpt. If the full recording has already been overwritten, check for another copy before making more changes."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Will exporting a new clip remove the original?",
+        "body": "Keep the Voice Memo and give the export a different file name. Both copies should then be available."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Can trimming restore what I deleted earlier?",
+        "body": "Trimming can only use audio that still exists in the file you import."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/edit-or-delete-a-recording-iphc9bdaee8a/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1bzsv9p"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/trim-audio-30-second-ringtone-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/trim-voice-memo-keep-original-iphone.webp",
+    "figureAlt": "A small field recorder, wired headphones and a notebook beside an open window.",
+    "figureCaption": "Illustration of a recording setup where the full take and a shorter excerpt both have a use.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "trim-voice-memo-keep-original-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A small field recorder, wired headphones and a notebook beside an open window.",
+        "caption": "Illustration of a recording setup where the full take and a shorter excerpt both have a use."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/trim-voice-memo-keep-original-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/trim-audio-30-second-ringtone-iphone/index.html"
+  },
+  {
+    "slug": "guides/iphone-video-loop-gif-or-mp4-sound",
+    "tag": "PRACTICAL GUIDE",
+    "title": "GIF or MP4 for a Looping iPhone Clip?",
+    "description": "Choose a GIF for a silent loop or MP4 for a clip that needs sound. Check how the receiving app plays the file before you share it.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6769563339",
+    "direct": "Choose GIF for a silent loop. Choose MP4 if your clip needs sound, and check whether the receiving app repeats videos.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with what the viewer needs",
+        "body": "If the joke or demonstration depends on hearing a bell, voice or beat, send the video. If the movement alone tells the story, a GIF can be a good fit."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original clip and open a copy in Phone Cleaner: Photo & Video, an iPhone app from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "For a silent loop, choose GIF. Keep the clip to 15 seconds or less and preview the transition from the end back to the start. GIF export requires Pro."
+      },
+      {
+        "id": "step-3",
+        "text": "If sound matters, export as MP4 with H.264. Send a test to yourself in the destination app and play it with sound enabled. Watch what happens at the end."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why the Photos preview can mislead",
+        "body": "A playback app can repeat a video automatically. Once you send that file, the other app chooses whether it repeats, auto-plays or waits for a tap."
+      },
+      {
+        "id": "detail-2",
+        "heading": "If the destination plays the clip once",
+        "body": "Send the MP4 when the sound matters. Tell the viewer to replay it if needed. If looping is essential, test a destination with a video repeat control."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can a GIF carry an audio track?",
+        "body": "The GIF format stores images and animation timing. It has no audio track."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will an MP4 repeat in Messages?",
+        "body": "Repeat behavior belongs to the player. Test the exact conversation or destination where you plan to share it."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/Graphics/GIF/spec-gif89a.txt"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ios/comments/1ihucjl"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/make-video-gif-smaller-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-video-loop-gif-or-mp4-sound.webp",
+    "figureAlt": "A tabletop service bell next to a hand filmed in the act of ringing it.",
+    "figureCaption": "Illustration of a clip where the sound of the bell can be part of the point.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-video-loop-gif-or-mp4-sound",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A tabletop service bell next to a hand filmed in the act of ringing it.",
+        "caption": "Illustration of a clip where the sound of the bell can be part of the point."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-video-loop-gif-or-mp4-sound.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/make-video-gif-smaller-iphone/index.html"
+  },
+  {
+    "slug": "guides/combine-receipt-screenshots-one-upload-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Combine Receipt Screenshots Into One Image",
+    "description": "Use a vertical layout to combine receipt screenshots on iPhone. Check the merchant, line items and total before you attach the exported image to a form.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6810266264",
+    "direct": "Stack the screenshots in reading order and export one image. Check that the merchant, line items and total are all legible in the exported file.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Read the upload rules first",
+        "body": "Check whether the form accepts JPEG or PNG and whether it lists a file size limit. If it asks for the original receipt or a PDF, follow that requirement."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the receipt screenshots in order. Include all the parts the reviewer needs, from the merchant at the top to the total at the bottom."
+      },
+      {
+        "id": "step-2",
+        "text": "Select the screenshots in Combine Photos: Stitch & Grid, an iPhone app from Space Sheep Studio. Use a vertical layout and check each seam for missing lines."
+      },
+      {
+        "id": "step-3",
+        "text": "Save as JPEG or PNG as the form allows. Open the saved file and zoom in on the smallest receipt numbers before you attach it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep one copy of each line",
+        "body": "A little overlap helps you see where two screenshots meet. Remove repeated lines only after you confirm they are duplicated. Keep the date, currency and total visible."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the file outside the editor",
+        "body": "The canvas preview can look clearer than the receiving form’s thumbnail. Open the export at a useful zoom. If the receipt is still hard to read, check whether you can upload the original PDF or use a different approved attachment option."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Do I need to use PNG?",
+        "body": "Use either format the form accepts. PNG can help keep sharp screenshot text. Check the file size before uploading."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should I delete the source screenshots?",
+        "body": "Keep them or the original receipt until the claim is settled."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/TR/PNG/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/WebApps/comments/1m159vq/i_built_a_simple_free_tool_to_merge_multiple/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/remove-repeated-seams-screenshot-stitch/"
+      }
+    ],
+    "figure": "/assets/guides/combine-receipt-screenshots-one-upload-iphone.webp",
+    "figureAlt": "Illustrated receipt fragments lined up vertically with the total near the bottom.",
+    "figureCaption": "Illustration of the order to check before uploading a long receipt.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "combine-receipt-screenshots-one-upload-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Illustrated receipt fragments lined up vertically with the total near the bottom.",
+        "caption": "Illustration of the order to check before uploading a long receipt."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-receipt-screenshots-one-upload-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/remove-repeated-seams-screenshot-stitch/index.html"
+  },
+  {
+    "slug": "guides/add-speaker-labels-auto-captions-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Add Speaker Labels to Auto Captions on iPhone",
+    "description": "Add short speaker labels where the picture cannot tell viewers who is talking. Check handoffs with sound off before you export the captioned video.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6770354079",
+    "direct": "Add a short name or role to a caption when the picture leaves it unclear who is talking.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Label the unclear handoffs",
+        "body": "Use one label consistently for each person. A role such as Host or Guest is useful when the name is unknown or does not matter to the viewer."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Generate captions in Subtitle Maker: Just Captions, an iPhone app from Space Sheep Studio. Listen for changes of speaker."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the caption text at an unclear handoff. Type the correct name or role before the spoken words. Check it against the audio."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the edited video with the sound off. Check whether you can follow who asks and who answers. If a cue is crowded, try a shorter label and preview the timing again."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Start with off-camera speech",
+        "body": "For a cutaway to a product, the next caption may look like it belongs to whoever last appeared. Label the first line when a different person begins speaking. Keep the same label if that person speaks again."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Do a final sound-off review",
+        "body": "Review the full exported clip, especially fast exchanges and shots where both people are visible. A name helps when mouth movements are hard to see. Space Sheep Studio’s app lets you edit the caption words before export."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Will the app label the speakers by itself?",
+        "body": "This workflow adds labels manually after transcription. Check each label against the audio."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Is a different text color enough?",
+        "body": "Use a readable name or role when the speaker is unclear. Color alone may be hard to distinguish."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/WAI/WCAG3/informative/images-and-media/captions/speakers-identified-in-captions/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-729/how-do-i-get-the-captions-to-indicate-who-is-speaking-when-i-have-multiple-speakers-1419655"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/fix-caption-names-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/add-speaker-labels-auto-captions-iphone.webp",
+    "figureAlt": "Two interview guests sit at a table while the host stays off camera.",
+    "figureCaption": "Illustration of an interview shot where captions may need to identify an off-camera voice.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "add-speaker-labels-auto-captions-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two interview guests sit at a table while the host stays off camera.",
+        "caption": "Illustration of an interview shot where captions may need to identify an off-camera voice."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/add-speaker-labels-auto-captions-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/fix-caption-names-iphone/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-reel-preview-vs-post",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Does My HDR Reel Change After Posting?",
+    "description": "Check the posted Reel separately from the upload preview. A short Rec.709 SDR export helps you test whether the HDR delivery path changes playback.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6812821310",
+    "direct": "Compare the posted Reel with a short SDR test. The upload preview shows your local clip, while the published video goes through the platform’s processing.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Change one thing at a time",
+        "body": "Use the same clip, app and account for both checks. A short shot with bright windows, skin tones or white fabric makes differences easy to spot."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original HDR file. Pick a short representative clip that you can use in a test you are comfortable sharing."
+      },
+      {
+        "id": "step-2",
+        "text": "In VideoFix: HDR Video Converter, an iPhone app from Space Sheep Studio, choose Convert HDR to SDR. Save the Rec.709 H.264 MP4 copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Check both test posts on the same display and app. Then check the version you plan to use on another device at a similar brightness."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What the result tells you",
+        "body": "If the SDR post is closer to its source, SDR is a practical delivery choice for that audience. If both posts change, check the exported files locally first. The comparison cannot identify the platform’s exact processing step."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the HDR master",
+        "body": "Deliver the SDR copy when consistent playback matters more than HDR brightness. Keep the HDR master if you want to edit or deliver in HDR later."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Does the HDR badge in the preview verify the published file?",
+        "body": "It shows how the upload screen treats the input. Check the actual post separately."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will every display show the SDR copy identically?",
+        "body": "Display settings and viewing conditions can still change its appearance."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/102241"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/colorists/comments/1uqrv6b/hdrdolby_vision_reel_upload_bug_washed_out_colors/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.11 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-reel-preview-vs-post.webp",
+    "figureAlt": "A smartphone on a small tripod filming someone next to a bright cafe window.",
+    "figureCaption": "Illustration of a source shot with bright windows and shaded details for a playback test.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-hdr-reel-preview-vs-post",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A smartphone on a small tripod filming someone next to a bright cafe window.",
+        "caption": "Illustration of a source shot with bright windows and shaded details for a playback test."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-reel-preview-vs-post.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/photo-canvas-wrap-print-safe-area",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Keep Faces on the Front of a Canvas Wrap",
+    "description": "Use the lab’s face and wrap measurements when preparing a canvas print. Verify the crop, then check which parts will fold around the frame.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6822865782",
+    "direct": "Keep faces and other important details inside the front-face area in the lab’s preview. Part of the image may wrap around the sides.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Ask for the file dimensions",
+        "body": "Check whether the lab wants a file for the front face alone or one with extra image for the wrap. Use the lab’s template if it provides one."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Get the required width, height and pixel count from the lab. Open a copy of the photo in DPI: Photo Print Prep, an iPhone app from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Set the size the lab asks for and check the crop. Choose a version with enough empty space around the subject if the image itself must wrap."
+      },
+      {
+        "id": "step-3",
+        "text": "Upload the export to the lab’s preview and find the fold lines. Check important details at all four edges. If something crosses a fold, adjust the crop or choose another edge style offered by the lab."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What a larger file can and cannot do",
+        "body": "Extra pixels can help meet a size requirement. They do not create extra space beyond the original frame. If the subject already touches an edge, use a less cropped original or ask for an edge that does not use the photograph."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the order preview",
+        "body": "The print lab’s preview shows the front area and edges for the product you chose. Check it again after changing the canvas depth or edge style."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Is the front size always the file size?",
+        "body": "It depends on the lab and wrap style. Use the dimensions for the product you are ordering."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Can I use a solid-color edge?",
+        "body": "Some labs offer a separate edge color. Check their preview to see whether it keeps more of the photograph on the front."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.bayphoto.com",
+        "url": "https://support.bayphoto.com/hc/en-us/articles/40415262992659-Bay-ROES-Tips-FAQ"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/photography/comments/1crhudj"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/same-photo-multiple-print-sizes/"
+      }
+    ],
+    "figure": "/assets/guides/photo-canvas-wrap-print-safe-area.webp",
+    "figureAlt": "A wrapped landscape canvas with the photograph continuing onto the visible side edge.",
+    "figureCaption": "Illustration of a canvas face and side. Use your lab’s preview for exact fold positions.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "photo-canvas-wrap-print-safe-area",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A wrapped landscape canvas with the photograph continuing onto the visible side edge.",
+        "caption": "Illustration of a canvas face and side. Use your lab’s preview for exact fold positions."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photo-canvas-wrap-print-safe-area.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/same-photo-multiple-print-sizes/index.html"
+  },
+  {
+    "slug": "guides/renamed-heic-jpg-still-wont-open",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Renamed HEIC to JPG and It Still Will Not Open?",
+    "description": "Changing HEIC to JPG in the file name leaves the original image format intact. Export a real JPEG and test the saved copy before sharing.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6816526877",
+    "direct": "Changing the name from .heic to .jpg leaves the image data in HEIC. Export the original as a JPEG to change the format.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start from the original",
+        "body": "Use the version that still opens in Photos. If all you have is the renamed copy, restore its original extension and check whether it opens."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original file. Open the photo in PhotoFix: HDR to Normal Photos, an iPhone app from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Use HEIC to JPEG and export a copy. Give it a distinct name so you can pick the converted file later."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the exported copy and check its format in a viewer that reports the file type. Use the export in the upload or sharing app."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "A name is only a hint",
+        "body": "An extension tells an app what format it might find. A service can read the file itself and reject a mislabeled image even when the name ends in .jpg."
+      },
+      {
+        "id": "detail-2",
+        "heading": "If the site still rejects the JPEG",
+        "body": "Check the site’s file size and pixel limits. Confirm that you selected the export. If the original does not open anywhere, find another copy before trying the conversion again."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Are .jpg and .jpeg different formats?",
+        "body": "Both usually name JPEG files. Switching between those extensions does not re-encode the image."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should I delete the HEIC file afterward?",
+        "body": "Keep it if you may want to edit or export another version later."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/116944"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/PowerShell/comments/1wnwnez/batchconverting_iphone_heic_photos_to_jpg_with/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/batch-convert-heic-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/renamed-heic-jpg-still-wont-open.webp",
+    "figureAlt": "A photographic print next to two distinct index cards marked HEIC and JPEG.",
+    "figureCaption": "Illustration of the source and export. The file format depends on the image data.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "renamed-heic-jpg-still-wont-open",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A photographic print next to two distinct index cards marked HEIC and JPEG.",
+        "caption": "Illustration of the source and export. The file format depends on the image data."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/renamed-heic-jpg-still-wont-open.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/batch-convert-heic-to-jpeg-iphone/index.html"
+  },
+  {
+    "slug": "guides/pdf-watermark-dark-mode-check",
+    "tag": "PRACTICAL GUIDE",
+    "title": "PDF Watermark Covers Text in Dark Mode?",
+    "description": "Check whether your PDF reader changes page colors. Test a new watermark color or opacity while keeping the document text readable.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6769761016",
+    "direct": "Open the same PDF with normal page colors first. If the text becomes readable again, check the PDF reader’s color settings before you change the document.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Test one page in two views",
+        "body": "Use the same page and zoom. Turn the reader’s custom page colors off and on. Check the marked area and the smallest document text in each view."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the clean PDF. In PDF Watermark & Stamp, an iPhone app from Space Sheep Studio, open the clean file and enter the watermark text."
+      },
+      {
+        "id": "step-2",
+        "text": "Try a different color or lower opacity. Preview the most crowded page. Keep the mark readable without covering important text."
+      },
+      {
+        "id": "step-3",
+        "text": "Save a separate copy. Open it in normal view and, if possible, with the color setting the reader uses. Check both the mark and the document."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Know which setting you are testing",
+        "body": "A dark toolbar can leave the page unchanged. A setting that replaces document colors can change the appearance of the mark and page contents. Use a reader that supports the particular setting you need to test."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the clean source",
+        "body": "Start again from the unmarked file if you want to test another color. This keeps two watermark versions from stacking over the same text."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I set the reader’s colors in the PDF?",
+        "body": "The viewer controls its own page color overrides. Test the exported file in that viewer if the setting matters."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if the text is hard to read in both views?",
+        "body": "Reduce the watermark opacity or choose a simpler layout and check the same page again."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-9/watermark-issue-1246695"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-watermark-readable-in-grayscale/"
+      }
+    ],
+    "figure": "/assets/guides/pdf-watermark-dark-mode-check.webp",
+    "figureAlt": "A document proof near a phone and a black reading mat, with a large REVIEW mark on the paper.",
+    "figureCaption": "Illustration of a PDF proof. Compare the same file with and without your viewer’s page color setting.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "pdf-watermark-dark-mode-check",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A document proof near a phone and a black reading mat, with a large REVIEW mark on the paper.",
+        "caption": "Illustration of a PDF proof. Compare the same file with and without your viewer’s page color setting."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/pdf-watermark-dark-mode-check.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/pdf-watermark-readable-in-grayscale/index.html"
+  },
+  {
+    "slug": "guides/selfie-preview-vs-saved-light-test",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Selfie Looks Different After You Take It?",
+    "description": "Use the saved selfie to judge screen fill. Hold your setup steady and adjust only the light so you can see which change helped.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6778131414",
+    "direct": "Judge your lighting from a saved selfie. Keep the phone and room light steady, then change the screen fill to see what the saved photo does.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Hold the setup still",
+        "body": "Rest the phone on a stand at eye level. Stay in the same position for each shot, so camera distance and room light stay nearly the same."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the front camera in GlowPop: Selfie Glow Camera, an iPhone app from Space Sheep Studio. Pick a white fill light and start at a moderate brightness."
+      },
+      {
+        "id": "step-2",
+        "text": "Take a photo and open the saved copy. Look at skin texture and the shadows beside the nose and under the eyes."
+      },
+      {
+        "id": "step-3",
+        "text": "Change only the screen brightness and take another photo. Compare the two saved photos on the same display. Keep the setting that works for the saved result."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why the preview can differ",
+        "body": "The camera sets its exposure from the scene. The preview and saved photo can differ in exposure or processing. A preview is useful for framing. The saved photo is what you will share."
+      },
+      {
+        "id": "detail-2",
+        "heading": "If brightness barely changes the result",
+        "body": "Move to a spot with steadier room light, then repeat the test. A small screen can fill nearby shadows. A strong window or overhead light can still dominate the shot."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I change the screen color and brightness together?",
+        "body": "Start with one change. That makes it easier to tell which setting helped."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will the screen light turn off camera processing?",
+        "body": "It changes the light on your face. The camera still processes the image."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/guide/iphone/iph3dc593597/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1w83gmw/how_to_fix_bad_lighting_in_selfies_iphone_17e/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/selfie-video-screen-light/"
+      }
+    ],
+    "figure": "/assets/guides/selfie-preview-vs-saved-light-test.webp",
+    "figureAlt": "A person sits at a fixed distance from an eye-level phone stand in a softly lit room.",
+    "figureCaption": "Illustration of a fixed setup for testing saved selfies.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "selfie-preview-vs-saved-light-test",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A person sits at a fixed distance from an eye-level phone stand in a softly lit room.",
+        "caption": "Illustration of a fixed setup for testing saved selfies."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/selfie-preview-vs-saved-light-test.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/selfie-video-screen-light/index.html"
+  },
+  {
+    "slug": "guides/iphone-app-block-two-work-blocks-lunch-gap",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Block iPhone Apps Twice a Day With a Lunch Gap",
+    "description": "Set two work blocks for the same apps and leave a gap between them. Check for other rules if the apps remain blocked during lunch.",
+    "reviewed": "2026-12-01",
+    "published": "2026-12-01",
+    "appId": "6758529772",
+    "direct": "Set two blocks for the same apps. End the morning block before lunch and start the afternoon block after lunch.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick the open window first",
+        "body": "For example, leave noon to 1 p.m. open. Start with the small set of apps you actually want blocked while you work."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Dying Soon: Screen Time Limit, an iPhone app from Space Sheep Studio, grant Screen Time access and choose the apps for the morning block. Set the days and the end time."
+      },
+      {
+        "id": "step-2",
+        "text": "Make a second schedule for the same apps and days. Set it to start after lunch. Multiple schedules require Pro."
+      },
+      {
+        "id": "step-3",
+        "text": "Check one selected app at the end of the morning block and at the start of the afternoon block. Check an essential app too if you meant to leave it available all day."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If an app stays blocked at lunch",
+        "body": "Look for a second rule covering that app during the gap. Check other Screen Time rules and any active Block Now session. Review each rule before you change its times."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the two times easy to remember",
+        "body": "Use the same lunch window each workday if that fits your routine. If lunch starts later some days, check the assigned days and times before relying on the schedule."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can one schedule include a lunch gap?",
+        "body": "Use two separate schedules for the two work windows in this walkthrough."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Do I need to block calls and messages too?",
+        "body": "Choose the apps that interrupt your work. Leave essential apps out of both schedules."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphbfa595995/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/digitalminimalism/comments/xqkx6t/best_ios_app_blocker/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/separate-iphone-app-block-schedules/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-app-block-two-work-blocks-lunch-gap.webp",
+    "figureAlt": "A closed phone beside a lunch plate and a notebook on a work desk.",
+    "figureCaption": "Illustration of a lunch break between two blocks of work.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "iphone-app-block-two-work-blocks-lunch-gap",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A closed phone beside a lunch plate and a notebook on a work desk.",
+        "caption": "Illustration of a lunch break between two blocks of work."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-app-block-two-work-blocks-lunch-gap.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
+    },
+    "discoveryBacklink": "guides/separate-iphone-app-block-schedules/index.html"
   }
 ]

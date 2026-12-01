@@ -1034,6 +1034,94 @@
       "locales": [],
       "translation_date": "2026-11-30",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "merge-pdfs-different-page-sizes-iphone",
+      "slug": "guides/merge-pdfs-different-page-sizes-iphone",
+      "component": "article-merge-pdfs-different-page-sizes-iphone",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "trim-voice-memo-keep-original-iphone",
+      "slug": "guides/trim-voice-memo-keep-original-iphone",
+      "component": "article-trim-voice-memo-keep-original-iphone",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-video-loop-gif-or-mp4-sound",
+      "slug": "guides/iphone-video-loop-gif-or-mp4-sound",
+      "component": "article-iphone-video-loop-gif-or-mp4-sound",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-receipt-screenshots-one-upload-iphone",
+      "slug": "guides/combine-receipt-screenshots-one-upload-iphone",
+      "component": "article-combine-receipt-screenshots-one-upload-iphone",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "add-speaker-labels-auto-captions-iphone",
+      "slug": "guides/add-speaker-labels-auto-captions-iphone",
+      "component": "article-add-speaker-labels-auto-captions-iphone",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-reel-preview-vs-post",
+      "slug": "guides/iphone-hdr-reel-preview-vs-post",
+      "component": "article-iphone-hdr-reel-preview-vs-post",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "photo-canvas-wrap-print-safe-area",
+      "slug": "guides/photo-canvas-wrap-print-safe-area",
+      "component": "article-photo-canvas-wrap-print-safe-area",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "renamed-heic-jpg-still-wont-open",
+      "slug": "guides/renamed-heic-jpg-still-wont-open",
+      "component": "article-renamed-heic-jpg-still-wont-open",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "pdf-watermark-dark-mode-check",
+      "slug": "guides/pdf-watermark-dark-mode-check",
+      "component": "article-pdf-watermark-dark-mode-check",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "selfie-preview-vs-saved-light-test",
+      "slug": "guides/selfie-preview-vs-saved-light-test",
+      "component": "article-selfie-preview-vs-saved-light-test",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-app-block-two-work-blocks-lunch-gap",
+      "slug": "guides/iphone-app-block-two-work-blocks-lunch-gap",
+      "component": "article-iphone-app-block-two-work-blocks-lunch-gap",
+      "locales": [],
+      "translation_date": "2026-12-01",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
