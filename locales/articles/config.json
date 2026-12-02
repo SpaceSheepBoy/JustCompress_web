@@ -1122,6 +1122,94 @@
       "locales": [],
       "translation_date": "2026-12-01",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-pdf-before-signing-iphone",
+      "slug": "guides/compress-pdf-before-signing-iphone",
+      "component": "article-compress-pdf-before-signing-iphone",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "proraw-jpeg-looks-different-iphone",
+      "slug": "guides/proraw-jpeg-looks-different-iphone",
+      "component": "article-proraw-jpeg-looks-different-iphone",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-iphone-screen-recording-readable-text",
+      "slug": "guides/compress-iphone-screen-recording-readable-text",
+      "component": "article-compress-iphone-screen-recording-readable-text",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "photo-lab-reports-wrong-dpi",
+      "slug": "guides/photo-lab-reports-wrong-dpi",
+      "component": "article-photo-lab-reports-wrong-dpi",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "why-same-length-mp3-files-differ-size",
+      "slug": "guides/why-same-length-mp3-files-differ-size",
+      "component": "article-why-same-length-mp3-files-differ-size",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-trip-itinerary-screenshots-iphone",
+      "slug": "guides/combine-trip-itinerary-screenshots-iphone",
+      "component": "article-combine-trip-itinerary-screenshots-iphone",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "caption-square-and-vertical-video-iphone",
+      "slug": "guides/caption-square-and-vertical-video-iphone",
+      "component": "article-caption-square-and-vertical-video-iphone",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "app-block-start-time-vs-daily-limit",
+      "slug": "guides/app-block-start-time-vs-daily-limit",
+      "component": "article-app-block-start-time-vs-daily-limit",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "screen-fill-or-ring-light-iphone-selfie",
+      "slug": "guides/screen-fill-or-ring-light-iphone-selfie",
+      "component": "article-screen-fill-or-ring-light-iphone-selfie",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "check-pdf-annotations-after-watermarking",
+      "slug": "guides/check-pdf-annotations-after-watermarking",
+      "component": "article-check-pdf-annotations-after-watermarking",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "pick-hdr-clips-before-sdr-batch",
+      "slug": "guides/pick-hdr-clips-before-sdr-batch",
+      "component": "article-pick-hdr-clips-before-sdr-batch",
+      "locales": [],
+      "translation_date": "2026-12-02",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

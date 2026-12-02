@@ -15388,5 +15388,1133 @@
       "provenance": "Built-in imagegen, 2026-12-01. Original and full prompt retained in growth/output/seo-agent/2026-12-01/."
     },
     "discoveryBacklink": "guides/separate-iphone-app-block-schedules/index.html"
+  },
+  {
+    "slug": "guides/compress-pdf-before-signing-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a PDF Before You Sign It",
+    "description": "Need to sign a PDF under an upload limit? Compress a separate copy first, check that it is readable, then sign and inspect the final file.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6769762323",
+    "direct": "Compress, inspect and then sign. Validate the final file and compare it with the upload limit.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Watch the upload limit",
+        "body": "Leave a little room below the limit for the signed export. If the unsigned copy barely fits, try a smaller export and inspect its contents before signing."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Use PDF Compressor: Sign & Merge from Space Sheep Studio to compress an unsigned copy. Keep the original in Files."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the compressed copy and check the page count, small text and any fillable fields you still need. Check the actual size in Files."
+      },
+      {
+        "id": "step-3",
+        "text": "Add a visible signature only if the recipient accepts one. If they require a certificate, take the unsigned copy to their approved signing workflow. Open the final file and check its size before uploading."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Already signed?",
+        "body": "Keep the signed original. Compression can rewrite the bytes protected by a digital signature or remove signature data. Pasting an image of the old signature onto the new file does not restore certificate validation."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "What if the signed copy is still too large?",
+        "body": "Return to the unsigned original, create a smaller readable copy and sign again. If that still fails, ask the recipient for an approved way to send a larger file."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Will a smaller PDF always look the same?",
+        "body": "Images and fine details can change. Zoom in on the smallest information the recipient needs."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/acrobat/desktop/e-sign-documents/manage-digital-signatures/validate-digital-sign.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-27/signature-being-stripped-from-pdf-when-compressing-622134"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-signature-certificate-check/"
+      }
+    ],
+    "figure": "/assets/guides/compress-pdf-before-signing-iphone.webp",
+    "figureAlt": "Unsigned paperwork and a pen on a desk.",
+    "figureCaption": "AI illustration of an unsigned document beside the pen that will sign it after compression.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compress-pdf-before-signing-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Unsigned paperwork and a pen on a desk.",
+        "caption": "AI illustration of an unsigned document beside the pen that will sign it after compression."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-pdf-before-signing-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/pdf-signature-certificate-check/index.html"
+  },
+  {
+    "slug": "guides/proraw-jpeg-looks-different-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Your ProRAW JPEG Can Look Different",
+    "description": "A ProRAW JPEG can differ from the preview because the export uses a RAW rendering and a chosen output format. Compare the saved copy and keep the original.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6816526877",
+    "direct": "A RAW file can come with a preview. A JPEG shows the exported rendering, which can differ in color and tone.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Compare in the same viewer",
+        "body": "Open the original and the exported JPEG in the same viewer on the same display. Look at a neutral object, shadow detail and a bright area. If you switch apps between views, you change another part of the comparison."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import a device-compatible RAW original into PhotoFix: HDR to Normal Photos from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Export one JPEG copy before you convert a batch. Open the exact saved JPEG and check its tone and color."
+      },
+      {
+        "id": "step-3",
+        "text": "Keep the RAW original if another rendering is closer to what you want. Send the JPEG copy when the recipient needs a standard image file and you approve its appearance."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What a preview shows",
+        "body": "A viewer can show an embedded preview or render the RAW data itself. The JPEG contains one rendering. A change in the color of a white ceramic cup can be easier to spot than a change in a colorful subject. A different rendering alone does not establish that the camera or file is broken."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Does JPEG keep the RAW editing data?",
+        "body": "Keep the ProRAW original for RAW adjustments. Use the JPEG as a separate delivery copy."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Will every viewer match the exported look?",
+        "body": "Display and viewing settings can affect appearance. Check the file in the viewer or service that matters."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-ie/119916"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ShotWithHalide/comments/1gkuqbi"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/convert-raw-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/proraw-jpeg-looks-different-iphone.webp",
+    "figureAlt": "White ceramic mug and neutral gray card next to a vase in soft daylight.",
+    "figureCaption": "AI illustration of a neutral surface to compare when checking color in a saved photo.",
+    "figureWidth": 1086,
+    "figureHeight": 1448,
+    "i18n": {
+      "id": "proraw-jpeg-looks-different-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "White ceramic mug and neutral gray card next to a vase in soft daylight.",
+        "caption": "AI illustration of a neutral surface to compare when checking color in a saved photo."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/proraw-jpeg-looks-different-iphone.webp",
+      "width": 1086,
+      "height": 1448,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
+  },
+  {
+    "slug": "guides/compress-iphone-screen-recording-readable-text",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Keep Text Readable in a Smaller Screen Recording",
+    "description": "Compress a copy of the iPhone screen recording and pause it where the smallest important text appears. Keep the smallest export that passes that check.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6769563339",
+    "direct": "Compress a copy and check the smallest necessary label in the saved recording at the recipient's viewing size.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick a test frame",
+        "body": "Use a pause where a menu label or error message explains the action. A title screen with large text can look fine even if the labels the viewer needs have become hard to read."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the recording in Phone Cleaner: Photo & Video from Space Sheep Studio and keep the original in Photos."
+      },
+      {
+        "id": "step-2",
+        "text": "Make a test export using its video compression controls. Compare the original and exported file sizes. If text edges smear, try a less aggressive setting."
+      },
+      {
+        "id": "step-3",
+        "text": "Watch the saved file at the size the recipient will use. Pause on the test frame and check the moving parts too. If the destination processes videos after upload, check the uploaded preview."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Set the test before exporting",
+        "body": "Decide what the viewer needs to read before you focus on file size. Choose one line that matters and one moment with scrolling or a transition. Slow or paused frames expose lost detail, while motion checks reveal blur and artifacts that may be missed in a still."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Does MP4 guarantee sharp text?",
+        "body": "No. A file can use MP4 and still lose detail during compression or resizing. Check the actual export."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Can I recover unreadable labels from a small export?",
+        "body": "Start again from the original recording. Encoding the small copy at a higher quality does not recover the lost detail."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-is/guide/compressor/cpsr7125fcd0/mac"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/applehelp/comments/1w3tti9/reducing_the_size_of_quicktime_player_screen/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/compress-4k-iphone-video-school-upload/"
+      }
+    ],
+    "figure": "/assets/guides/compress-iphone-screen-recording-readable-text.webp",
+    "figureAlt": "A phone plays a screen recording with a clearly marked focus on a small field label.",
+    "figureCaption": "AI illustration of a menu label you might use as a readability check. The screen is fictional.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "compress-iphone-screen-recording-readable-text",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone plays a screen recording with a clearly marked focus on a small field label.",
+        "caption": "AI illustration of a menu label you might use as a readability check. The screen is fictional."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-iphone-screen-recording-readable-text.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/compress-4k-iphone-video-school-upload/index.html"
+  },
+  {
+    "slug": "guides/photo-lab-reports-wrong-dpi",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why the Print Lab Reports a Different DPI",
+    "description": "Compare the exact uploaded file with the lab’s chosen paper size and crop. The lab may calculate a different pixel density from the one stored in the photo.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6822865782",
+    "direct": "Check the uploaded file and selected paper size. A lab can calculate density from the crop even if the file tag says 300.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the numbers",
+        "body": "A 2400 × 3000 pixel image covers 8 × 10 inches at 300 pixels per inch. The same image covers 12 × 15 inches at 200. This example assumes that no pixels are cropped away."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In DPI: Photo Print Prep from Space Sheep Studio, prepare a copy for the lab’s paper size. Confirm the crop and export it."
+      },
+      {
+        "id": "step-2",
+        "text": "Use the export report to check the file’s pixel dimensions, density values and stated print size. Make sure the filename matches the uploaded copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the lab’s crop preview. Check paper size, borders and crop. If there is a discrepancy, send the lab the file dimensions and describe the selected product."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Two meanings of the number",
+        "body": "A density tag describes a file’s intended physical size at a given density. A lab can calculate density using the pixels it will actually print over the size you ordered. Rewriting the tag leaves that calculation unchanged when the pixels and output size stay the same."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Will changing the tag from 72 to 300 make my print sharper?",
+        "body": "Changing the tag does not create pixels. Check the detail and density at the final paper size."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Why could two labs report different values?",
+        "body": "They may apply different crops, borders or print sizes. Compare the preview settings as well as the file."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-716/why-is-windows-image-resolution-not-always-same-as-photoshop-value-for-same-file-1195923"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/photo-horizontal-vertical-dpi/"
+      }
+    ],
+    "figure": "/assets/guides/photo-lab-reports-wrong-dpi.webp",
+    "figureAlt": "A botanical photograph and two unprinted paper sizes on a print lab worktable.",
+    "figureCaption": "AI illustration of a print order desk. The numbers in the guide explain the effect of paper size.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "photo-lab-reports-wrong-dpi",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A botanical photograph and two unprinted paper sizes on a print lab worktable.",
+        "caption": "AI illustration of a print order desk. The numbers in the guide explain the effect of paper size."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photo-lab-reports-wrong-dpi.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/photo-horizontal-vertical-dpi/index.html"
+  },
+  {
+    "slug": "guides/why-same-length-mp3-files-differ-size",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Equal-Length MP3 Files Differ in Size",
+    "description": "Two MP3s can have the same playing time and quite different file sizes. Use average bitrate and duration to estimate the size of a new copy.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6769563659",
+    "direct": "At the same duration, an MP3 with a higher average bitrate usually takes more space. Compare the size of the saved copy.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Estimate before you export",
+        "body": "For 10 minutes, 64 kilobits per second works out to about 4.8 MB of audio. At 128 kilobits per second, it is about 9.6 MB. These are decimal estimates before tags, cover art and other file data."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Audio Compressor MP3 Converter from Space Sheep Studio, import the MP3 you want to send and keep the original."
+      },
+      {
+        "id": "step-2",
+        "text": "Make a smaller MP3 copy using the available compression settings. Inspect the saved file's size in Files and compare it with the original."
+      },
+      {
+        "id": "step-3",
+        "text": "Listen to the busiest passage and a quiet passage on headphones. If voices become hard to understand or music sounds rough, make another export from the original."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use an average for variable bitrate",
+        "body": "A variable bitrate encoder can spend more bits on difficult passages and fewer on easier ones. Use the average over the whole file for a size estimate. A single bitrate shown for one passage tells you little about the total."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Does twice the file size mean twice the sound quality?",
+        "body": "There is no fixed relationship between size and perceived quality. Listen to the copy and check that it meets the delivery limit."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Why is my saved file slightly larger than the estimate?",
+        "body": "Tags, cover art and other file data add bytes. The exact average bitrate can also differ from the value you used."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from manual.audacityteam.org",
+        "url": "https://manual.audacityteam.org/man/mp3_export_options.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://forum.audacityteam.org/t/shrink-mp3-file/37710"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/audio-file-vs-volume-compression/"
+      }
+    ],
+    "figure": "/assets/guides/why-same-length-mp3-files-differ-size.webp",
+    "figureAlt": "A recorder and headphones on a desk with the two illustrated sizes for a ten-minute file.",
+    "figureCaption": "AI illustration of estimated audio sizes for ten minutes, before tags and cover art.",
+    "figureWidth": 1086,
+    "figureHeight": 1448,
+    "i18n": {
+      "id": "why-same-length-mp3-files-differ-size",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A recorder and headphones on a desk with the two illustrated sizes for a ten-minute file.",
+        "caption": "AI illustration of estimated audio sizes for ten minutes, before tags and cover art."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/why-same-length-mp3-files-differ-size.webp",
+      "width": 1086,
+      "height": 1448,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/audio-file-vs-volume-compression/index.html"
+  },
+  {
+    "slug": "guides/combine-trip-itinerary-screenshots-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Put Trip Screenshots in One Itinerary Image",
+    "description": "Make one travel reference from your iPhone screenshots. Stack the key stops in order and check that your companions can read the saved image.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6810266264",
+    "direct": "Crop shareable parts of each screenshot, stack them in trip order, then check whether the saved image is readable.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with three essentials",
+        "body": "A weekend trip might need a departure time, a meeting point and the hotel address. Keep the reservation itself available separately and leave private booking codes out of a group image."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Make shareable copies of your screenshots. Crop out unrelated details, booking references and barcodes before you combine the copies."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Combine Photos: Stitch & Grid from Space Sheep Studio. Pick the screenshots, choose a stacked layout and put the first stop at the top."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a JPEG or PNG and open it on a phone. Check that the address and times are readable. If a chat service shrinks the image, check what the other person sees."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Plan for a small screen",
+        "body": "A long image can be tough to scan after a messaging app shrinks it. Pick the few screenshots people need for the next part of the trip. If a journey has many legs, use one image per day and keep the original tickets in the relevant travel app."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Can the image replace my ticket?",
+        "body": "Keep your original ticket or pass. The combined image is a reference for the people you share it with."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Will the itinerary update when a booking changes?",
+        "body": "It is a static image. Check current times and gate information with the airline, station or booking provider."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.stitchifyapp.net",
+        "url": "https://www.stitchifyapp.net/blog/how-to-build-a-travel-plan-from-screenshots.html"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/combine-receipt-screenshots-one-upload-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/combine-trip-itinerary-screenshots-iphone.webp",
+    "figureAlt": "A compact stack of example travel details on a desk beside luggage.",
+    "figureCaption": "AI illustration of a shareable trip plan. It uses fictional travel materials.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "combine-trip-itinerary-screenshots-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A compact stack of example travel details on a desk beside luggage.",
+        "caption": "AI illustration of a shareable trip plan. It uses fictional travel materials."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-trip-itinerary-screenshots-iphone.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/combine-receipt-screenshots-one-upload-iphone/index.html"
+  },
+  {
+    "slug": "guides/caption-square-and-vertical-video-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check Captions in Square and Vertical Video",
+    "description": "Make and check a separate captioned export for each shape. Review the longest caption after you choose the final frame.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6770354079",
+    "direct": "Make and check a separate captioned export for each aspect ratio. Preview the longest cue after choosing the frame.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use a difficult moment",
+        "body": "Find a long line that appears while the speaker holds up a product or points to a detail. Use that moment to check whether the words, the face and the object all remain visible."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open your spoken clip in Subtitle Maker: Just Captions from Space Sheep Studio. Generate captions and correct the transcript."
+      },
+      {
+        "id": "step-2",
+        "text": "For each shape you need, choose the output shape and preview the longest captions. If the frame does not fit the subject, prepare a source clip cropped for that shape first and caption that copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Export each captioned video separately. Play the exact files with the sound off and compare the edges, the longest line and the subject position. Give each file a name that includes its shape."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check placement after the shape change",
+        "body": "A square frame and a tall frame give the picture different boundaries. Changing the frame can affect which part of the shot appears and how much room the caption has. Compare the saved clip with the receiving platform's preview if it shows controls or labels over the video."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Can I reuse the same transcript?",
+        "body": "The same words can work when the spoken clip and its timing stay the same. Preview each version for readability."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Does an SRT preserve this placement?",
+        "body": "The receiving player chooses how to render a separate SRT. Use a captioned MP4 or MOV when the appearance needs to travel with the video."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.overcaption.com",
+        "url": "https://www.overcaption.com/help/vertical-video"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/finalcutpro/comments/1w6u7aa/generate_captions_subtitles/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/captions-bright-background-contrast/"
+      }
+    ],
+    "figure": "/assets/guides/caption-square-and-vertical-video-iphone.webp",
+    "figureAlt": "A visual framing example with a speaker holding a small object and one caption in each of two frame shapes.",
+    "figureCaption": "AI illustration of a square and a vertical composition. The frames are conceptual.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "caption-square-and-vertical-video-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A visual framing example with a speaker holding a small object and one caption in each of two frame shapes.",
+        "caption": "AI illustration of a square and a vertical composition. The frames are conceptual."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/caption-square-and-vertical-video-iphone.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/captions-bright-background-contrast/index.html"
+  },
+  {
+    "slug": "guides/app-block-start-time-vs-daily-limit",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Scheduled App Block or Daily Time Limit?",
+    "description": "Use a scheduled block for a time of day. Use a daily allowance when you want to count total minutes.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6758529772",
+    "direct": "Use a schedule for a clock window and an allowance for a total number of minutes per day.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the rule that fits",
+        "body": "A 9 a.m. to 11 a.m. work block protects those two hours. An allowance of 20 minutes can run out in the morning or evening depending on when you use the app."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "For a fixed work or evening window, open Dying Soon: Screen Time Limit from Space Sheep Studio. Select the apps that interrupt that period."
+      },
+      {
+        "id": "step-2",
+        "text": "Set a recurring scheduled block. Test one selected app at the start of the window and again after the block should end."
+      },
+      {
+        "id": "step-3",
+        "text": "If your goal is a daily amount of use, look at App Limits in iPhone Screen Time. Check which apps are included before starting a limit."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Write down what should happen",
+        "body": "Decide what you expect when you open the app at a given moment. If you want it blocked every morning, the answer depends on the clock. If you want it blocked only after you have used all of your allowance, the answer depends on accumulated use. One scheduled rule is available free in Dying Soon, and Pro adds more rules."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Does time outside my scheduled block use an allowance in Dying Soon?",
+        "body": "A scheduled rule covers a time window. Use a separate daily limit if you want to count minutes across the day."
+      },
+      {
+        "id": "reader-2",
+        "heading": "What if I only need one short session?",
+        "body": "Dying Soon offers a 30-minute Block Now option for an immediate focus session."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-asia/guide/iphone/iphb0c7313c9/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://discussions.apple.com/thread/254510103"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/focus-mode-vs-app-blocking/"
+      }
+    ],
+    "figure": "/assets/guides/app-block-start-time-vs-daily-limit.webp",
+    "figureAlt": "A printed calendar with a marked time block beside a small timer on a desk.",
+    "figureCaption": "AI illustration of a fixed slot on a calendar and a timer for minutes used.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "app-block-start-time-vs-daily-limit",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A printed calendar with a marked time block beside a small timer on a desk.",
+        "caption": "AI illustration of a fixed slot on a calendar and a timer for minutes used."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/app-block-start-time-vs-daily-limit.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/focus-mode-vs-app-blocking/index.html"
+  },
+  {
+    "slug": "guides/screen-fill-or-ring-light-iphone-selfie",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Screen Fill or Ring Light for an iPhone Selfie?",
+    "description": "Try screen fill for a close handheld selfie. For a longer shot or an off-center light angle, try a separate light.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6778131414",
+    "direct": "Try screen fill for a close selfie. Use a separate light if a longer shot needs more light or a different light angle.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start at your real shooting distance",
+        "body": "Check the image with the phone where you expect to hold or mount it. A light close to your face can help fill shadows. The same source can have less effect when the camera moves farther away."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open GlowPop: Selfie Glow Camera from Space Sheep Studio. Aim the front camera from a comfortable distance and preview the screen fill."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a light color and adjust brightness while watching your face. Take a check photo and compare it with the preview under the same room light."
+      },
+      {
+        "id": "step-3",
+        "text": "If you need to move the phone back, try a separate adjustable light that can stay nearer to you. Preview the final camera and light positions before taking the photo."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Separate the camera from the light",
+        "body": "A phone screen moves with its camera. A separate light can stay where you put it as you change the framing. That can matter for tripod shots, shots with more than one person or when you want shadows to fall to one side. GlowPop lets you preview screen colors for free and take five trial photos."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Does a stronger screen light always help?",
+        "body": "Too much brightness can make highlights look harsh. Check eyes and shiny areas before you save a photo."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Do I need to buy a ring light for every selfie?",
+        "body": "Try the light you already have at your shooting distance. A separate light is useful when the built-in screen does not reach or you need another angle."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.ulanzi.com",
+        "url": "https://www.ulanzi.com/blogs/knowledges/phone-light-vs-ring-light-video-calls-reels"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://ringlightmirror.com/guides/screen-light-vs-ring-light/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/screen-fill-light-selfies/"
+      }
+    ],
+    "figure": "/assets/guides/screen-fill-or-ring-light-iphone-selfie.webp",
+    "figureAlt": "A person tests a phone at arm's length near a separate light on a stand.",
+    "figureCaption": "AI illustration of a handheld phone and a separate ring light on a stand.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "screen-fill-or-ring-light-iphone-selfie",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A person tests a phone at arm's length near a separate light on a stand.",
+        "caption": "AI illustration of a handheld phone and a separate ring light on a stand."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/screen-fill-or-ring-light-iphone-selfie.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
+  },
+  {
+    "slug": "guides/check-pdf-annotations-after-watermarking",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check PDF Markup After Adding a Watermark",
+    "description": "Before you send a watermarked PDF for review, test a sample comment in the viewer your recipient uses. Keep the unmarked original.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6769761016",
+    "direct": "Export a marked copy and test a sample comment on that copy in the recipient's viewer. Keep the unmarked original.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Test a disposable copy",
+        "body": "Make your test on a copy of the watermarked export. Add a comment beside the busiest paragraph, save the test file and reopen it. Check both the comment and the text it refers to."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the source file in PDF Watermark & Stamp from Space Sheep Studio. Choose short watermark text and preview its opacity and size."
+      },
+      {
+        "id": "step-2",
+        "text": "Export a marked PDF. Open a separate test copy in the intended viewer and try the recipient's action, such as a highlight or sticky note."
+      },
+      {
+        "id": "step-3",
+        "text": "Reopen the saved test file to check whether the note survives. Send the clean marked export if the test passes. If markup fails, try another viewer the recipient can use."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the activity you need",
+        "body": "Seeing a watermark and adding a note are separate checks. Text highlighting also depends on whether the viewer can select real text. A scanned page can show readable words without selectable text. If one app fails, compare the unmarked and marked copies in that same app to see where the problem starts."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Will reducing opacity make commenting work?",
+        "body": "Lower opacity can improve readability. It does not change viewer permissions or make scanned text selectable."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Should I send my test copy?",
+        "body": "Send the marked copy without the temporary note. Keep the test separate so the reviewer can start with an empty comments list."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-9/can-t-annotate-text-over-watermark-1243034"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-watermark-hidden-behind-text-boxes/"
+      }
+    ],
+    "figure": "/assets/guides/check-pdf-annotations-after-watermarking.webp",
+    "figureAlt": "A generic marked document beside a small paper note for a reviewer.",
+    "figureCaption": "AI illustration of a marked review copy beside a note.",
+    "figureWidth": 1086,
+    "figureHeight": 1448,
+    "i18n": {
+      "id": "check-pdf-annotations-after-watermarking",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A generic marked document beside a small paper note for a reviewer.",
+        "caption": "AI illustration of a marked review copy beside a note."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/check-pdf-annotations-after-watermarking.webp",
+      "width": 1086,
+      "height": 1448,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/pdf-watermark-hidden-behind-text-boxes/index.html"
+  },
+  {
+    "slug": "guides/pick-hdr-clips-before-sdr-batch",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Pick the HDR Clips Before an SDR Batch",
+    "description": "Check individual iPhone clips before you batch convert them. Select the HDR sources that need standard SDR copies and leave any suitable SDR files as they are.",
+    "reviewed": "2026-12-02",
+    "published": "2026-12-02",
+    "appId": "6812821310",
+    "direct": "Inspect each source file. Convert HDR clips that need SDR copies. Keep any SDR files that already meet delivery requirements.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check each source file",
+        "body": "An iPhone clip can use HEVC with HDR or SDR. The file extension and the camera setting you use today cannot tell you how an older clip was recorded."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Browse the actual files you will deliver. Use a media inspector that reports whether each clip is HDR. Save unclear cases to review separately."
+      },
+      {
+        "id": "step-2",
+        "text": "In VideoFix: HDR Video Converter from Space Sheep Studio, select the HDR clips and use Convert HDR to SDR. Keep the originals and choose the output resolution you need."
+      },
+      {
+        "id": "step-3",
+        "text": "Check one of the exported Rec.709 H.264 MP4 files before you deliver the batch. Compare the number of copies with the number of clips you selected and open the results in your intended player."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Group files by what they need",
+        "body": "An SDR clip can still need a format conversion if a recipient cannot open HEVC. That is a compatibility issue. A clip that is already SDR and already in the required format can go straight to delivery. Extra encoding takes time and can change picture detail."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "reader-1",
+        "heading": "Can I tell HDR just by looking at the thumbnail?",
+        "body": "A thumbnail may be rendered or tone-mapped for its viewer. Check the source’s video metadata."
+      },
+      {
+        "id": "reader-2",
+        "heading": "Do I need to delete the HDR originals after export?",
+        "body": "Keep them as source copies if you want to make a new HDR version later."
+      }
+    ],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-in/102241"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://metadata.video/view-video-metadata-iphone"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/pick-hdr-clips-before-sdr-batch.webp",
+    "figureAlt": "Two groups of physical video contact prints sit on a video editor's work surface.",
+    "figureCaption": "AI illustration of two groups of clips on a worktable before a batch conversion.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "pick-hdr-clips-before-sdr-batch",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two groups of physical video contact prints sit on a video editor's work surface.",
+        "caption": "AI illustration of two groups of clips on a worktable before a batch conversion."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/pick-hdr-clips-before-sdr-batch.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
   }
 ]
