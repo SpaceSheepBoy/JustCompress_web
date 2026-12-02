@@ -948,6 +948,72 @@
           "details": "제품 정보(영어)"
         }
       }
+    },
+    {
+      "id": "6823122882",
+      "slug": "livephoto",
+      "name": "Live Photo to Video: 4K",
+      "benefit": "Turn Live Photos into videos or GIFs and save individual source frames",
+      "features": [
+        "Preview the motion and sound of each Live Photo before you export.",
+        "Export Live Photos to MP4, MOV or GIF. Set the trim, speed and sound for each item.",
+        "Choose a video segment of up to three seconds to make a Live Photo.",
+        "Extract a still frame at the original frame size and save it to Photos."
+      ],
+      "access": "Three successful conversions or frame exports are free in total. Monthly and yearly subscriptions or a one-time purchase unlock unlimited conversions.",
+      "caveat": "A Live Photo stored only in iCloud may need to download before conversion. Keep the original and review the exported file before sharing.",
+      "version": "1.0.0",
+      "minimum_os": "18.0",
+      "checked": "2026-12-02",
+      "release_date": "2026-12-02",
+      "store_url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882",
+      "website": "https://justcompress.online/apps/livephoto/",
+      "privacy": "https://justcompress.online/apps/livephoto/privacy/",
+      "rating_count": 0,
+      "application_category": "MultimediaApplication",
+      "icon": {
+        "src": "/assets/apps/865e932a33b611f450.jpg",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/a2/f3/25a2f324-637d-32be-bf64-4cb4a275ef25/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "sha256": "865e932a33b611f4508567f9766a9188e48fa88b318c0a7f7ff393f283c5d682",
+        "bytes": 40375,
+        "width": 512,
+        "height": 512
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/screenshots/382c564f9c8afe0dc3.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/9f/13/9f9f132b-d5af-f700-85d1-320a38025264/01-iphone-large-video-to-live-photo-4k.png/0x0ss.png",
+          "sha256": "382c564f9c8afe0dc34764d60729c82b9d7f7ada81c09b4875e1ec8b8ca84319",
+          "bytes": 291324,
+          "width": 1290,
+          "height": 2796,
+          "original_sha256": "dc8121ebe23488d30b5494efe9e59afb9f7ea6b9592381f051ad3cdd362be8b9",
+          "original_bytes": 2142432,
+          "transformation": "WebP quality 90 at original dimensions"
+        },
+        {
+          "src": "/assets/apps/screenshots/2f49bdc262b272da54.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/26/03/35/26033548-c204-e387-792a-1172ed5210c2/02-iphone-large-live-photo-to-video.png/0x0ss.png",
+          "sha256": "2f49bdc262b272da546811ef9c7a75947e2c46dbcf9ced8b4e9676e334d36ea5",
+          "bytes": 401674,
+          "width": 1290,
+          "height": 2796,
+          "original_sha256": "bc9d917fb0b30d9d946c2742416a8e6656274f818a9e4ab9e4f082727d8dd2d2",
+          "original_bytes": 715779,
+          "transformation": "Lossless WebP at original dimensions"
+        },
+        {
+          "src": "/assets/apps/screenshots/5d1ca9d1ec171979ee.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/ee/56/8eee56e8-5c5c-1ec4-5fc9-e8fcb90936cf/03-iphone-large-frame-extraction.png/0x0ss.png",
+          "sha256": "5d1ca9d1ec171979eecd061eff69498a25d173a7480b0ce406535f85aa60c3e4",
+          "bytes": 313734,
+          "width": 1290,
+          "height": 2796,
+          "original_sha256": "886aff88da1660c71f16ca56086670695aa394c060e9f5dcf1a9f5032d09a05b",
+          "original_bytes": 602078,
+          "transformation": "Lossless WebP at original dimensions"
+        }
+      ]
     }
   ]
 }
