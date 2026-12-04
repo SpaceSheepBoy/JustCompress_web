@@ -1,0 +1,18 @@
+<section id="iphone-export">
+<h2>How to export an iPhone photo at 300 DPI and keep its original pixels</h2>
+<p>Use this when a submission asks for a 300 DPI file. If it also needs an 8 × 10 inch print, check that the cropped photo has at least 2400 × 3000 pixels. Changing the DPI tag alone cannot add detail.</p>
+<ol><li>In <a href="https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&amp;ct=dpi-300-export-20261204&amp;mt=8">DPI: Photo Print Prep</a>, tap <strong>Choose Photos</strong> and select one photo.</li>
+<li>Choose <strong>Change DPI only</strong>, select <strong>300</strong>, then tap <strong>Set DPI &amp; Export</strong>. A single photo in this mode is free.</li>
+<li>On the result screen, tap <strong>Share verification report</strong> and choose <strong>Copy</strong>. Return here if you want to check the file’s DPI and pixel dimensions.</li></ol>
+<details id="dpi-check"><summary>Check my export report</summary>
+<p><label for="dpi-report">Paste the report for one photo. The check runs on this device. Your photo, file name and report stay here.</label></p>
+<textarea id="dpi-report" rows="4" maxlength="16000" autocomplete="off" spellcheck="false" style="box-sizing:border-box;width:100%;font:inherit"></textarea>
+<button id="dpi-check-report" type="button" class="guide-button">Check report</button>
+<p id="dpi-result" role="status"></p>
+<div id="dpi-feedback" hidden><label><input id="dpi-first-install" type="checkbox"> I installed DPI for the first time using this guide.</label>
+<p>Optional: share this confirmation with Space Sheep Studio using website analytics. Only the result is shared.</p>
+<button id="dpi-share-result" type="button" class="guide-button">Share my confirmation</button></div>
+<p id="dpi-feedback-status" role="status"></p>
+<noscript>To check manually, compare the two pixel sizes in your report and look for 300 × 300 DPI on the next line.</noscript>
+</details></section>
+<script defer src="/assets/dpi-export-check.js"></script>
