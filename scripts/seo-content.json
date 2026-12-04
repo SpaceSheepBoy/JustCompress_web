@@ -16516,5 +16516,1017 @@
       "provenance": "Built-in imagegen, 2026-12-02. Original and full prompt retained in growth/output/seo-agent/2026-12-02/."
     },
     "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/check-48mp-proraw-jpeg-pixel-dimensions",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Did Your 48 MP ProRAW JPEG Keep Its Pixel Dimensions?",
+    "description": "Check the width and height of a ProRAW photo and its exported JPEG on iPhone. Learn what matching pixel dimensions tell you.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6816526877",
+    "direct": "Compare the pixel dimensions of your original ProRAW photo and the exported JPEG. Matching dimensions confirm the same pixel count. They do not measure JPEG compression or image detail.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Read the file itself",
+        "body": "A camera setting such as RAW Max tells you what you selected. Read the dimensions of the actual photo before you convert it. A smaller file in megabytes can still contain the same number of pixels."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the ProRAW original in Photos and swipe up for its information. Write down its width and height in pixels. Keep the original in your library."
+      },
+      {
+        "id": "step-2",
+        "text": "In PhotoFix: HDR to Normal Photos, open the original and choose RAW to JPEG. Export one copy first if you plan to convert a batch."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the JPEG in Photos and check its information. For example, 8064 × 6048 contains about 48.8 million pixels. If the JPEG shows 4032 × 3024, its width and height each dropped by half. An orientation change can swap the numbers."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the requirements for delivery",
+        "body": "Space Sheep Studio develops PhotoFix. It accepts device-compatible RAW photos up to 60 megapixels. Keep the DNG for later edits. Check the exported JPEG at the size you need to deliver, especially if a printer or upload form specifies minimum dimensions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/see-photo-and-video-information-iph0edb9c18f/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/jpegxl/comments/1flxr0s/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/convert-raw-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/check-48mp-proraw-jpeg-pixel-dimensions.webp",
+    "figureAlt": "A mountain print with separate ProRAW and JPEG labels showing the same pixel dimensions.",
+    "figureCaption": "AI illustration with example dimensions. Read the numbers from your own files.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "check-48mp-proraw-jpeg-pixel-dimensions",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A mountain print with separate ProRAW and JPEG labels showing the same pixel dimensions.",
+        "caption": "AI illustration with example dimensions. Read the numbers from your own files."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/check-48mp-proraw-jpeg-pixel-dimensions.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
+  },
+  {
+    "slug": "guides/convert-wav-mp3-car-usb-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make an MP3 Copy for a Car USB Stereo on iPhone",
+    "description": "Convert one WAV track to MP3 on iPhone and test the saved copy on your car stereo before converting the rest of your music.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6769563659",
+    "direct": "Check that your stereo accepts MP3 over USB, convert one WAV to MP3 on the iPhone, then test the copy from the actual USB drive.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the model",
+        "body": "Look in the owner's manual for the exact stereo model. Find the section for USB audio. Some models limit sample rates, bitrates, drive formats or folder depth. An MP3 file that plays on your phone can still be outside that list."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Pick one WAV track with a quiet passage and a loud one. Save the original in Files before you start."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the track in Audio Compressor MP3 Converter, choose MP3 as the output and export a copy. Listen to the copy on the phone first. If the app offers settings the manual calls for, use those settings."
+      },
+      {
+        "id": "step-3",
+        "text": "Copy the MP3 to a USB drive the stereo supports. Check that the stereo lists the track and plays it through the loud and quiet passages. Start with one track in a simple folder."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the stereo skips the file",
+        "body": "Compare your export with an MP3 you already know plays from that drive. If neither works, inspect the USB connection and drive format first. If only the new one fails, compare the export settings with the manual. Space Sheep Studio develops Audio Compressor for iPhone and iPad. Keep the WAV for future edits and use the MP3 as the playback copy."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.sony.com",
+        "url": "https://www.sony.com/electronics/support/mobile-cd-players-digital-media-players-cdx-series/cdx-g1201u/articles/00114639"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/techsupport/comments/1y7jvzc/"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/wav-to-mp3-editing-copy/"
+      }
+    ],
+    "figure": "/assets/guides/convert-wav-mp3-car-usb-iphone.webp",
+    "figureAlt": "A parked car console with an audio USB drive ready to test.",
+    "figureCaption": "AI illustration of a USB playback test. Check the manual for your particular stereo.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "convert-wav-mp3-car-usb-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A parked car console with an audio USB drive ready to test.",
+        "caption": "AI illustration of a USB playback test. Check the manual for your particular stereo."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/convert-wav-mp3-car-usb-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/wav-to-mp3-editing-copy/index.html"
+  },
+  {
+    "slug": "guides/estimate-10mb-video-budget-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Can Your iPhone Video Fit Under 10 MB?",
+    "description": "Estimate the data budget for a 10 MB video, make a smaller copy on iPhone and check its saved size and playback.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6769563339",
+    "direct": "Compress a copy and check its saved size. The longer the video, the less data each second can use under a 10 MB cap.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Estimate before you export",
+        "body": "Ten decimal megabytes holds 80 megabits. For a 20-second clip, that is about 4 megabits per second for everything combined. At 2 minutes, it is about 0.67 megabits per second. The compressed video, sound and file overhead all share that budget."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check the destination's exact cap. If you can send only the relevant part, save a shorter copy and check its duration."
+      },
+      {
+        "id": "step-2",
+        "text": "In Phone Cleaner: Photo & Video, open the original or the trimmed copy. Choose an output format the destination accepts, then reduce the output size. Try a lower resolution if small text is unimportant."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the export, check the size in Files and play it with sound. Give yourself room under the cap, especially if the destination rounds the displayed size."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Protect the important part",
+        "body": "Use the original for another compression attempt if the first copy fails. Inspect the fastest motion and listen to speech before sending. If the only copy that fits is too hard to use, ask whether the recipient can take a link or shorter clips. Space Sheep Studio develops Phone Cleaner for iPhone."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from developer.apple.com",
+        "url": "https://developer.apple.com/documentation/avfoundation/avassettrack/estimateddatarate"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ios/comments/1uf6973/how_to_make_a_video_10mb/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/compress-4k-iphone-video-school-upload/"
+      }
+    ],
+    "figure": "/assets/guides/estimate-10mb-video-budget-iphone.webp",
+    "figureAlt": "A short clip and a long clip represented with two film strips of different lengths.",
+    "figureCaption": "AI illustration of duration. The data budget in the article is an estimate, not the result of an export.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "estimate-10mb-video-budget-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A short clip and a long clip represented with two film strips of different lengths.",
+        "caption": "AI illustration of duration. The data budget in the article is an estimate, not the result of an export."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/estimate-10mb-video-budget-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/compress-4k-iphone-video-school-upload/index.html"
+  },
+  {
+    "slug": "guides/photo-print-detail-crop-proof-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Test One Detail Before You Order a Large Photo Print",
+    "description": "Use a 1:1 detail on a small PDF proof to check sharpness at the intended print scale before you order a larger photo print.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6822865782",
+    "direct": "Use a 1:1 detail on a small proof to inspect how a selected region will look at the intended print scale.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick the detail that matters",
+        "body": "If you want to print a portrait, select an eye or a piece of textured fabric. For a landscape, look for a fine edge that matters in the finished print. A shrunken preview of the entire photo can hide softness you would see in a larger print."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the photo in DPI: Photo Print Prep and set the intended paper size. Confirm the final crop before selecting a proof detail."
+      },
+      {
+        "id": "step-2",
+        "text": "Make the 4 × 6 PDF proof and place its 1:1 detail over the part you want to inspect. Print the PDF at Actual Size or 100%. Measure the 100 mm reference on the paper to verify scaling."
+      },
+      {
+        "id": "step-3",
+        "text": "First view the proof at the distance you expect to view the large print. Then look closer for rough edges, compression artifacts or grain that would bother you."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the right proof for the decision",
+        "body": "Check the full crop separately. A close-up of one eye cannot show whether the whole composition works. If paper texture and color matter, ask the lab for a test on the paper you will use. Space Sheep Studio develops DPI for iPhone. Its PDF proof shows a detail at scale; your printer and settings still affect the paper result."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/photoshop/desktop/print/position-and-scale-images-for-printing.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://support.point101.com/hc/en-us/articles/229589147-Ordering-a-Test-print-Hard-proof"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/photo-proof-print-scale/"
+      }
+    ],
+    "figure": "/assets/guides/photo-print-detail-crop-proof-iphone.webp",
+    "figureAlt": "A large landscape print and a small paper proof concentrating on rocky detail.",
+    "figureCaption": "AI illustration of selecting one area to proof. The printed image here cannot calibrate scale.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "photo-print-detail-crop-proof-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A large landscape print and a small paper proof concentrating on rocky detail.",
+        "caption": "AI illustration of selecting one area to proof. The printed image here cannot calibrate scale."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photo-print-detail-crop-proof-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/photo-proof-print-scale/index.html"
+  },
+  {
+    "slug": "guides/selfie-fill-shadow-window-side",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Soften the Shadow Side of a Window-Lit Selfie",
+    "description": "Keep a side window as the main light and use subtle white screen fill to soften the darker cheek in your iPhone selfie.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6778131414",
+    "direct": "Keep the window at your side and add a little white screen fill at selfie distance if the far cheek is darker than you want.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Keep the light you like",
+        "body": "A window at the side of your face can bring out shape. If the far cheek falls too dark, try adding a small amount of light from the front. Softening the shadow does not require making the two cheeks equally bright."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Sit beside a window out of direct sun. Open GlowPop: Selfie Glow Camera and hold the phone at a comfortable selfie distance. Notice which side of your face is lit."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose white screen light and raise the brightness a little at a time. Hold the phone and keep your head at the same angle while you judge the change. Look at the far cheek and the brightest part of your forehead."
+      },
+      {
+        "id": "step-3",
+        "text": "Take a copy when the shadow shows enough detail. Open the saved photo at a comfortable screen brightness and check skin tone and reflections."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the screen makes little difference",
+        "body": "Try moving out of the strongest daylight or turn a little toward the window. Screen fill has more influence close to the camera. It cannot replace a bright light at a distance. Space Sheep Studio develops GlowPop for iPhone. The app lets you preview light colors and adjust brightness with the front camera open."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-gb/102443"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/AskPhotography/comments/1y3r5h0/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/dark-selfie-window-behind-you/"
+      }
+    ],
+    "figure": "/assets/guides/selfie-fill-shadow-window-side.webp",
+    "figureAlt": "Two matched portraits show window light alone above and a softer far-cheek shadow with fill below.",
+    "figureCaption": "AI lighting illustration. The lower portrait shows how a little fill can soften the shadow. Actual results vary with the room and phone position.",
+    "figureWidth": 1086,
+    "figureHeight": 1448,
+    "i18n": {
+      "id": "selfie-fill-shadow-window-side",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two matched portraits show window light alone above and a softer far-cheek shadow with fill below.",
+        "caption": "AI lighting illustration. The lower portrait shows how a little fill can soften the shadow. Actual results vary with the room and phone position."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/selfie-fill-shadow-window-side.webp",
+      "width": 1086,
+      "height": 1448,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-04. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/dark-selfie-window-behind-you/index.html"
+  },
+  {
+    "slug": "guides/merge-new-scan-into-existing-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Add New Scanned Pages to an Existing PDF on iPhone",
+    "description": "Scan the new paper pages to a PDF, then merge that scan with your existing PDF on iPhone and check the page where the files join.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6769762323",
+    "direct": "Save the new paper pages as a PDF, then merge that scan with a copy of the previous PDF in the order you want.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use the two files you already have",
+        "body": "If the scanner saved a second PDF, you can use it as the new section. Keep the earlier PDF as a separate original. For example, if it has six pages and the new scan has two, the merged copy should contain eight pages."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the old PDF and the new scan to Files. If you still need to scan the new pages, use Scan to PDF in PDF Compressor: Sign & Merge. Check that their edges and page numbers are visible."
+      },
+      {
+        "id": "step-2",
+        "text": "Use Merge PDFs and put the existing PDF first and the new scan second. Export to a new name so you can still find the two inputs."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the merged file and check the page count. In the example, page 6 should end the old section, page 7 should start the new scan, and page 8 should finish it. Check the scan orientation before you attach the file."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the pages belong in the middle",
+        "body": "Use a PDF editor with page-level insertion if the new material belongs inside an existing section. If a form needs a certified or unmodified original, check that a merged copy is acceptable. Space Sheep Studio develops PDF Compressor for iPhone. Scan and merge are separate tools, so check both outputs as you work."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/iphbf4977cff/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphonehelp/comments/1b0oozt"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/scan-several-paper-pages-one-pdf-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/merge-new-scan-into-existing-pdf-iphone.webp",
+    "figureAlt": "Two paper pages next to a previously assembled packet on a desk.",
+    "figureCaption": "AI illustration of the two sources. Open your saved PDF to verify the merge.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "merge-new-scan-into-existing-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two paper pages next to a previously assembled packet on a desk.",
+        "caption": "AI illustration of the two sources. Open your saved PDF to verify the merge."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/merge-new-scan-into-existing-pdf-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/scan-several-paper-pages-one-pdf-iphone/index.html"
+  },
+  {
+    "slug": "guides/review-auto-captions-over-background-music",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check Auto Captions Where Background Music Covers Speech",
+    "description": "Review the captions where music overlaps a speaker, fix words you can confirm and check the exported video at normal speed.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6770354079",
+    "direct": "Listen to the music-heavy passage and correct any caption words you can confirm from the speech before exporting.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Listen before you type",
+        "body": "Start where the music gets louder or where someone speaks over singing. A line can look plausible and still describe words the speaker never said. If the track makes a sentence hard to hear, use a script or the original recording to confirm it."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the clip in Subtitle Maker: Just Captions and generate captions. Play the passage where the music and voice overlap. Pause where a word or phrase looks wrong."
+      },
+      {
+        "id": "step-2",
+        "text": "Edit the transcript to match the speech you can verify. If you still have the editable audio mix, lower the music under speech there and use that clearer video as the input. Leave a gap or use a short cue if a word truly cannot be verified and the context needs one."
+      },
+      {
+        "id": "step-3",
+        "text": "Export the captioned copy and watch the same passage at normal speed. Confirm that the corrected line makes sense and that caption changes do not hide an error in the neighboring line."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the source handy",
+        "body": "Space Sheep Studio develops Just Captions for iPhone. The app generates and edits speech captions, and can save the captioned video or an SRT track. The workflow depends on speech you can recover from the recording or script. Keep the original video and the best version of the audio."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.section508.gov",
+        "url": "https://www.section508.gov/create/captions-transcripts/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://capster.cc/blog/captions-with-background-music/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/fix-caption-names-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/review-auto-captions-over-background-music.webp",
+    "figureAlt": "A microphone, headphones and a music mixer depict listening for speech over a music track.",
+    "figureCaption": "AI illustration of the audio review setup.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "review-auto-captions-over-background-music",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A microphone, headphones and a music mixer depict listening for speech over a music track.",
+        "caption": "AI illustration of the audio review setup."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/review-auto-captions-over-background-music.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/fix-caption-names-iphone/index.html"
+  },
+  {
+    "slug": "guides/convert-4k-hdr-to-4k-sdr-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Convert 4K HDR Video to 4K SDR on iPhone",
+    "description": "Choose 4K for the SDR export and compare its pixel dimensions with the HDR original. Keep both versions for their intended destinations.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6812821310",
+    "direct": "Choose a 4K output and convert to SDR, then compare the saved clip's dimensions with the original.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Separate dimensions from brightness",
+        "body": "4K describes the frame size. HDR describes the way a video stores and presents a range of brightness. The same 3840 × 2160 frame size can appear in both an HDR original and an SDR copy. The conversion changes how bright parts of the scene fit into SDR."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open your HDR video information in Photos. Check the pixel dimensions, orientation and duration so you have the right source."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the clip in VideoFix: HDR Video Converter. Choose the HDR-to-SDR conversion and select 4K output. Export a copy. Leave the optional maximum size unset for the first check if the destination has no limit."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the saved SDR copy. Compare its width and height with the original, then check faces and bright highlights in the player you will use. Check vertical clips with their displayed orientation in mind."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep a master and a delivery copy",
+        "body": "Space Sheep Studio develops VideoFix for iPhone and iPad. The app re-encodes HDR input to H.264 in Rec.709 SDR. Even at matching dimensions, the output can differ in highlight detail, file size and compression. Save the original if you will need an HDR version or another edit later."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-hk/102241"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/VideoEditing/comments/1v4d6fv/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/hdr-tone-mapping-highlights/"
+      }
+    ],
+    "figure": "/assets/guides/convert-4k-hdr-to-4k-sdr-iphone.webp",
+    "figureAlt": "A camera film still with a 4K label and separate HDR and SDR delivery tags.",
+    "figureCaption": "AI illustration of two delivery versions. This image does not display HDR or an export comparison.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "convert-4k-hdr-to-4k-sdr-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A camera film still with a 4K label and separate HDR and SDR delivery tags.",
+        "caption": "AI illustration of two delivery versions. This image does not display HDR or an export comparison."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/convert-4k-hdr-to-4k-sdr-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/hdr-tone-mapping-highlights/index.html"
+  },
+  {
+    "slug": "guides/combine-storyboard-frames-one-image-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make a Storyboard Contact Sheet from iPhone Photos",
+    "description": "Arrange a few shot photos in a grid and export one review image so someone can follow your planned sequence on a phone.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6810266264",
+    "direct": "Put a few storyboard frames in reading order in a grid, then send the saved image as a review sheet.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Show one action in order",
+        "body": "Use a frame for each beat you want someone to review. A short sequence for a coffee video could show an empty cup, coffee going in, milk being poured and the finished cup. A contact sheet makes the order easy to review at a glance."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Choose two to six shot photos or sketches from Photos. Use frames that show what changes. Leave extra takes out of the first review sheet."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Combine Photos: Stitch & Grid and arrange the images in a grid. For an English reading order, start at the upper left and go across each row. Reposition a photo if the layout clips an important hand, prop or edge."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a JPEG or PNG and open it at phone width. If a shot is hard to read, use fewer frames per sheet. Give the sheet a simple name and include any notes in the message that accompanies it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check continuity in the saved image",
+        "body": "Compare adjacent frames for changes in prop position or lighting. Keep the individual frames so you can revise the sheet once the sequence changes. Space Sheep Studio develops Combine Photos for iPhone. It makes a single review image from 2–30 inputs and exports up to 3000 pixels wide."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/imovie-iphone/add-media-to-storyboard-projects-kna088f6fb9b/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://fuser.studio/tools/contact-sheet"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/collage-vs-carousel/"
+      }
+    ],
+    "figure": "/assets/guides/combine-storyboard-frames-one-image-iphone.webp",
+    "figureAlt": "A four-frame coffee storyboard shows an empty cup, coffee, milk and the finished drink.",
+    "figureCaption": "AI example of a storyboard contact sheet. It shows a planned sequence.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "combine-storyboard-frames-one-image-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A four-frame coffee storyboard shows an empty cup, coffee, milk and the finished drink.",
+        "caption": "AI example of a storyboard contact sheet. It shows a planned sequence."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-storyboard-frames-one-image-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/collage-vs-carousel/index.html"
+  },
+  {
+    "slug": "guides/check-app-block-schedule-after-time-zone-change",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check Your iPhone App Block After a Time-Zone Change",
+    "description": "Verify the iPhone's local clock and test the next schedule boundary after travel. Edit the scheduled time if you need a different local window.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6758529772",
+    "direct": "Check your iPhone's local time first, then verify the app block at its next scheduled start. Adjust the rule if its time no longer fits your routine.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Decide which local hours you want",
+        "body": "A block from 9 to 11 may make sense at home and need a different window while you travel. Write down the hours you want at the destination. Decide whether you need the same local hours or need to align with a routine back home."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check Date & Time on your iPhone. Confirm the time and zone show the place you intend to use for the schedule."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Dying Soon: Screen Time Limit. Check the time, selected days and apps for the rule. Edit the rule if the local hours need to change. Keep track of the old hours if you plan to restore them after the trip."
+      },
+      {
+        "id": "step-3",
+        "text": "Try one selected app at the next start of the window. Check again at the end if you need the app available promptly. If another rule also covers it, check the times and app list for both."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Start with a low-stakes check",
+        "body": "Pick a distracting app you can keep closed for the test. Leave important travel and communication apps available. Space Sheep Studio develops Dying Soon for iPhone. It includes one recurring rule and offers additional rules with Pro. Checking your own schedule helps you verify what happens after the clock changes."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-gb/101619"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://appblock.app/why-did-my-schedule-times-shift-after-a-time-zone-or-daylight-saving-time-change/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/separate-iphone-app-block-schedules/"
+      }
+    ],
+    "figure": "/assets/guides/check-app-block-schedule-after-time-zone-change.webp",
+    "figureAlt": "A traveler checks a phone alongside two local time notes and a train ticket.",
+    "figureCaption": "AI illustration of checking local time after travel.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "check-app-block-schedule-after-time-zone-change",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A traveler checks a phone alongside two local time notes and a train ticket.",
+        "caption": "AI illustration of checking local time after travel."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/check-app-block-schedule-after-time-zone-change.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/separate-iphone-app-block-schedules/index.html"
+  },
+  {
+    "slug": "guides/pdf-watermark-mixed-light-dark-page-backgrounds",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check a PDF Watermark on Light and Dark Pages",
+    "description": "Preview your watermark on both the lightest and darkest pages in the same PDF. Keep one setting only if the mark and the page remain readable.",
+    "reviewed": "2026-12-04",
+    "published": "2026-12-04",
+    "appId": "6769761016",
+    "direct": "Test one watermark color and opacity on the lightest and darkest pages before exporting. Use both checks to decide whether one setting works for the document.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use the real page colors",
+        "body": "A report can have a white text page and a dark photo cover in the same file. A pale mark that reads well on the cover can almost disappear on the white page. A dark mark that reads on the white page can vanish over the photo."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the clean source in PDF Watermark & Stamp. Enter the text and choose a centered or repeated mark based on how much of the page you want to cover."
+      },
+      {
+        "id": "step-2",
+        "text": "Preview the cover, a light body page and the densest page. Adjust color and opacity, then repeat those checks. Inspect important text near the mark as closely as the mark itself."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a separate copy and open it with normal page colors in the reader you expect the recipient to use. Check the mark again on the light and dark pages."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If one setting does not work on every page",
+        "body": "Try a shorter mark or the other layout from the same clean source. If the recipient accepts separate files, you can use a separate setting for each file. Space Sheep Studio develops PDF Watermark & Stamp for iPhone. It supports color, opacity and page previews. Export tools require Pro."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/in/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.adobe.com/in/acrobat/roc/blog/add-a-watermark-to-a-pdf"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-watermark-dark-mode-check/"
+      }
+    ],
+    "figure": "/assets/guides/pdf-watermark-mixed-light-dark-page-backgrounds.webp",
+    "figureAlt": "A dark photographic cover and white report page with the same review mark.",
+    "figureCaption": "AI illustration of different backgrounds in one document. Check the actual watermark in your export.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "pdf-watermark-mixed-light-dark-page-backgrounds",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A dark photographic cover and white report page with the same review mark.",
+        "caption": "AI illustration of different backgrounds in one document. Check the actual watermark in your export."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/pdf-watermark-mixed-light-dark-page-backgrounds.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
+    },
+    "discoveryBacklink": "guides/pdf-watermark-dark-mode-check/index.html"
   }
 ]

@@ -1210,6 +1210,94 @@
       "locales": [],
       "translation_date": "2026-12-02",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "check-48mp-proraw-jpeg-pixel-dimensions",
+      "slug": "guides/check-48mp-proraw-jpeg-pixel-dimensions",
+      "component": "article-check-48mp-proraw-jpeg-pixel-dimensions",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "convert-wav-mp3-car-usb-iphone",
+      "slug": "guides/convert-wav-mp3-car-usb-iphone",
+      "component": "article-convert-wav-mp3-car-usb-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "estimate-10mb-video-budget-iphone",
+      "slug": "guides/estimate-10mb-video-budget-iphone",
+      "component": "article-estimate-10mb-video-budget-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "photo-print-detail-crop-proof-iphone",
+      "slug": "guides/photo-print-detail-crop-proof-iphone",
+      "component": "article-photo-print-detail-crop-proof-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "selfie-fill-shadow-window-side",
+      "slug": "guides/selfie-fill-shadow-window-side",
+      "component": "article-selfie-fill-shadow-window-side",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "merge-new-scan-into-existing-pdf-iphone",
+      "slug": "guides/merge-new-scan-into-existing-pdf-iphone",
+      "component": "article-merge-new-scan-into-existing-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "review-auto-captions-over-background-music",
+      "slug": "guides/review-auto-captions-over-background-music",
+      "component": "article-review-auto-captions-over-background-music",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "convert-4k-hdr-to-4k-sdr-iphone",
+      "slug": "guides/convert-4k-hdr-to-4k-sdr-iphone",
+      "component": "article-convert-4k-hdr-to-4k-sdr-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-storyboard-frames-one-image-iphone",
+      "slug": "guides/combine-storyboard-frames-one-image-iphone",
+      "component": "article-combine-storyboard-frames-one-image-iphone",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "check-app-block-schedule-after-time-zone-change",
+      "slug": "guides/check-app-block-schedule-after-time-zone-change",
+      "component": "article-check-app-block-schedule-after-time-zone-change",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "pdf-watermark-mixed-light-dark-page-backgrounds",
+      "slug": "guides/pdf-watermark-mixed-light-dark-page-backgrounds",
+      "component": "article-pdf-watermark-mixed-light-dark-page-backgrounds",
+      "locales": [],
+      "translation_date": "2026-12-04",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
