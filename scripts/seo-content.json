@@ -17251,7 +17251,12 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
     },
-    "discoveryBacklink": "guides/hdr-tone-mapping-highlights/index.html"
+    "discoveryBacklink": "guides/hdr-tone-mapping-highlights/index.html",
+    "video": {
+      "id": "nOh1TqPG5SI",
+      "title": "Watch a 4K HDR clip stay 4K in an SDR export",
+      "poster": "/assets/guides/convert-4k-hdr-to-4k-sdr-iphone-video-preview.jpg"
+    }
   },
   {
     "slug": "guides/combine-storyboard-frames-one-image-iphone",
