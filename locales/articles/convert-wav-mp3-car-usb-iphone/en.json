@@ -9,7 +9,7 @@
   "cards.decision.body": "Look in the owner's manual for the exact stereo model. Find the section for USB audio. Some models limit sample rates, bitrates, drive formats or folder depth. An MP3 file that plays on your phone can still be outside that list.",
   "sections.detail-1.heading": "If the stereo skips the file",
   "sections.detail-1.body": "Compare your export with an MP3 you already know plays from that drive. If neither works, inspect the USB connection and drive format first. If only the new one fails, compare the export settings with the manual. Space Sheep Studio develops Audio Compressor for iPhone and iPad. Keep the WAV for future edits and use the MP3 as the playback copy.",
-  "sources.reference.label": "Reference from www.sony.com",
+  "sources.reference.label": "Kenwood KMM-104 audio file specifications",
   "sources.reader-question.label": "Public reader discussion",
   "sources.store.label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
   "related.related.label": "Related practical guide",
