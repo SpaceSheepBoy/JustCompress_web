@@ -17533,5 +17533,189 @@
       "provenance": "Built-in imagegen, 2026-12-03. Original and full prompt retained in growth/output/seo-agent/2026-12-04/."
     },
     "discoveryBacklink": "guides/pdf-watermark-dark-mode-check/index.html"
+  },
+  {
+    "slug": "guides/compress-podcast-mp3-for-upload-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a Podcast MP3 for Upload on iPhone",
+    "description": "Make a smaller podcast MP3 on iPhone. Check your host’s upload limit, estimate a bitrate budget, and listen to the finished copy before uploading.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6769563659",
+    "direct": "Export a smaller MP3 copy from your podcast master, then check its file size and sound before uploading it to your host.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with the upload limit",
+        "body": "Check which formats and bitrates your host accepts, and whether the limit applies to one file or to your monthly storage. A size limit and an audio specification are separate checks. Apple Podcasts accepts MP3 for RSS feed audio, but your hosting service can set its own upload rules."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the finished master. If you have a WAV and a compressed MP3, start with the WAV so you do not have to compress the same audio twice."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the master in Audio Compressor MP3 Converter on iPhone, select MP3 and use audio compression to export a smaller copy. Save it under a new name. Space Sheep Studio develops the app for iPhone and iPad."
+      },
+      {
+        "id": "step-3",
+        "text": "Check the saved copy in Files. Listen to the opening, a quiet speaker, and a section with music or overlapping voices. If the file is too big, export again from the master with stronger compression and repeat the check."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Estimate the size before exporting",
+        "body": "For a 60-minute episode under a decimal 50 MB limit, the overall bitrate budget is about 111 kbps before tags or artwork. A 96 kbps audio stream would take about 43 MB for that hour. Use the estimate only if the host accepts that setting, then check the actual exported file. If the host requires a bitrate that exceeds the budget, check whether it permits a shorter episode or a larger upload."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from podcasters.apple.com",
+        "url": "https://podcasters.apple.com/support/893-audio-requirements"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/podcasting/comments/1ehrwug/"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Why MP3 files of the same length can differ in size",
+        "url": "/guides/why-same-length-mp3-files-differ-size/"
+      }
+    ],
+    "figure": "/assets/guides/compress-podcast-mp3-for-upload-iphone.webp",
+    "figureAlt": "A microphone on a podcast recording desk beside printed notes marked Master and Upload copy.",
+    "figureCaption": "AI illustration of a podcast recording desk. Keep the master and check the size of the upload copy.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compress-podcast-mp3-for-upload-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A microphone on a podcast recording desk beside printed notes marked Master and Upload copy.",
+        "caption": "AI illustration of a podcast recording desk. Keep the master and check the size of the upload copy."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-podcast-mp3-for-upload-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/why-same-length-mp3-files-differ-size/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-self-tape-to-sdr-mp4",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make an SDR MP4 From an iPhone HDR Self-Tape",
+    "description": "Convert an HDR audition video to an SDR MP4 on iPhone and check both the exported clip and the casting preview before you submit.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6812821310",
+    "direct": "If your iPhone self-tape is HDR, export a standard SDR MP4 and compare that copy with the casting preview before you submit.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the original first",
+        "body": "Compare the same moment in Photos and in the upload preview. The page may handle HDR differently from your phone. Confirm that the source is HDR before converting. If your face is already overexposed in the original clip, review your exposure or retake the scene."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original. Open one take in VideoFix: HDR Video Converter and use Repair video color to make an H.264 MP4 with Rec.709 SDR color. Space Sheep Studio develops VideoFix for iPhone and iPad."
+      },
+      {
+        "id": "step-2",
+        "text": "Play the exported copy before uploading. Check the brightest parts of your face, the backdrop, and the sound. Give the copy a distinct name so you can select the right file."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the casting invitation and follow its file and naming instructions. Upload each scene or slate separately if requested. Review the finished site preview before submitting."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the preview is still wrong",
+        "body": "Actors Access suggests trying MP4 for upload problems. The SDR export gives the site a standard color source, but it can still process the file again. If the saved file already looks wrong, stop and check the source. If only the site preview looks wrong, use the uploader’s playback or upload help."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from actorsaccess.freshdesk.com",
+        "url": "https://actorsaccess.freshdesk.com/support/solutions/articles/17000076234-actors-tips-for-uploading-video"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/acting/comments/1vqj2zr/uploading_selftapes_to_aa_ruins_quality_how_do_i/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Convert 4K HDR to 4K SDR on iPhone",
+        "url": "/guides/convert-4k-hdr-to-4k-sdr-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-self-tape-to-sdr-mp4.webp",
+    "figureAlt": "An actor framed against a plain backdrop in a home self-tape setup, with an iPhone on a tripod.",
+    "figureCaption": "AI illustration of a self-tape setup. Check your own exported clip and casting preview.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-hdr-self-tape-to-sdr-mp4",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An actor framed against a plain backdrop in a home self-tape setup, with an iPhone on a tripod.",
+        "caption": "AI illustration of a self-tape setup. Check your own exported clip and casting preview."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-self-tape-to-sdr-mp4.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/convert-4k-hdr-to-4k-sdr-iphone/index.html"
   }
 ]

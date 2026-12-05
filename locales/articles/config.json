@@ -1298,6 +1298,22 @@
       "locales": [],
       "translation_date": "2026-12-04",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-podcast-mp3-for-upload-iphone",
+      "slug": "guides/compress-podcast-mp3-for-upload-iphone",
+      "component": "article-compress-podcast-mp3-for-upload-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-self-tape-to-sdr-mp4",
+      "slug": "guides/iphone-hdr-self-tape-to-sdr-mp4",
+      "component": "article-iphone-hdr-self-tape-to-sdr-mp4",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
