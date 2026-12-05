@@ -17901,5 +17901,649 @@
       "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
     },
     "discoveryBacklink": "guides/hdr-jpeg-gain-map-iphone/index.html"
+  },
+  {
+    "slug": "guides/scan-double-sided-paper-one-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Scan Both Sides of Paper Into One PDF on iPhone",
+    "description": "Scan each front and back in reading order, then check the saved PDF for missing sides, upside-down pages, and the correct count.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6769762323",
+    "direct": "Scan the front and back of each sheet before you move to the next sheet. Keep the same scan session open and save it as one PDF.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Count the sides you need",
+        "body": "For a three-sheet contract printed on both sides, expect six pages in the PDF. If some backs are blank, check whether the recipient wants them included. Write down any printed page numbers that must appear in order."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Use Scan to PDF in PDF Compressor: Sign & Merge on iPhone. Lay the first sheet flat and capture its front. Check that the corners and small text are visible."
+      },
+      {
+        "id": "step-2",
+        "text": "Flip that same sheet and capture the back. Rotate the sheet before capture if the back reads upside down. Move the scanned sheet to a separate stack and repeat with the next sheet."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the scan to Files. Open that copy and check the thumbnail order. For each sheet, the back should immediately follow its front. Check the last side and the count before sending."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If you scanned all fronts first",
+        "body": "For a small document, capture the sheets again in reading order. Joining a PDF of fronts to a PDF of backs puts one group after the other. Space Sheep Studio develops PDF Compressor for iPhone."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/108963"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/Paperlessngx/comments/1l0tapr/"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Scan Several Paper Pages Into One PDF on iPhone",
+        "url": "/guides/scan-several-paper-pages-one-pdf-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/scan-double-sided-paper-one-pdf-iphone.webp",
+    "figureAlt": "Hands turn a page on a desk beside two separate stacks of paper.",
+    "figureCaption": "AI illustration of a front-and-back scan setup. Move each sheet aside after you capture both sides.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "scan-double-sided-paper-one-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Hands turn a page on a desk beside two separate stacks of paper.",
+        "caption": "AI illustration of a front-and-back scan setup. Move each sheet aside after you capture both sides."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/scan-double-sided-paper-one-pdf-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/scan-several-paper-pages-one-pdf-iphone/index.html"
+  },
+  {
+    "slug": "guides/take-a-break-from-iphone-apps-without-deleting",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Take a Break From iPhone Apps Without Deleting Them",
+    "description": "Temporarily block selected iPhone apps, check what still opens, and confirm the apps return when your break ends.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6758529772",
+    "direct": "Use a temporary app block to pause access while keeping the apps installed. Start with one short break so you can check what happens when it ends.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick what needs to remain available",
+        "body": "Choose the apps you want to pause. Leave any separate app that you use for essential tasks out of the selection. If you also use a distracting service through a browser, blocking its native app alone can leave that route open."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Dying Soon: Screen Time Limit. Allow the requested Screen Time access and select the apps you want to pause. Space Sheep Studio develops the app for iPhone."
+      },
+      {
+        "id": "step-2",
+        "text": "Use Block Now to try a 30-minute session. Open one selected app to check the restriction, then open a separate app you still need."
+      },
+      {
+        "id": "step-3",
+        "text": "When the session ends, open the selected app again. It should still be installed. If access remains blocked, check whether a separate schedule or Screen Time rule is also active."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Repeat the break on other days",
+        "body": "Set a recurring rule if you want a break at the same time each day. Confirm the selected days and end time before relying on it. Pause or remove the recurring rule in the app when the break is over. Keep the apps on your phone."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1mdk0fc/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Scheduled App Block or Daily Time Limit?",
+        "url": "/guides/app-block-start-time-vs-daily-limit/"
+      }
+    ],
+    "figure": "/assets/guides/take-a-break-from-iphone-apps-without-deleting.webp",
+    "figureAlt": "A phone set face down beside a book and a small clock on a table.",
+    "figureCaption": "AI illustration of a planned phone break. Check access before and after the block.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "take-a-break-from-iphone-apps-without-deleting",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone set face down beside a book and a small clock on a table.",
+        "caption": "AI illustration of a planned phone break. Check access before and after the block."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/take-a-break-from-iphone-apps-without-deleting.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/app-block-start-time-vs-daily-limit/index.html"
+  },
+  {
+    "slug": "guides/mark-superseded-pdf-drawings-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Mark Superseded PDF Drawings on iPhone",
+    "description": "Mark a copy of an obsolete drawing set with a clear PDF watermark. Confirm the revision before exporting and check each sheet afterward.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6769761016",
+    "direct": "Export a separate copy of the old drawing set with a visible SUPERSEDED watermark on every page. Check that the mark applies to the whole PDF before you export.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the revision first",
+        "body": "Compare the title block and the issue date with your current set. If only some sheets were replaced, use the project’s approved process for those sheets. A watermark across the whole file would also label sheets that are still current."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open a copy of the obsolete set in PDF Watermark & Stamp on iPhone. Use the required wording. If your project allows free text, SUPERSEDED is a clear label. Space Sheep Studio develops the app."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a centered or repeated mark. Preview each page for visibility, especially where linework or a title block sits under the mark. Use a setting that leaves the revision information readable."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a separate PDF and open it to check every sheet. Keep the current issue separately and identify the archived copy by its revision and marked status in its filename."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the approved record",
+        "body": "Follow the project’s document-control rules. A visible watermark helps readers recognize an old copy. The project record still determines which drawing can be used."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from epg.modot.org",
+        "url": "https://epg.modot.org/forms/CM/Bluebeam_Revu_2015_Training_Manual.pdf#page=246"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.bluebeam.com/discussion/6555/revisions-not-working-in-sets"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Choose clear watermark text for a PDF copy",
+        "url": "/guides/pdf-purpose-watermark-text/"
+      }
+    ],
+    "figure": "/assets/guides/mark-superseded-pdf-drawings-iphone.webp",
+    "figureAlt": "An illustrative blueprint and draft roll on a desk with a printed Superseded label laid on one sheet.",
+    "figureCaption": "AI illustration of an obsolete drawing copy. The label is an example, with no project information.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "mark-superseded-pdf-drawings-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An illustrative blueprint and draft roll on a desk with a printed Superseded label laid on one sheet.",
+        "caption": "AI illustration of an obsolete drawing copy. The label is an example, with no project information."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/mark-superseded-pdf-drawings-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/pdf-purpose-watermark-text/index.html"
+  },
+  {
+    "slug": "guides/batch-4x6-print-files-check-crops-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check a Batch of 4 × 6 Print Files on iPhone",
+    "description": "Prepare portrait and landscape photos for one 4 × 6 print order. Review each crop and verify the exported files before upload.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6822865782",
+    "direct": "Use one 4 × 6 print target across the batch and check every crop before delivery. Verify portrait and landscape files in their actual orientations.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the lab instructions first",
+        "body": "For a 300 DPI target, a portrait image has 1200 × 1800 pixels after crop. A landscape image has 1800 × 1200. Both fit the same paper when you rotate it. If the lab asks for another target, use the lab’s instructions."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the batch in DPI: Photo Print Prep on iPhone. Choose the 4 × 6 target and the lab’s required DPI. Space Sheep Studio develops DPI."
+      },
+      {
+        "id": "step-2",
+        "text": "Review each photo’s crop. Look at the top and bottom of portrait photos and at both edges of landscape photos. Move the crop if a face or important detail sits near an edge. If a cropped photo lacks pixels, decide whether to recrop or use a lower DPI accepted by the lab."
+      },
+      {
+        "id": "step-3",
+        "text": "Export and open the verification report. Read the actual dimensions and both DPI axes for each file. Open any flagged image and review the crop before sending it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Review the lab’s preview",
+        "body": "Check portrait and landscape images in the order preview. A borderless setting can trim the edges again. If the preview cuts off important detail, revise that image before paying for the batch."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from justcompress.online",
+        "url": "https://justcompress.online/apps/dpi/support/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.lightroomqueen.com/community/threads/exported-4x6-photos-not-printing-at-photo-lab-with-correct-crop.18140/"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "4 × 6 Photo at 300 DPI: Start with 1200 × 1800 Pixels",
+        "url": "/guides/4x6-photo-pixels-300-dpi/"
+      }
+    ],
+    "figure": "/assets/guides/batch-4x6-print-files-check-crops-iphone.webp",
+    "figureAlt": "A set of separate portrait and landscape photo prints arranged on a table.",
+    "figureCaption": "AI illustration of one print size in two orientations. Review each exported crop before sending the batch.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "batch-4x6-print-files-check-crops-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A set of separate portrait and landscape photo prints arranged on a table.",
+        "caption": "AI illustration of one print size in two orientations. Review each exported crop before sending the batch."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/batch-4x6-print-files-check-crops-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/4x6-photo-pixels-300-dpi/index.html"
+  },
+  {
+    "slug": "guides/check-numbers-in-auto-captions-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check Numbers in iPhone Auto Captions Before Export",
+    "description": "Listen for numbers and units that auto captions can mishear. Correct the transcript and verify the exported captions against the video.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6770354079",
+    "direct": "Replay each number with its unit, compare it with your source notes, and correct the caption before you export.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Listen to the complete phrase",
+        "body": "Fifteen and fifty can sound alike, especially in a fast sentence. Check the word just after the number as well. If a tutorial says 15 seconds, a caption that says 50 seconds changes what the viewer will do."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Generate captions in Subtitle Maker: Just Captions on iPhone. Play the section around the number and listen for the full phrase. Space Sheep Studio develops Just Captions."
+      },
+      {
+        "id": "step-2",
+        "text": "Compare the speech with your script, recipe, measurement, or displayed number. Edit the transcript to match what the speaker says. If the speaker actually said the wrong number, fix the clip or make the correction clear to the viewer."
+      },
+      {
+        "id": "step-3",
+        "text": "Preview the captioned section and then watch the exported file. Confirm that the number and unit are easy to read and that any graphic on screen gives the same instruction."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the numbers that change the action",
+        "body": "Give quantities, durations, prices, and step numbers a separate pass. If a number is unclear and you cannot verify it from the audio or source material, check with the speaker before you publish."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.google.com",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en"
+      },
+      {
+        "id": "reader-question",
+        "label": "Speech recognition study",
+        "url": "https://www.cs.brandeis.edu/~cs136a/Speech_systems/BBN-LIMSI_ieee06.pdf#page=7"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Auto Captions Got a Name Wrong? Correct It Before Export",
+        "url": "/guides/fix-caption-names-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/check-numbers-in-auto-captions-iphone.webp",
+    "figureAlt": "A kitchen timer and two printed notes that read 15 seconds and 50 seconds.",
+    "figureCaption": "AI illustration of a number pair that calls for a second listen.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "check-numbers-in-auto-captions-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A kitchen timer and two printed notes that read 15 seconds and 50 seconds.",
+        "caption": "AI illustration of a number pair that calls for a second listen."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/check-numbers-in-auto-captions-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/fix-caption-names-iphone/index.html"
+  },
+  {
+    "slug": "guides/combine-item-measurement-photos-one-image-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Send Item and Measurement Photos as One Image on iPhone",
+    "description": "Pair a full item photo with a clear measurement close-up. Combine the two on iPhone and check the ruler in the saved image before sending.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6810266264",
+    "direct": "Combine an overview of the item and a close-up of the measurement in one image. Open the saved file to check that the buyer can read the marks.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Show where the measurement starts",
+        "body": "For a flat garment, show the full garment in one photo. In the close-up, put the tape flat across the part you measured. Include the start and end points or send the measurement and units in the message as well."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Take the overview and close-up from straight above so the tape is easy to read. Keep both photos in Photos."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the two images in Combine Photos: Stitch & Grid and choose a vertical layout. Put the overview first. Adjust the close-up until the start and end of the tape are visible. Space Sheep Studio develops Combine Photos for iPhone."
+      },
+      {
+        "id": "step-3",
+        "text": "Export the image and open it at phone width. If small numbers are hard to read, send the original close-up too and type the size with its units."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the right file for the channel",
+        "body": "The combined image is useful when sending one picture to a buyer. If the marketplace calls for separate pictures, upload the original views in the listing. Keep the main product photo clear."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.ebay.com",
+        "url": "https://www.ebay.com/help/selling/listings/adding-pictures-listing?id=4148"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.ebay.com/forum/selling-57920/topic/measurements-and-size-comparisons-when-selling-items-146364/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Compare Two Photos Side by Side on iPhone",
+        "url": "/guides/compare-two-photos-side-by-side-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/combine-item-measurement-photos-one-image-iphone.webp",
+    "figureAlt": "A folded shirt laid flat with a measuring tape on a table.",
+    "figureCaption": "AI illustration of an item measurement. Photograph the actual marks on your measuring tape.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "combine-item-measurement-photos-one-image-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A folded shirt laid flat with a measuring tape on a table.",
+        "caption": "AI illustration of an item measurement. Photograph the actual marks on your measuring tape."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-item-measurement-photos-one-image-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/compare-two-photos-side-by-side-iphone/index.html"
+  },
+  {
+    "slug": "guides/even-screen-light-two-person-iphone-selfie",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Light Both Faces in a Two-Person iPhone Selfie",
+    "description": "Use the front-camera preview to check two faces before you take a selfie. Adjust distance and screen light together in a dim room.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6778131414",
+    "direct": "Start with both faces about the same distance from the iPhone. Then raise the screen fill light until you can see both clearly in the preview.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check where each person stands",
+        "body": "If one person is closer to the phone, that face can receive more of its light. Ask the closer person to move back until both faces are roughly level. Keep both people in the frame and watch the shadow under each person’s eyes."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open GlowPop: Selfie Glow Camera. Use its front-camera view and start with low neutral screen light. Space Sheep Studio develops GlowPop for iPhone."
+      },
+      {
+        "id": "step-2",
+        "text": "Align both faces at a similar distance and check the framing. Raise the brightness a little at a time. If either person squints or loses highlight detail, lower the screen light and turn toward a soft room lamp."
+      },
+      {
+        "id": "step-3",
+        "text": "Take one test photo. Compare both faces in the saved copy before you take more. If one face is still dark, check whether a lamp or window is lighting only one side."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use a larger light when you move back",
+        "body": "If you need to hold the phone farther away to fit everyone, its screen can provide less fill. Turn both people toward the same soft room light and use the screen only for a little extra light."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/take-a-selfie-iph1b88429a6/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Group selfie lighting guidance",
+        "url": "https://www.ulanzi.com/en-jp/blogs/knowledges/group-selfie-lighting-move-phone-light-back"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Use Screen Fill Light for Selfies in a Dim Room",
+        "url": "/guides/screen-fill-light-selfies/"
+      }
+    ],
+    "figure": "/assets/guides/even-screen-light-two-person-iphone-selfie.webp",
+    "figureAlt": "Two conceptual portraits with the same framing showing a staggered pair above and both people at a similar distance below.",
+    "figureCaption": "AI illustration of face placement. Check both faces in your own preview before adjusting the light.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "even-screen-light-two-person-iphone-selfie",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two conceptual portraits with the same framing showing a staggered pair above and both people at a similar distance below.",
+        "caption": "AI illustration of face placement. Check both faces in your own preview before adjusting the light."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/even-screen-light-two-person-iphone-selfie.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
   }
 ]

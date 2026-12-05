@@ -1330,6 +1330,62 @@
       "locales": [],
       "translation_date": "2026-12-05",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "scan-double-sided-paper-one-pdf-iphone",
+      "slug": "guides/scan-double-sided-paper-one-pdf-iphone",
+      "component": "article-scan-double-sided-paper-one-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "take-a-break-from-iphone-apps-without-deleting",
+      "slug": "guides/take-a-break-from-iphone-apps-without-deleting",
+      "component": "article-take-a-break-from-iphone-apps-without-deleting",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "mark-superseded-pdf-drawings-iphone",
+      "slug": "guides/mark-superseded-pdf-drawings-iphone",
+      "component": "article-mark-superseded-pdf-drawings-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "batch-4x6-print-files-check-crops-iphone",
+      "slug": "guides/batch-4x6-print-files-check-crops-iphone",
+      "component": "article-batch-4x6-print-files-check-crops-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "check-numbers-in-auto-captions-iphone",
+      "slug": "guides/check-numbers-in-auto-captions-iphone",
+      "component": "article-check-numbers-in-auto-captions-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-item-measurement-photos-one-image-iphone",
+      "slug": "guides/combine-item-measurement-photos-one-image-iphone",
+      "component": "article-combine-item-measurement-photos-one-image-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "even-screen-light-two-person-iphone-selfie",
+      "slug": "guides/even-screen-light-two-person-iphone-selfie",
+      "component": "article-even-screen-light-two-person-iphone-selfie",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
