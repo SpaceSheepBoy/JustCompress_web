@@ -17717,5 +17717,189 @@
       "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
     },
     "discoveryBacklink": "guides/convert-4k-hdr-to-4k-sdr-iphone/index.html"
+  },
+  {
+    "slug": "guides/compress-60fps-sports-video-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a 60 FPS Sports Video on iPhone",
+    "description": "Make a smaller iPhone sports clip while keeping 60 FPS. Compare the export size and watch a fast play before sharing it.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6769563339",
+    "direct": "Keep the original frame rate at 60 FPS and lower the video quality setting to make a smaller sharing copy. Then check fast motion and the actual file size.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Test one fast play",
+        "body": "Pick a clip that includes a quick pass or camera pan. Fine details like jersey numbers and the ball’s edge are easier to lose there. A file can still say 60 FPS even when heavy compression blurs the action."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original in Photos. In Phone Cleaner: Photo & Video, open the 60 FPS clip in video compression. Space Sheep Studio develops the app for iPhone."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose the 60 FPS output and a smaller quality preset. Leave playback speed unchanged. Pick MP4 with H.264 if the receiver asks for broad compatibility."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare the original and export sizes. Play the export at normal speed and pause during a fast play. If the ball is hard to follow, try a higher quality setting from the original."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check what the recipient gets",
+        "body": "Preview the file you will actually share. A messaging service can compress a video again. If the recipient needs the original quality or frame rate for coaching, check whether their sharing service can deliver the file itself and ask them to verify a downloaded copy."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/127765"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/videography/comments/140znb8/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Want a Faster Video? Playback Speed and FPS Do Different Jobs",
+        "url": "/guides/video-speed-vs-frame-rate/"
+      }
+    ],
+    "figure": "/assets/guides/compress-60fps-sports-video-iphone.webp",
+    "figureAlt": "A youth soccer ball and players in motion during a quick pass on an outdoor pitch.",
+    "figureCaption": "AI illustration of a fast play. Use similar movement in your own clip to check the export.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compress-60fps-sports-video-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A youth soccer ball and players in motion during a quick pass on an outdoor pitch.",
+        "caption": "AI illustration of a fast play. Use similar movement in your own clip to check the export."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-60fps-sports-video-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/video-speed-vs-frame-rate/index.html"
+  },
+  {
+    "slug": "guides/make-sdr-photo-copy-before-messaging-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make an SDR Copy of an iPhone HDR Photo Before Sharing",
+    "description": "Export an SDR JPEG copy of an iPhone HDR photo before sending it in a message. Check the saved file and the received attachment.",
+    "reviewed": "2026-12-05",
+    "published": "2026-12-05",
+    "appId": "6816526877",
+    "direct": "Make an SDR JPEG copy from your HDR original, check that copy, and send it in your messaging app.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Look at the same detail",
+        "body": "Pick one bright area with detail, such as a cloud or a sunlit wall. A phone can show extra HDR brightness in Photos. The person receiving the image may view it in an app or on a screen that handles it differently."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original. Open it in PhotoFix, choose HDR to normal photo, then choose JPEG for a standard-range sharing copy. Space Sheep Studio develops PhotoFix."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the exported JPEG and check the bright areas and skin tones. When you select the attachment, confirm you have the JPEG copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the received attachment on the intended device if possible. Check the same detail and zoom level. A chat service can still resize or recompress the file."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the chat copy still looks different",
+        "body": "Compare the received attachment with your exported JPEG. Try saving and opening the attachment in a photo viewer to see whether the chat preview differs from the saved copy. If the service offers a file attachment option, use it when the recipient needs the JPEG file you exported."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from justcompress.online",
+        "url": "https://justcompress.online/apps/photofix/support/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1qpt1xl/can_someone_explain_to_me_the_point_of_apples_hdr/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Why an HDR JPEG Can Look Flat in Another Viewer",
+        "url": "/guides/hdr-jpeg-gain-map-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/make-sdr-photo-copy-before-messaging-iphone.webp",
+    "figureAlt": "Sunlit pale building and a bright cloud with visible texture in a vacation scene.",
+    "figureCaption": "AI illustration of bright detail to inspect in a sharing copy. This scene does not show an HDR or SDR export.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "make-sdr-photo-copy-before-messaging-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Sunlit pale building and a bright cloud with visible texture in a vacation scene.",
+        "caption": "AI illustration of bright detail to inspect in a sharing copy. This scene does not show an HDR or SDR export."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/make-sdr-photo-copy-before-messaging-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
+    },
+    "discoveryBacklink": "guides/hdr-jpeg-gain-map-iphone/index.html"
   }
 ]

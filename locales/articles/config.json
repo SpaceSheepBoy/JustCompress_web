@@ -1314,6 +1314,22 @@
       "locales": [],
       "translation_date": "2026-12-05",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-60fps-sports-video-iphone",
+      "slug": "guides/compress-60fps-sports-video-iphone",
+      "component": "article-compress-60fps-sports-video-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "make-sdr-photo-copy-before-messaging-iphone",
+      "slug": "guides/make-sdr-photo-copy-before-messaging-iphone",
+      "component": "article-make-sdr-photo-copy-before-messaging-iphone",
+      "locales": [],
+      "translation_date": "2026-12-05",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
