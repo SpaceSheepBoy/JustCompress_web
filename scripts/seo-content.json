@@ -18545,5 +18545,964 @@
       "provenance": "Built-in imagegen, 2026-12-05. Original and full prompt retained in growth/output/seo-agent/2026-12-05/."
     },
     "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-video-for-powerpoint",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Prepare an iPhone HDR Video for PowerPoint",
+    "description": "Make an SDR H.264 MP4 from an iPhone HDR clip, then check its audio and play it on the computer that will run your presentation.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6812821310",
+    "direct": "If PowerPoint rejects your iPhone HDR video, make an H.264 MP4 in Rec.709 SDR and test it inside the deck on the presentation computer.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the video and the audio",
+        "body": "Microsoft recommends H.264 video and AAC audio in an MP4. An MP4 filename alone does not tell you which codecs the file uses. Check the audio track too if the clip needs sound."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original HDR clip. Open a copy or select the original in VideoFix: HDR Video Converter, from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose Repair video color and export. VideoFix converts HDR input to Rec.709 SDR and saves an H.264 MP4. Choose a frame size that suits the slide."
+      },
+      {
+        "id": "step-3",
+        "text": "Move the export to the presentation computer. Insert it as a video in a copy of the deck. Check sound, motion and bright areas in slide show mode."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test the copy you will present",
+        "body": "If the movie has a linked file, include that file when you move the deck. If you embed the movie, check the resulting deck size before sending it. Play the deck from the same location and computer you plan to use. If the clip plays outside PowerPoint and fails inside it, check the presentation’s media settings before converting again."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.microsoft.com",
+        "url": "https://support.microsoft.com/en-us/powerpoint/powerpoint-cannot-insert-a-video-from-the-selected-file"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-video-for-powerpoint.webp",
+    "figureAlt": "A classroom projector showing a small garden video in a presentation slide.",
+    "figureCaption": "AI illustration. Test the converted file inside the deck on the display you will use.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "iphone-hdr-video-for-powerpoint",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A classroom projector showing a small garden video in a presentation slide.",
+        "caption": "AI illustration. Test the converted file inside the deck on the display you will use."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-video-for-powerpoint.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/fix-overlapping-speech-auto-captions",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check Auto Captions When Two People Talk at Once",
+    "description": "Review an interruption in your auto captions on iPhone. Correct the words you can confirm and check how the caption reads in the export.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6770354079",
+    "direct": "Replay the interruption and correct only the words you can confirm when two people talk at once.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Find where the voices overlap",
+        "body": "Listen once without reading. Then replay a few seconds with the caption in view. Speech recognition can turn fragments from two voices into a sentence that neither person said."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import the video and generate captions in Subtitle Maker: Just Captions, from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Find the disputed line in the transcript. Listen from just before the interruption to hear which words belong together. Edit the line to match the speech you can verify."
+      },
+      {
+        "id": "step-3",
+        "text": "If part of the speech is unclear, use a short cue if it helps the reader follow the scene. Follow any caption rules for your audience. Export a copy and watch that moment again."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Read the caption with the sound off",
+        "body": "Check whether the text makes an uncertain exchange seem definite. If both people are visible, their reactions can help viewers follow an interruption. If a speaker is off camera and you can identify them, add a short speaker label for clarity. Keep the line short enough to read during the interruption, especially when it appears for only a moment."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.google.com",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/add-speaker-labels-auto-captions-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/fix-overlapping-speech-auto-captions.webp",
+    "figureAlt": "Two interview guests begin speaking across a table at the same time.",
+    "figureCaption": "AI illustration of an interruption in a recorded discussion.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "fix-overlapping-speech-auto-captions",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two interview guests begin speaking across a table at the same time.",
+        "caption": "AI illustration of an interruption in a recorded discussion."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/fix-overlapping-speech-auto-captions.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/add-speaker-labels-auto-captions-iphone/index.html"
+  },
+  {
+    "slug": "guides/separate-jpg-photos-one-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Put Separate JPG Photos Into One PDF on iPhone",
+    "description": "Turn several JPG images into one PDF on iPhone. Put one photo on each page and check the page order before you send it.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6769762323",
+    "direct": "Convert each JPG to a one-page PDF, then merge those PDFs in the order you want people to read them.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the order before you merge",
+        "body": "Think of each JPG as a separate page. If you are sending photos of an item, put the full view first and the close-ups next. Use short numbered filenames for the temporary PDFs so you can identify each view from Files."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open JPG to PDF in PDF Compressor: Sign & Merge, from Space Sheep Studio. Create a one-page PDF for each photo and check that its orientation is correct."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Merge PDF. Choose the individual PDFs in reading order. Preview and export to a new file."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the saved copy from Files. Count the pages and swipe through them in order. Zoom into the smallest detail the recipient needs to read."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the source JPGs",
+        "body": "The PDF gives the recipient one document to open. Keep the JPGs in case they ask for an individual photo. If the recipient sets a file-size limit, check the final PDF in Files before attaching it. Further exports may require Pro. If the recipient expects text they can search, ask for their required format before sending a PDF made from photos."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/preview/combine-pdfs-prvw43696/mac"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/append-jpg-to-existing-pdf-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/separate-jpg-photos-one-pdf-iphone.webp",
+    "figureAlt": "Three photos of the same handmade ceramic mug show the whole object, its handle and its maker’s mark.",
+    "figureCaption": "AI illustration. Give each view its own page and put the full view first.",
+    "figureWidth": 1400,
+    "figureHeight": 467,
+    "i18n": {
+      "id": "separate-jpg-photos-one-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Three photos of the same handmade ceramic mug show the whole object, its handle and its maker’s mark.",
+        "caption": "AI illustration. Give each view its own page and put the full view first."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/separate-jpg-photos-one-pdf-iphone.webp",
+      "width": 1400,
+      "height": 467,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/append-jpg-to-existing-pdf-iphone/index.html"
+  },
+  {
+    "slug": "guides/jpeg-to-png-no-detail-recovery",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Does Converting a JPEG to PNG Bring Back Detail?",
+    "description": "Find out what a PNG copy of a JPEG can preserve, why it may use more space and when to export one on iPhone.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6816526877",
+    "direct": "A PNG can store the pixels decoded from a JPEG without another lossy encoding step. It cannot bring back detail lost in the earlier JPEG compression.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start from the best source",
+        "body": "A JPEG can lose fine texture or show blocks near hard edges after heavy compression. A PNG can store those same decoded pixels without another lossy compression step. Any softness or blocks already in the JPEG can still be visible in the PNG."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "If you have the original camera file or the original graphic, start there when the missing detail matters."
+      },
+      {
+        "id": "step-2",
+        "text": "If a form or editor needs PNG, choose the JPEG in PhotoFix: HDR to Normal Photos, from Space Sheep Studio. Select the PNG preset and check the preview before exporting."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the new file and check the area that matters at the same zoom. Verify the file type and size in Files before sending it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When does the PNG copy help?",
+        "body": "Use it to meet a PNG requirement or to keep an intermediate copy without another JPEG encoding step. For ordinary photo sharing, your existing JPEG can take less space. Keep the original in both cases. Check the destination’s size limit because similar-looking exports can have very different file sizes."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/TR/png-3/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/png-transparency-white-jpeg/"
+      }
+    ],
+    "figure": "/assets/guides/jpeg-to-png-no-detail-recovery.webp",
+    "figureAlt": "A bicycle with fine spokes and a patterned brick wall, shown as a single reference photo.",
+    "figureCaption": "AI illustration. Inspect fine edges in the source before choosing an export format.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "jpeg-to-png-no-detail-recovery",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A bicycle with fine spokes and a patterned brick wall, shown as a single reference photo.",
+        "caption": "AI illustration. Inspect fine edges in the source before choosing an export format."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/jpeg-to-png-no-detail-recovery.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/png-transparency-white-jpeg/index.html"
+  },
+  {
+    "slug": "guides/trim-interview-audio-before-transcription",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Trim an Interview File Before Sending It for Transcription",
+    "description": "Save the interview portion as a separate file on iPhone, check the cut points and record the time offset before sending it for transcription.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6769563659",
+    "direct": "Trim a copy to the interview portion and listen to both cut points before you send it for transcription.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Mark the opening and closing words",
+        "body": "Find the first question and the last answer the transcriber needs. Write down their times from the original recording. Include a little breathing room so you do not cut off the start of a word."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import the recording into Audio Compressor MP3 Converter, from Space Sheep Studio. Open its audio cutting tool and set the start and end around the interview."
+      },
+      {
+        "id": "step-2",
+        "text": "Export a new file in a format your transcriber accepts. Play the saved file near both ends. Check that the part you intended to leave out stays outside the cut."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Give the transcriber the time offset",
+        "body": "The trimmed file starts at zero. If you need timestamps that match the original, record where the cut starts. For example, if it starts at 02:15, a line at 00:30 in the new file begins at 02:45 in the original. Keep both files until the transcript is finished. If you need to omit a passage in the middle, send separate clips or use an editor that can remove that section."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.rev.com",
+        "url": "https://support.rev.com/hc/en-us/articles/360034612892-How-Do-I-Trim-an-Audio-File"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/trim-voice-memo-keep-original-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/trim-interview-audio-before-transcription.webp",
+    "figureAlt": "A field recorder, a microphone, and open notes at an interview desk.",
+    "figureCaption": "AI illustration. Write down the start time in the original recording before you make the copy.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "trim-interview-audio-before-transcription",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A field recorder, a microphone, and open notes at an interview desk.",
+        "caption": "AI illustration. Write down the start time in the original recording before you make the copy."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/trim-interview-audio-before-transcription.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/trim-voice-memo-keep-original-iphone/index.html"
+  },
+  {
+    "slug": "guides/watermark-standalone-pdf-cover-sheet",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Watermark Just the Cover of a PDF on iPhone",
+    "description": "Add a watermark to a standalone cover PDF and put it back in front of the body pages without stamping the rest of the document.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6769761016",
+    "direct": "Use a one-page cover PDF as the watermark input, then merge the marked cover with the unmarked body.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Separate the cover first",
+        "body": "PDF Watermark & Stamp from Space Sheep Studio adds a text mark to the PDF you give it. Start with a separate cover file. If you only have the full PDF, use a PDF page tool on copies to create one file with just the cover and another with the body."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the standalone cover in PDF Watermark & Stamp. Check that the preview shows only one page."
+      },
+      {
+        "id": "step-2",
+        "text": "Enter your short label and check that the title remains readable. Export the marked cover under a new name."
+      },
+      {
+        "id": "step-3",
+        "text": "With a PDF merge tool, place the marked cover first and the clean body second. Open the saved file and check page one, page two and the final page."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check what the recipient will see",
+        "body": "Make sure the cover appears just once and the body is complete. A cover label identifies the copy. If the recipient needs to identify individual pages after printing, a cover-only label will not travel with a detached page. If the body has a digital signature or needs a formal submission, check the recipient’s rules before changing the document."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/iphbf4977cff/ios"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/draft-watermark-pdf-readable/"
+      }
+    ],
+    "figure": "/assets/guides/watermark-standalone-pdf-cover-sheet.webp",
+    "figureAlt": "A printed project cover marked DRAFT beside a separate unmarked stack of body pages.",
+    "figureCaption": "AI illustration. Apply the mark to the cover before you join it to the body.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "watermark-standalone-pdf-cover-sheet",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A printed project cover marked DRAFT beside a separate unmarked stack of body pages.",
+        "caption": "AI illustration. Apply the mark to the cover before you join it to the body."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/watermark-standalone-pdf-cover-sheet.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/draft-watermark-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/make-photo-collage-iphone-lock-screen",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make a Photo Collage for the iPhone Lock Screen",
+    "description": "Arrange several pictures in one Lock Screen image. Check that the clock, widgets and wallpaper crop leave the important parts visible.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6810266264",
+    "direct": "Make one tall collage, then preview it on the iPhone Lock Screen before you save the wallpaper.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Leave room for the clock",
+        "body": "Start with a vertical layout. In the top photo, choose an area such as sky or an empty wall for the clock and any widgets. Put faces and small details lower in the layout. Leave space at the edges in case the wallpaper preview zooms in."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Select the photos in Combine Photos: Stitch & Grid, from Space Sheep Studio. Choose a tall arrangement and move the images until the important subjects fit."
+      },
+      {
+        "id": "step-2",
+        "text": "Export the result as one image. Open Settings, choose Wallpaper and add a new wallpaper from Photos. Select the collage."
+      },
+      {
+        "id": "step-3",
+        "text": "Check the actual preview. If a widget or the clock covers a face, move the photo or change the collage layout and export again."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Read it at Lock Screen size",
+        "body": "Wake your phone and look at the result at arm’s length. Use fewer panels if the individual photos are hard to recognize. iOS controls the wallpaper preview and crop. Keep the source photos so you can make a new version if you change the clock style or add widgets."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-au/102638"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ShowYourApp/comments/1xvjvz6/i_built_nine_forty_one_a_free_iphone_wallpaper/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/mix-portrait-landscape-photos-without-cropping/"
+      }
+    ],
+    "figure": "/assets/guides/make-photo-collage-iphone-lock-screen.webp",
+    "figureAlt": "An illustrative phone wallpaper combines a quiet sky area above two vertical travel photos.",
+    "figureCaption": "AI illustration. Leave room above the important parts for the Lock Screen clock.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "make-photo-collage-iphone-lock-screen",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An illustrative phone wallpaper combines a quiet sky area above two vertical travel photos.",
+        "caption": "AI illustration. Leave room above the important parts for the Lock Screen clock."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/make-photo-collage-iphone-lock-screen.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/mix-portrait-landscape-photos-without-cropping/index.html"
+  },
+  {
+    "slug": "guides/iphone-app-block-check-screen-time-access",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Test an iPhone App Block That Is Not Starting",
+    "description": "Use one selected app and an immediate session to check Screen Time access before you change a recurring block schedule.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6758529772",
+    "direct": "If a scheduled block fails, test one selected app during a Block Now session. This helps you check whether the problem also happens outside the schedule.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check access first",
+        "body": "Dying Soon: Screen Time Limit from Space Sheep Studio uses Apple’s Screen Time controls. It needs permission to restrict apps. If the app asks for access, review the system prompt and grant access on your own device."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Select one app that is safe to pause. Pick an app you can open directly from the Home Screen, so you can test the same one each time."
+      },
+      {
+        "id": "step-2",
+        "text": "Start a 30-minute Block Now session. Open the selected app and check whether it is blocked. Open an app you left out to check that it still works."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the result to narrow the issue",
+        "body": "If the immediate session works, review the original rule’s selected apps, days and times. If it also fails, check whether Dying Soon still has Screen Time access and whether you selected the right app. If other Screen Time restrictions also fail, collect the iOS version and what happened. That gives support a reproducible case. Write down whether the app opened during the immediate block and whether the same app was selected in the schedule."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from developer.apple.com",
+        "url": "https://developer.apple.com/documentation/FamilyControls/AuthorizationCenter"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/applehelp/comments/1w746up/app_blocker_apps_not_working/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/check-app-block-schedule-after-time-zone-change/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-app-block-check-screen-time-access.webp",
+    "figureAlt": "A hand holding an iPhone with a generic locked-app symbol beside a desk clock.",
+    "figureCaption": "AI illustration. Test one selected app during an immediate session.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "iphone-app-block-check-screen-time-access",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A hand holding an iPhone with a generic locked-app symbol beside a desk clock.",
+        "caption": "AI illustration. Test one selected app during an immediate session."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-app-block-check-screen-time-access.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/check-app-block-schedule-after-time-zone-change/index.html"
+  },
+  {
+    "slug": "guides/batch-compress-videos-for-sharing-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Batch Compress Several Videos Before Sharing on iPhone",
+    "description": "Create smaller sharing copies of several iPhone videos. Test one clip first and check that every export is ready to send.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6769563339",
+    "direct": "Export one sample before you compress the whole batch. If it plays well and meets your size needs, use the same settings for the other clips.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick a useful test clip",
+        "body": "Choose a clip that shows the detail the recipient needs, such as a moving face or legible text. Use a copy for the test. A quality setting can affect a busy action clip more than a still scene."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Phone Cleaner: Photo & Video from Space Sheep Studio. Compress a sample and compare the size against the original. Play it on the type of device the recipient will use."
+      },
+      {
+        "id": "step-2",
+        "text": "Select the rest of the videos for batch compression. This tool requires Pro. Set the format and quality you checked with the sample and export copies."
+      },
+      {
+        "id": "step-3",
+        "text": "Match the exports to the sources. Check the count. Play short sections, including sound, and check the size of any clip close to the limit."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the sending limit",
+        "body": "Some services limit each attachment. Others limit the whole message. Add up the sizes if the limit applies to the whole message, and split the batch if necessary. Keep the originals while you check delivery. If one clip still fails the check, adjust that export separately so you can keep the better settings for the others."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.reddit.com",
+        "url": "https://www.reddit.com/r/apple/comments/1t964as/last_year_i_built_a_highly_optimized_video/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/find-large-videos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/batch-compress-videos-for-sharing-iphone.webp",
+    "figureAlt": "Four distinct travel scenes arranged like contact prints beside a phone and camera strap.",
+    "figureCaption": "AI illustration. Test one representative clip before you export a group.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "batch-compress-videos-for-sharing-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Four distinct travel scenes arranged like contact prints beside a phone and camera strap.",
+        "caption": "AI illustration. Test one representative clip before you export a group."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/batch-compress-videos-for-sharing-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/find-large-videos-iphone/index.html"
+  },
+  {
+    "slug": "guides/send-print-files-with-verification-report-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Send Print Photos With a Size and DPI Report",
+    "description": "Package print files with a report of their measured dimensions and DPI on iPhone, then make the size for each file clear to the recipient.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6822865782",
+    "direct": "Export the photos with their verification report and tell the print operator which file belongs to each requested size.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Give each size its own file",
+        "body": "A print order might include a small copy and a larger copy of the same photo. Each size can need a different crop. Prepare both versions so the print operator can identify the intended framing."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in DPI: Photo Print Prep, from Space Sheep Studio. Add the sizes you need and check the crop for each one."
+      },
+      {
+        "id": "step-2",
+        "text": "Export and open the verification report. Match the filename to the requested size. Check its width and height in pixels and both DPI values."
+      },
+      {
+        "id": "step-3",
+        "text": "Share the ZIP if the recipient accepts it. Add a short note that maps each file to the requested quantity and size."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check how the lab takes files",
+        "body": "If the lab takes individual uploads, unzip the package and upload the images separately. Use the report as your checklist. Check the lab’s preview before ordering. The report describes the exported file, while the lab’s crop and scaling control the actual print. If you re-export a different crop, send the matching report too so the operator does not rely on an older filename or size."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.mpix.com",
+        "url": "https://www.mpix.com/help/topics?id=3"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/batch-4x6-print-files-check-crops-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/send-print-files-with-verification-report-iphone.webp",
+    "figureAlt": "Two print sizes of the same landscape photo beside their packing sleeve on a print studio workbench.",
+    "figureCaption": "AI illustration. Match each exported version to its requested print size.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "send-print-files-with-verification-report-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two print sizes of the same landscape photo beside their packing sleeve on a print studio workbench.",
+        "caption": "AI illustration. Match each exported version to its requested print size."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/send-print-files-with-verification-report-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/batch-4x6-print-files-check-crops-iphone/index.html"
+  },
+  {
+    "slug": "guides/screen-fill-profile-headshot-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Use iPhone Screen Fill for a Profile Headshot",
+    "description": "Light an indoor profile headshot with the front camera and screen fill. Leave room for a round crop and check it at small size.",
+    "reviewed": "2026-12-06",
+    "published": "2026-12-06",
+    "appId": "6778131414",
+    "direct": "Use neutral screen fill close to your face and leave space around your head for the profile crop.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Frame for a small circle",
+        "body": "Raise the phone to eye level. Lower your shoulders and leave room above your hair and on both sides of your face. The profile service might crop a square file into a circle. Keep the details that matter near the center."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open GlowPop: Selfie Glow Camera, from Space Sheep Studio. Start with a neutral screen color and raise brightness until you can see your features clearly in the preview."
+      },
+      {
+        "id": "step-2",
+        "text": "Take a test photo. Look at the saved image, especially the eye area and any bright spot on the forehead. Move toward soft room light if the screen alone is too dim at your chosen distance."
+      },
+      {
+        "id": "step-3",
+        "text": "Use the profile service’s crop preview before saving. Check that the round crop leaves your eyes, chin and hair clear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Review at its final size",
+        "body": "A full-size photo can look clear while a tiny avatar makes the face hard to see. Reduce distracting background details and make your head large enough to recognize without cutting it off. A screen can add fill close up. It cannot replace stronger light from across a room. A trial photo in the same position helps you check the light before changing the framing."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.nikonusa.com",
+        "url": "https://www.nikonusa.com/learn-and-explore/a/tips-and-techniques/using-shadows-and-light-in-your-photographs.html"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/screen-fill-light-selfies/"
+      }
+    ],
+    "figure": "/assets/guides/screen-fill-profile-headshot-iphone.webp",
+    "figureAlt": "An indoor head-and-shoulders portrait with open space around the hair and shoulders.",
+    "figureCaption": "AI illustration. Leave enough headroom and side space for a round profile crop.",
+    "figureWidth": 1254,
+    "figureHeight": 1254,
+    "i18n": {
+      "id": "screen-fill-profile-headshot-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An indoor head-and-shoulders portrait with open space around the hair and shoulders.",
+        "caption": "AI illustration. Leave enough headroom and side space for a round profile crop."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/screen-fill-profile-headshot-iphone.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
+    },
+    "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
   }
 ]

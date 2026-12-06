@@ -1,0 +1,9 @@
+{
+  "article": "fix-overlapping-speech-auto-captions",
+  "component": "article-fix-overlapping-speech-auto-captions",
+  "checked_at": "2026-12-06T10:32:39.896347+01:00",
+  "source_sha256": "48c380622ae25819a2bf3c8f92584cb7a06f038c8984cd67aac401707a939045",
+  "context_sha256": "2958f4438eb4dd458103d9df24d732093da8437789b799bc6ca42aaa852024f7",
+  "catalogs": {},
+  "languages": {}
+}
