@@ -19504,5 +19504,972 @@
       "provenance": "Built-in imagegen, 2026-12-06. Original and full prompt retained in growth/output/seo-agent/2026-12-06/."
     },
     "discoveryBacklink": "guides/screen-fill-light-selfies/index.html"
+  },
+  {
+    "slug": "guides/photo-shoot-proof-sheet-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make a Photo Shoot Proof Sheet on iPhone",
+    "description": "Combine six photos into one proof sheet so a client can pick a frame by its position, then send the selected original separately.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6810266264",
+    "direct": "Make a small grid from one shoot, then ask your client to pick a frame by row and column.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Keep each frame easy to identify",
+        "body": "Put the alternatives in a predictable order. Give the client a reference such as “top row, middle photo.” You can write the reference in your message and keep the sheet itself clean."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Pick six frames from the same shoot and keep the corresponding originals. Decide the reading order before combining them. Six frames in two rows give the client fewer choices to scan on a phone."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Combine Photos: Stitch & Grid and choose a grid that fits the images. Move each image in its cell so important details remain visible. Review the sheet against your intended sequence before export."
+      },
+      {
+        "id": "step-3",
+        "text": "Save a JPEG copy and open it at the size the client will see. Ask for the row and position. Match their selection back to the original before sending the full-size file."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When the frames look too similar",
+        "body": "Use fewer cells or make a second sheet for a different scene. Name the files so the client can distinguish them. Space Sheep Studio makes Combine Photos. It combines up to 30 images per export, and the proof sheet is a separate image."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from stevenbrokawphotography.com",
+        "url": "https://stevenbrokawphotography.com/blog/2017/12/26/a-proof-sheet"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/combine-storyboard-frames-one-image-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/photo-shoot-proof-sheet-iphone.webp",
+    "figureAlt": "Six photos of a mountain biker arranged in two rows on a printed contact sheet.",
+    "figureCaption": "AI illustration of one shoot shown as a proof sheet.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "photo-shoot-proof-sheet-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Six photos of a mountain biker arranged in two rows on a printed contact sheet.",
+        "caption": "AI illustration of one shoot shown as a proof sheet."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photo-shoot-proof-sheet-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/combine-storyboard-frames-one-image-iphone/index.html"
+  },
+  {
+    "slug": "guides/mark-paid-invoice-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to Mark a Paid Invoice PDF on iPhone",
+    "description": "Add a readable PAID stamp to a separate invoice PDF copy and keep the original and the payment record.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6769761016",
+    "direct": "Open the settled invoice in PDF Watermark & Stamp and add a centered PAID mark to a separate PDF copy.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use the mark after you confirm payment",
+        "body": "Check which invoice the payment belongs to. For a partially paid invoice, use your normal accounting record and avoid sending a copy that says the whole invoice was paid."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the invoice from Files. Choose a centered stamp and enter PAID. Reduce opacity until the invoice number and amounts stay readable. Preview all pages if there is more than one."
+      },
+      {
+        "id": "step-2",
+        "text": "Export the marked copy with a name you can distinguish from the original. Reopen it from Files and check the amount, page count and stamp. Send the marked copy to the intended recipient."
+      },
+      {
+        "id": "step-3",
+        "text": "Keep the original and payment reference together. If the original is digitally certified, retain it as issued and keep any visible notation on a separate copy."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the stamp as a visual reminder",
+        "body": "A visible mark communicates the status you recorded. Keep the receipt or transaction record for verification. Space Sheep Studio makes PDF Watermark & Stamp. The app creates a separate file and export tools can require Pro."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from getpdfs.app",
+        "url": "https://getpdfs.app/guides/stamp-paid-on-invoice-pdf"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/pdf-watermark-client-review-copy/"
+      }
+    ],
+    "figure": "/assets/guides/mark-paid-invoice-pdf-iphone.webp",
+    "figureAlt": "An example paper invoice with a translucent blue PAID mark and visible table lines.",
+    "figureCaption": "AI illustration of a visible status mark on a fictional invoice.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "mark-paid-invoice-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An example paper invoice with a translucent blue PAID mark and visible table lines.",
+        "caption": "AI illustration of a visible status mark on a fictional invoice."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/mark-paid-invoice-pdf-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/pdf-watermark-client-review-copy/index.html"
+  },
+  {
+    "slug": "guides/crop-wallet-photo-two-print-sizes-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Crop a Wallet Photo to Your Lab Size on iPhone",
+    "description": "Check your lab’s wallet dimensions, crop the portrait to the correct shape and verify its exported pixels before ordering.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6822865782",
+    "direct": "Check the lab’s wallet dimensions first, then crop the portrait to that exact shape in DPI: Photo Print Prep.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Two common sizes have different shapes",
+        "body": "A 2 × 3 inch print is a 2:3 rectangle and needs 600 × 900 pixels at 300 pixels per inch. A 2.5 × 3.5 inch print is a 5:7 rectangle and needs 750 × 1,050 pixels at the same density. Your lab can use other sizes."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Read the exact size listed on the order page. Use its recommended pixel density. Check whether the product has rounded corners, and keep the face and any lettering away from the trim."
+      },
+      {
+        "id": "step-2",
+        "text": "Set those dimensions in DPI: Photo Print Prep. Move the crop so the subject fits with room around the edges. If you need both sizes, preview each crop independently before exporting."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the exported copy and check the reported dimensions. Check the lab’s final preview for any extra crop before ordering. Retain the original in case you need to adjust the framing."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check sharpness at the intended size",
+        "body": "Upscaling adds pixels without recovering fine detail. Choose the sharper source if a small face looks soft in the crop. Space Sheep Studio makes DPI: Photo Print Prep. Advanced print exports may require Pro after the available free exports."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.mpix.com",
+        "url": "https://www.mpix.com/photo-prints/wallet-prints"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://narqo.com/guides/wallet-size-photo"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/5x7-photo-crop-ratio/"
+      }
+    ],
+    "figure": "/assets/guides/crop-wallet-photo-two-print-sizes-iphone.webp",
+    "figureAlt": "Two small wallet portraits with different edge shapes, including one with rounded corners.",
+    "figureCaption": "AI illustration of two wallet print shapes. Check exact dimensions with your lab.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "crop-wallet-photo-two-print-sizes-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two small wallet portraits with different edge shapes, including one with rounded corners.",
+        "caption": "AI illustration of two wallet print shapes. Check exact dimensions with your lab."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/crop-wallet-photo-two-print-sizes-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/5x7-photo-crop-ratio/index.html"
+  },
+  {
+    "slug": "guides/proof-spoken-initials-auto-captions",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Spoken Initials in iPhone Auto Captions",
+    "description": "Review spoken initials against the audio and a trusted spelling, then fix the caption and preview the line on iPhone.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6770354079",
+    "direct": "Replay each spoken initial and check the spelling against the item shown before correcting the caption.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the letters in context",
+        "body": "If you say “U S B” while showing a cable, caption it as USB. Check unfamiliar letters against a product label or your script. A similar-sounding word can change what the viewer thinks you mean."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Generate captions in Subtitle Maker: Just Captions. Find the line and listen to the clip again. Pause on the frame that shows the label or consult the spelling you used in the script."
+      },
+      {
+        "id": "step-2",
+        "text": "Edit only the text you can confirm. Keep the abbreviation in the same part of the sentence where you say it. Preview the surrounding words to make sure the caption still appears with the spoken line."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the exported clip and look at the initials at normal speed. If the style flashes each word quickly, choose a simpler style or check whether the caption is still readable on a small screen."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep unfamiliar expansions out of the caption",
+        "body": "Use the wording the speaker said. Give any extra explanation in the script or the video description where appropriate. Space Sheep Studio makes Just Captions. You can edit the transcript before exporting the captioned video."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.google.com",
+        "url": "https://support.google.com/youtube/answer/6373554?hl=en"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://help.carescribe.io/en/how-can-i-improve-the-transcription-accuracy-for-names-acronyms-and-jargon-"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/fix-caption-names-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/proof-spoken-initials-auto-captions.webp",
+    "figureAlt": "A tutorial presenter holds cable connectors next to a note marked USB.",
+    "figureCaption": "AI illustration of a spelling reference for spoken initials.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "proof-spoken-initials-auto-captions",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A tutorial presenter holds cable connectors next to a note marked USB.",
+        "caption": "AI illustration of a spelling reference for spoken initials."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/proof-spoken-initials-auto-captions.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/fix-caption-names-iphone/index.html"
+  },
+  {
+    "slug": "guides/premiere-import-iphone-hevc-audio-only",
+    "tag": "PRACTICAL GUIDE",
+    "title": "When Premiere Imports Only the Audio from iPhone HEVC",
+    "description": "Check that your iPhone original plays with picture, then test a new H.264 MP4 copy in Premiere before replacing media.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6812821310",
+    "direct": "If the original plays with picture but Premiere imports only audio, test one H.264 MP4 export in the same project.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with a source check",
+        "body": "Play the original outside Premiere. If you see the picture there, inspect the codec and confirm the file finished copying. The .mov extension can contain HEVC, so the extension alone cannot tell you what video decoder Premiere needs."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "On your iPhone or iPad, open VideoFix: HDR Video Converter and choose Repair video color for one representative clip. This produces a new H.264 MP4. Keep the original with its original name."
+      },
+      {
+        "id": "step-2",
+        "text": "Copy the result to your editing computer and import it as a new media file. Check both picture and sound in the source monitor. Scrub or play the clip through the area you plan to use before converting more footage."
+      },
+      {
+        "id": "step-3",
+        "text": "If the copy also imports without picture, check the project or media import settings and the codec support for your Premiere version. Keep the two files available for comparison."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check color before using the copy",
+        "body": "VideoFix also maps HDR input to standard Rec.709 SDR with this mode. If your project needs an HDR master, save the original for that work and try the compatibility copy in an SDR project. Space Sheep Studio makes VideoFix."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from community.adobe.com",
+        "url": "https://community.adobe.com/questions-729/premiere-pro-only-imports-audio-from-hevc-footage-1410356"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/premiere-import-iphone-hevc-audio-only.webp",
+    "figureAlt": "A phone playing a canoe clip beside headphones and an editing laptop.",
+    "figureCaption": "AI illustration of checking source playback before importing a compatibility copy.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "premiere-import-iphone-hevc-audio-only",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone playing a canoe clip beside headphones and an editing laptop.",
+        "caption": "AI illustration of checking source playback before importing a compatibility copy."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/premiere-import-iphone-hevc-audio-only.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/prepare-sdr-jpeg-preview-for-hdr-photo-print",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make an SDR JPEG Preview Before Printing an HDR Photo",
+    "description": "Export an SDR JPEG from your HDR iPhone photo, review highlights and shadows at normal display brightness, then check a small print proof.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6816526877",
+    "direct": "Make an SDR JPEG and review that exact file before you send an HDR iPhone photo to a lab that asks for JPEG.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the tone mapping as well as the file type",
+        "body": "Your phone can display HDR highlights brighter than a standard preview or paper print. Choose an SDR conversion explicitly. A JPEG filename alone does not tell you how an HDR image was prepared."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in PhotoFix: HDR to Normal Photos. Choose the normal SDR conversion and JPEG output. Keep the source so you can make another copy if the preview differs from what you want."
+      },
+      {
+        "id": "step-2",
+        "text": "Reopen the exported JPEG and look at one bright area, such as a sunset sky, and one dark area, such as trees in shade. Check that the details you want are visible at a comfortable display brightness."
+      },
+      {
+        "id": "step-3",
+        "text": "Send the JPEG you reviewed and compare the lab’s upload preview. If the final print is important, order a small proof on the same paper where possible. View it in neutral light before ordering the larger print."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What a phone preview can tell you",
+        "body": "It helps you check the actual file. Paper, printer settings and viewing light still affect the finished print. Space Sheep Studio makes PhotoFix. Its normal export maps HDR highlights into SDR while keeping your original."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from developer.apple.com",
+        "url": "https://developer.apple.com/videos/play/wwdc2024/10177/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/jpeg-or-png-for-photo-lab/"
+      }
+    ],
+    "figure": "/assets/guides/prepare-sdr-jpeg-preview-for-hdr-photo-print.webp",
+    "figureAlt": "A single sunset photo print on a neutral table, with a bright sky and shadowed shoreline.",
+    "figureCaption": "AI illustration of a print subject. It does not show measured output from a photo lab.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "prepare-sdr-jpeg-preview-for-hdr-photo-print",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A single sunset photo print on a neutral table, with a bright sky and shadowed shoreline.",
+        "caption": "AI illustration of a print subject. It does not show measured output from a photo lab."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/prepare-sdr-jpeg-preview-for-hdr-photo-print.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/jpeg-or-png-for-photo-lab/index.html"
+  },
+  {
+    "slug": "guides/fit-iphone-video-personal-gmail-attachment",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fit an iPhone Video into a Personal Gmail Attachment",
+    "description": "Make a smaller iPhone video copy so the total attachments stay below personal Gmail’s limit and check that the draft attaches the file.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6769563339",
+    "direct": "To attach an iPhone video without a Drive link in personal Gmail, export a copy that keeps all attachments under 25 MB combined.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the room left for the video",
+        "body": "Add up the other attachments first. If they use 6 MB, leave the video below 19 MB and allow some room for size reporting differences. Gmail can add a Drive link when the total exceeds its limit."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Phone Cleaner: Photo & Video, open the video compression tool. Pick the clip and choose H.264 MP4 for a widely supported copy. Start with a smaller quality preset and export to a separate file."
+      },
+      {
+        "id": "step-2",
+        "text": "Compare the original and exported size. Play the copy to check sound and any details the recipient needs. If it is still too large, use a smaller preset and review the new file before sharing."
+      },
+      {
+        "id": "step-3",
+        "text": "Attach the saved copy from the Gmail draft. Check that it appears as a file attachment. If the draft adds a Drive link, recheck the size of every attachment before sending."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When the recipient has a lower limit",
+        "body": "Use the recipient’s limit if it is lower, and check workplace account rules separately. Smaller presets can reduce visible detail. Space Sheep Studio makes Phone Cleaner: Photo & Video. Keep the original after sending the smaller copy."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.google.com",
+        "url": "https://support.google.com/mail/answer/6584?hl=en"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/estimate-10mb-video-budget-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/fit-iphone-video-personal-gmail-attachment.webp",
+    "figureAlt": "A phone playing a cooking clip next to a paper envelope.",
+    "figureCaption": "AI illustration of sending a smaller video as an attachment.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "fit-iphone-video-personal-gmail-attachment",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone playing a cooking clip next to a paper envelope.",
+        "caption": "AI illustration of sending a smaller video as an attachment."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/fit-iphone-video-personal-gmail-attachment.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/estimate-10mb-video-budget-iphone/index.html"
+  },
+  {
+    "slug": "guides/camera-roll-video-audio-into-garageband-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Move Camera Roll Video Audio into GarageBand on iPhone",
+    "description": "Extract a separate audio file from a Camera Roll video, save it to Files and import the full recording into GarageBand.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6769563659",
+    "direct": "Extract a standalone WAV, AAC or MP3 from the Camera Roll video, then import that file into a GarageBand track.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the right source first",
+        "body": "Play the video and check that it contains the part you want to use. Keep the video as your reference. A clean performance with a few seconds of lead-in gives you room to place it on the beat later."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the video in Audio Compressor MP3 Converter and use the audio extraction tool. Keep a GarageBand-compatible export such as WAV, AAC or MP3. Save the separate file to Files with a useful name."
+      },
+      {
+        "id": "step-2",
+        "text": "Open a song in GarageBand and go to Tracks view. Set the song section length to Automatic if you want to import the whole file. Open the Loop Browser, select Files and drag your audio from the list into a track."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the beginning and the end. Move the region to the beat you want and check the ending again. If it cuts off early, compare against the copy you saved in Files and check the section length."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the video plays without sound",
+        "body": "If the original video plays with no sound, check the source recording first. Space Sheep Studio makes Audio Compressor, which prepares the audio file for import. GarageBand places and edits the track."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/garageband-iphone/import-audio-and-midi-files-chsab9d208e/ios"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/screen-recording-to-audio-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/camera-roll-video-audio-into-garageband-iphone.webp",
+    "figureAlt": "A phone playing a guitar performance with headphones beside it.",
+    "figureCaption": "AI illustration of a recorded part used as a source for an audio project.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "camera-roll-video-audio-into-garageband-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone playing a guitar performance with headphones beside it.",
+        "caption": "AI illustration of a recorded part used as a source for an audio project."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/camera-roll-video-audio-into-garageband-iphone.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/screen-recording-to-audio-iphone/index.html"
+  },
+  {
+    "slug": "guides/compress-unofficial-transcript-pdf-upload-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a Transcript PDF for an Application on iPhone",
+    "description": "Check the program’s transcript instructions, make a smaller PDF copy on iPhone and confirm the grades and all pages remain readable.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6769762323",
+    "direct": "Make a smaller transcript copy and compare it with the original before you upload it to your application.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Read the program’s instructions",
+        "body": "Confirm whether your program accepts an unofficial transcript and which pages it asks for. For example, Western Washington University lists a 5 MB limit per item. Check the current limit for your own program. Some programs also want the grading scale or an explanation printed on the back of the transcript."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the original PDF to Files. If the required pages came as separate PDFs and the program wants one file, use Merge PDFs in PDF Compressor: Sign & Merge to put them in the required order first."
+      },
+      {
+        "id": "step-2",
+        "text": "Compress a copy and check its actual size in Files. Open the copy and compare the page count, results, course codes and fine print with the original. If the grades are fuzzy, go back to the original and make a clearer copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Check the filename against the institution and open the copy you intend to upload. If the portal has a preview, confirm it shows the right transcript and all required pages."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the original transcript for later",
+        "body": "Some programs ask for an official transcript through a separate channel. Follow those instructions separately. Space Sheep Studio makes PDF Compressor. Further exports may require Pro after the available free export."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from gradschool.wwu.edu",
+        "url": "https://gradschool.wwu.edu/uploading-unofficial-transcripts"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/compress-scanned-pdf-readable/"
+      }
+    ],
+    "figure": "/assets/guides/compress-unofficial-transcript-pdf-upload-iphone.webp",
+    "figureAlt": "Two fictional academic transcript pages with different tables on a desk.",
+    "figureCaption": "AI illustration of a multi-page transcript. The marks represent sample rows.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "compress-unofficial-transcript-pdf-upload-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two fictional academic transcript pages with different tables on a desk.",
+        "caption": "AI illustration of a multi-page transcript. The marks represent sample rows."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-unofficial-transcript-pdf-upload-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/block-score-apps-before-watching-replay-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Block Score Apps on iPhone Before Watching a Replay",
+    "description": "Temporarily block the iPhone apps you open for scores and keep the streaming app available for your planned replay.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6758529772",
+    "direct": "Block the score and sports news apps you tend to open before a replay, and leave the streaming app available.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick the apps that show results",
+        "body": "Think about where you usually see the score. That might be a score tracker, a team app or a social feed. Leave the playback app available if you need it to start the replay, and check ahead for whether it shows results on its home screen."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Dying Soon: Screen Time Limit. Choose the apps you want to block. For a short gap, start a 30-minute Block Now session. Set a scheduled block for the planned window if you need longer."
+      },
+      {
+        "id": "step-2",
+        "text": "Open one chosen app briefly to check that the block is active before the game starts. Test the playback app separately. If your viewing time changes, check the end of the schedule again."
+      },
+      {
+        "id": "step-3",
+        "text": "After the replay, pause or remove a schedule you set only for this event. Check that you can open a selected app again when the block ends."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check notifications and widgets separately",
+        "body": "A score can still appear in a notification, widget or inside a stream service. Adjust those sources in iOS or in the relevant app if you also want them quiet. Space Sheep Studio makes Dying Soon. Blocking applies to the apps you select."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/set-up-screen-time-iphbfa595995/ios"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/block-selected-apps-before-eight-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/block-score-apps-before-watching-replay-iphone.webp",
+    "figureAlt": "A viewer places a phone face down beside a remote before a football replay.",
+    "figureCaption": "AI illustration of preparing to watch a replay without checking scores.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "block-score-apps-before-watching-replay-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A viewer places a phone face down beside a remote before a football replay.",
+        "caption": "AI illustration of preparing to watch a replay without checking scores."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/block-score-apps-before-watching-replay-iphone.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/block-selected-apps-before-eight-iphone/index.html"
+  },
+  {
+    "slug": "guides/photograph-eyeshadow-with-iphone-screen-fill",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Photograph Eyeshadow with iPhone Screen Fill",
+    "description": "Use neutral screen fill and leave enough distance for the front camera to focus. Check the original photo before cropping to the eye.",
+    "reviewed": "2026-12-07",
+    "published": "2026-12-07",
+    "appId": "6778131414",
+    "direct": "Take the photo from far enough back for the lashes to look sharp, then crop the saved image to show the eyeshadow.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick a distance before you crop",
+        "body": "If the phone is almost touching your face, the front camera may struggle to focus. Start with both eyes in the frame and move back a little if the lash line looks soft. Use the saved photo to judge sharpness."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open GlowPop: Selfie Glow Camera and choose neutral screen light. Increase the brightness just enough to see the shadow colors. If a nearby lamp casts a strong tint, try turning the lamp off or moving away from it."
+      },
+      {
+        "id": "step-2",
+        "text": "Hold the phone steady at eye level. Look down slightly to show the lid and take one frame. Open the saved photo and zoom in to check the lashes and the boundary between shades."
+      },
+      {
+        "id": "step-3",
+        "text": "Crop a copy only after you confirm focus. Keep enough of the eye and brow to show where you placed the color. If the crop looks soft, save a wider frame or try the rear camera in brighter light for a tighter detail."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep color expectations practical",
+        "body": "The front screen is a nearby light source. Brighter fill can help you see the makeup, but it does not calibrate the colors. Space Sheep Studio makes GlowPop, which lets you adjust the screen light while you preview and capture the photo."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from hsmuniversity.org",
+        "url": "https://hsmuniversity.org/us/course/cre-130-smartphone-photo-and-video/lesson-4-light-at-home-and-indoors"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/check-makeup-two-light-settings/"
+      }
+    ],
+    "figure": "/assets/guides/photograph-eyeshadow-with-iphone-screen-fill.webp",
+    "figureAlt": "A close photo shows the lash line and plum eyeshadow with soft frontal light.",
+    "figureCaption": "AI illustration of an eyeshadow detail crop.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "photograph-eyeshadow-with-iphone-screen-fill",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A close photo shows the lash line and plum eyeshadow with soft frontal light.",
+        "caption": "AI illustration of an eyeshadow detail crop."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photograph-eyeshadow-with-iphone-screen-fill.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
+    },
+    "discoveryBacklink": "guides/check-makeup-two-light-settings/index.html"
   }
 ]

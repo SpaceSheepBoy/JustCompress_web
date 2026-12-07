@@ -1474,6 +1474,94 @@
       "locales": [],
       "translation_date": "2026-12-06",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "photo-shoot-proof-sheet-iphone",
+      "slug": "guides/photo-shoot-proof-sheet-iphone",
+      "component": "article-photo-shoot-proof-sheet-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "mark-paid-invoice-pdf-iphone",
+      "slug": "guides/mark-paid-invoice-pdf-iphone",
+      "component": "article-mark-paid-invoice-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "crop-wallet-photo-two-print-sizes-iphone",
+      "slug": "guides/crop-wallet-photo-two-print-sizes-iphone",
+      "component": "article-crop-wallet-photo-two-print-sizes-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "proof-spoken-initials-auto-captions",
+      "slug": "guides/proof-spoken-initials-auto-captions",
+      "component": "article-proof-spoken-initials-auto-captions",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "premiere-import-iphone-hevc-audio-only",
+      "slug": "guides/premiere-import-iphone-hevc-audio-only",
+      "component": "article-premiere-import-iphone-hevc-audio-only",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "prepare-sdr-jpeg-preview-for-hdr-photo-print",
+      "slug": "guides/prepare-sdr-jpeg-preview-for-hdr-photo-print",
+      "component": "article-prepare-sdr-jpeg-preview-for-hdr-photo-print",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "fit-iphone-video-personal-gmail-attachment",
+      "slug": "guides/fit-iphone-video-personal-gmail-attachment",
+      "component": "article-fit-iphone-video-personal-gmail-attachment",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "camera-roll-video-audio-into-garageband-iphone",
+      "slug": "guides/camera-roll-video-audio-into-garageband-iphone",
+      "component": "article-camera-roll-video-audio-into-garageband-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-unofficial-transcript-pdf-upload-iphone",
+      "slug": "guides/compress-unofficial-transcript-pdf-upload-iphone",
+      "component": "article-compress-unofficial-transcript-pdf-upload-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "block-score-apps-before-watching-replay-iphone",
+      "slug": "guides/block-score-apps-before-watching-replay-iphone",
+      "component": "article-block-score-apps-before-watching-replay-iphone",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "photograph-eyeshadow-with-iphone-screen-fill",
+      "slug": "guides/photograph-eyeshadow-with-iphone-screen-fill",
+      "component": "article-photograph-eyeshadow-with-iphone-screen-fill",
+      "locales": [],
+      "translation_date": "2026-12-07",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
