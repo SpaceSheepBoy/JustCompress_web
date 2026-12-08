@@ -19511,7 +19511,7 @@
     "title": "Make a Photo Shoot Proof Sheet on iPhone",
     "description": "Combine six photos into one proof sheet so a client can pick a frame by its position, then send the selected original separately.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6810266264",
     "direct": "Make a small grid from one shoot, then ask your client to pick a frame by row and column.",
     "cards": [
@@ -19598,7 +19598,7 @@
     "title": "How to Mark a Paid Invoice PDF on iPhone",
     "description": "Add a readable PAID stamp to a separate invoice PDF copy and keep the original and the payment record.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6769761016",
     "direct": "Open the settled invoice in PDF Watermark & Stamp and add a centered PAID mark to a separate PDF copy.",
     "cards": [
@@ -19685,7 +19685,7 @@
     "title": "Crop a Wallet Photo to Your Lab Size on iPhone",
     "description": "Check your lab’s wallet dimensions, crop the portrait to the correct shape and verify its exported pixels before ordering.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6822865782",
     "direct": "Check the lab’s wallet dimensions first, then crop the portrait to that exact shape in DPI: Photo Print Prep.",
     "cards": [
@@ -19777,7 +19777,7 @@
     "title": "Fix Spoken Initials in iPhone Auto Captions",
     "description": "Review spoken initials against the audio and a trusted spelling, then fix the caption and preview the line on iPhone.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6770354079",
     "direct": "Replay each spoken initial and check the spelling against the item shown before correcting the caption.",
     "cards": [
@@ -19869,7 +19869,7 @@
     "title": "When Premiere Imports Only the Audio from iPhone HEVC",
     "description": "Check that your iPhone original plays with picture, then test a new H.264 MP4 copy in Premiere before replacing media.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6812821310",
     "direct": "If the original plays with picture but Premiere imports only audio, test one H.264 MP4 export in the same project.",
     "cards": [
@@ -19956,7 +19956,7 @@
     "title": "Make an SDR JPEG Preview Before Printing an HDR Photo",
     "description": "Export an SDR JPEG from your HDR iPhone photo, review highlights and shadows at normal display brightness, then check a small print proof.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6816526877",
     "direct": "Make an SDR JPEG and review that exact file before you send an HDR iPhone photo to a lab that asks for JPEG.",
     "cards": [
@@ -20043,7 +20043,7 @@
     "title": "Fit an iPhone Video into a Personal Gmail Attachment",
     "description": "Make a smaller iPhone video copy so the total attachments stay below personal Gmail’s limit and check that the draft attaches the file.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6769563339",
     "direct": "To attach an iPhone video without a Drive link in personal Gmail, export a copy that keeps all attachments under 25 MB combined.",
     "cards": [
@@ -20130,7 +20130,7 @@
     "title": "Move Camera Roll Video Audio into GarageBand on iPhone",
     "description": "Extract a separate audio file from a Camera Roll video, save it to Files and import the full recording into GarageBand.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6769563659",
     "direct": "Extract a standalone WAV, AAC or MP3 from the Camera Roll video, then import that file into a GarageBand track.",
     "cards": [
@@ -20217,7 +20217,7 @@
     "title": "Compress a Transcript PDF for an Application on iPhone",
     "description": "Check the program’s transcript instructions, make a smaller PDF copy on iPhone and confirm the grades and all pages remain readable.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6769762323",
     "direct": "Make a smaller transcript copy and compare it with the original before you upload it to your application.",
     "cards": [
@@ -20304,7 +20304,7 @@
     "title": "Block Score Apps on iPhone Before Watching a Replay",
     "description": "Temporarily block the iPhone apps you open for scores and keep the streaming app available for your planned replay.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6758529772",
     "direct": "Block the score and sports news apps you tend to open before a replay, and leave the streaming app available.",
     "cards": [
@@ -20391,7 +20391,7 @@
     "title": "Photograph Eyeshadow with iPhone Screen Fill",
     "description": "Use neutral screen fill and leave enough distance for the front camera to focus. Check the original photo before cropping to the eye.",
     "reviewed": "2026-12-07",
-    "published": "2026-12-07",
+    "published": "2026-12-08",
     "appId": "6778131414",
     "direct": "Take the photo from far enough back for the lashes to look sharp, then crop the saved image to show the eyeshadow.",
     "cards": [
