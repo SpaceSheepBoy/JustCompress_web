@@ -198,5 +198,14 @@
     "available": true,
     "checked": "2026-11-17",
     "evidence": "US public Apple lookup verified for new paid-App daily editorial scope; article functionality must be checked against current public listing before writing."
+  },
+  "6823122882": {
+    "name": "Live Photo to Video: 4K",
+    "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "available": true,
+    "version": "1.0.0",
+    "minimum_os": "18.0",
+    "checked": "2026-12-11",
+    "source": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
   }
 }

@@ -1642,6 +1642,22 @@
       "locales": [],
       "translation_date": "2026-12-11",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "block-social-apps-during-family-dinner-iphone",
+      "slug": "guides/block-social-apps-during-family-dinner-iphone",
+      "component": "article-block-social-apps-during-family-dinner-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "export-live-photos-as-separate-videos-iphone",
+      "slug": "guides/export-live-photos-as-separate-videos-iphone",
+      "component": "article-export-live-photos-as-separate-videos-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

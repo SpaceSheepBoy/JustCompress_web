@@ -21426,5 +21426,204 @@
       "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
     },
     "discoveryBacklink": "guides/selfie-overhead-light-eye-shadows/index.html"
+  },
+  {
+    "slug": "guides/block-social-apps-during-family-dinner-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Block Social Apps During Family Dinner on iPhone",
+    "description": "Set a weekday iPhone app block for family dinner. Choose which social apps to pause, keep useful apps available, and check when the block ends.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6758529772",
+    "direct": "Schedule a weekday block for the social apps you open during dinner. Leave useful apps out of the selection so you can still use them.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick a window that fits your evening",
+        "body": "If family time usually runs from 5 to 7 p.m., use those hours on the days you need them. Add only the apps that tend to pull you away, such as a social feed or sports scores."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Dying Soon: Screen Time Limit and grant Screen Time access when prompted. Select the apps you want to pause."
+      },
+      {
+        "id": "step-2",
+        "text": "Create a recurring schedule for your family window. For a weekday routine, select Monday through Friday and set the start and end times. Save the rule and check that it is enabled."
+      },
+      {
+        "id": "step-3",
+        "text": "During the window, try one selected app and one essential app, such as Messages. After the end time, try the selected app again."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the list small",
+        "body": "Choose individual apps if you need other apps in the same category. If you use a recipe site at the table, leave your browser available. A selected-app block may leave the same social feed reachable through the browser."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check when the rule ends",
+        "body": "A separate active schedule or an Apple Screen Time rule can still limit an app after dinner. If the app stays blocked, check which rules are active before changing the dinner schedule."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Start with one schedule",
+        "body": "Dying Soon offers one recurring rule for free. Additional rules require Pro. If dinner time changes, adjust the existing rule before the next meal. Space Sheep Studio makes Dying Soon."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/daddit/comments/1guczc9/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check that calls and messages stay available",
+        "url": "/guides/block-social-apps-keep-calls-messages/"
+      }
+    ],
+    "figure": "/assets/guides/block-social-apps-during-family-dinner-iphone.webp",
+    "figureAlt": "A face-down phone beside a serving bowl and two plates at a family dinner table.",
+    "figureCaption": "AI illustration of a family dinner with the phone set aside.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "block-social-apps-during-family-dinner-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A face-down phone beside a serving bowl and two plates at a family dinner table.",
+        "caption": "AI illustration of a family dinner with the phone set aside."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/block-social-apps-during-family-dinner-iphone.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/batch-2/."
+    },
+    "discoveryBacklink": "guides/block-social-apps-keep-calls-messages/index.html"
+  },
+  {
+    "slug": "guides/export-live-photos-as-separate-videos-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Export Live Photos as Separate Videos on iPhone",
+    "description": "Batch export multiple iPhone Live Photos as separate MP4 or MOV clips. Review each item's motion, save to Files, and check the exported clips.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6823122882",
+    "direct": "Choose a batch export that saves one video per Live Photo. Save the clips to a folder in Files so you can check and share each one.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Decide what the recipient needs",
+        "body": "If you want someone to pick and share individual moments, send separate clips. A single movie is useful when the whole sequence should play in order."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Live Photo to Video: 4K. Select two or three Live Photos for a test batch. Let the motion download first if a source is stored only in iCloud."
+      },
+      {
+        "id": "step-2",
+        "text": "Review each item before exporting. Use its motion preview to check the selected range. Keep or mute its sound as needed. Choose MP4 if your destination asks for MP4, or MOV if the destination asks for MOV."
+      },
+      {
+        "id": "step-3",
+        "text": "Export the batch and save the videos to a new folder in Files. Check for one video per selected source. Open each clip to check movement and sound."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Find a missing clip",
+        "body": "First make sure the original plays as a Live Photo in Photos. If it only shows a still, check that the source has motion and has finished downloading. Retry the missing item by itself before exporting the batch again."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the Live Photos",
+        "body": "The videos are separate files. The app leaves the original Live Photos unchanged. Keep those originals if you also want the still photo, motion and sound together in Photos."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Check the conversion allowance",
+        "body": "Space Sheep Studio makes Live Photo to Video: 4K. Its App Store listing includes three successful conversions free in total, shared with source-frame extraction. Pro unlocks unlimited conversions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from aiframegrabber.com",
+        "url": "https://aiframegrabber.com/guides/live-photo-to-video"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Keep the Live Photo format when you need it",
+        "url": "/guides/live-photo-sdr-keep-motion/"
+      }
+    ],
+    "figure": "/assets/guides/export-live-photos-as-separate-videos-iphone.webp",
+    "figureAlt": "Three different motion sequences, each shown on its own strip of photographic frames.",
+    "figureCaption": "AI illustration of three separate clips, one for each captured moment.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "export-live-photos-as-separate-videos-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Three different motion sequences, each shown on its own strip of photographic frames.",
+        "caption": "AI illustration of three separate clips, one for each captured moment."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/export-live-photos-as-separate-videos-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/batch-2/."
+    },
+    "discoveryBacklink": "guides/live-photo-sdr-keep-motion/index.html"
   }
 ]
