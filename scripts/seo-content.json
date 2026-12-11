@@ -20471,5 +20471,960 @@
       "provenance": "Built-in imagegen, 2026-12-07. Original and full prompt retained in growth/output/seo-agent/2026-12-07/."
     },
     "discoveryBacklink": "guides/check-makeup-two-light-settings/index.html"
+  },
+  {
+    "slug": "guides/combine-pdf-files-one-ircc-upload-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Combine PDFs for One IRCC Upload on iPhone",
+    "description": "Combine the PDFs requested for a single IRCC upload field on iPhone. Check the finished file’s order, page count, legibility, and size before attaching it.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6769762323",
+    "direct": "When an IRCC field asks for several supporting PDF files, merge the requested PDFs into one file on your iPhone, then check it against that field’s instructions.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with the field instructions",
+        "body": "Open the checklist in the actual portal. If it gives separate slots for two documents, keep those documents separate. Write down any order, format, and size requirements for the single slot you are filling."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the source PDFs in Files and keep the originals. Rename working copies in checklist order so you can select the right versions."
+      },
+      {
+        "id": "step-2",
+        "text": "Open PDF Compressor: Sign & Merge, choose the merge tool, add the PDFs for that field, and set their order before exporting a new PDF."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the export in Files. Compare the total page count with your sources and check where each new document starts. Zoom in on small text, signatures and stamps."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the bundle exceeds the limit",
+        "body": "Use the size limit shown for that field. Try a compressed copy and compare the smallest readable details with the merged file. Keep the larger copy in case a more aggressive setting makes signatures or fine print hard to read."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Attach the copy you verified",
+        "body": "Give the final bundle a clear filename, select it in the upload field and confirm that the displayed attachment matches. Follow the portal’s instructions for certified or digitally signed files before merging. Space Sheep Studio develops PDF Compressor: Sign & Merge."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.ircc.canada.ca",
+        "url": "https://www.ircc.canada.ca/english/helpcentre/answer.asp?qnum=1160"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check section order in a merged PDF",
+        "url": "/guides/merge-pdf-section-order/"
+      }
+    ],
+    "figure": "/assets/guides/combine-pdf-files-one-ircc-upload-iphone.webp",
+    "figureAlt": "An application checklist beside three ordered sets of sample paperwork ready to combine.",
+    "figureCaption": "AI illustration of organizing supporting papers before merging. Check your own application’s document order.",
+    "figureWidth": 1199,
+    "figureHeight": 1312,
+    "i18n": {
+      "id": "combine-pdf-files-one-ircc-upload-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An application checklist beside three ordered sets of sample paperwork ready to combine.",
+        "caption": "AI illustration of organizing supporting papers before merging. Check your own application’s document order."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-pdf-files-one-ircc-upload-iphone.webp",
+      "width": 1199,
+      "height": 1312,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/merge-pdf-section-order/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-video-too-dark-vlc-sdr-copy",
+    "tag": "PRACTICAL GUIDE",
+    "title": "iPhone HDR Video Too Dark in VLC? Try an SDR Copy",
+    "description": "If an iPhone HDR clip looks too dark in VLC on an SDR screen, check a normal clip first. Then compare a tone-mapped SDR copy on the same display.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6812821310",
+    "direct": "If only your iPhone HDR clip looks dark in VLC on an SDR screen, make a tone-mapped Rec.709 SDR copy and compare it in the same player.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Test a known SDR clip first",
+        "body": "Play a clip you know was recorded in SDR, in the same VLC window and on the same display. If both clips look unusually dark, check display brightness and VLC video adjustments before making a new file."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check whether the source is HDR in Photos or in a media inspector. Keep the original in case you need it for HDR viewing or editing."
+      },
+      {
+        "id": "step-2",
+        "text": "On your iPhone, open VideoFix: HDR Video Converter, select the source, and choose Repair video color. This converts HDR input to standard Rec.709 SDR in an H.264 MP4."
+      },
+      {
+        "id": "step-3",
+        "text": "Move the copy to the target computer. Open it in VLC on the same display and compare the same moments rather than two unrelated shots."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check more than the brightest frame",
+        "body": "Pause on a face or another midtone. Then check a bright area and a dark area. An HDR-to-SDR conversion maps the brightness range into SDR. Changing the file extension or raising VLC brightness cannot do that conversion."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the source for HDR playback",
+        "body": "Check the actual display where the clip will be viewed. A successful SDR conversion cannot recover detail that was missing when you recorded the video. Space Sheep Studio develops VideoFix: HDR Video Converter."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.microsoft.com",
+        "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/hdr-settings-in-windows"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/VLC/comments/1wybioy/how_do_you_properly_play_hdr_videos_in_vlc/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "See how HDR-to-SDR tone mapping works",
+        "url": "/guides/hdr-tone-mapping-highlights/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-video-too-dark-vlc-sdr-copy.webp",
+    "figureAlt": "A single scene with a sunlit window and dark bookshelves viewed on a desktop monitor beside a phone.",
+    "figureCaption": "AI illustration of one scene to check in two players. It does not show measured HDR or SDR output.",
+    "figureWidth": 1774,
+    "figureHeight": 887,
+    "i18n": {
+      "id": "iphone-hdr-video-too-dark-vlc-sdr-copy",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A single scene with a sunlit window and dark bookshelves viewed on a desktop monitor beside a phone.",
+        "caption": "AI illustration of one scene to check in two players. It does not show measured HDR or SDR output."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-video-too-dark-vlc-sdr-copy.webp",
+      "width": 1774,
+      "height": 887,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/hdr-tone-mapping-highlights/index.html"
+  },
+  {
+    "slug": "guides/iphone-audio-only-left-ear-export-mono",
+    "tag": "PRACTICAL GUIDE",
+    "title": "iPhone Recording Plays in One Ear? Export Mono",
+    "description": "When an iPhone recording plays in only one ear, check another file and your headphone settings. Export a separate mono file and verify both sides.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6769563659",
+    "direct": "If only one recording plays in one ear, make a mono audio copy and listen to that file with your normal headphone settings.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check a second file first",
+        "body": "Play a song or recording you know works in both ears. If it also sounds one-sided, center the audio balance in iPhone Accessibility settings and check your headphones. If the problem follows just the recording, work from a copy of that file."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the audio file in Files and keep the original. Choose the file in Audio Compressor MP3 Converter."
+      },
+      {
+        "id": "step-2",
+        "text": "Select MP3 and open the channel settings. Choose Mono and export with a different filename so you can identify the copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the new copy on normal stereo headphones. Check that the voice comes through both sides and that quiet words are still clear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Why a mono export can help",
+        "body": "A single microphone can be recorded into one side of a stereo file while the other side stays quiet. A mono export produces one channel. A typical stereo player sends that channel to both ears. You are changing the file so the recipient does not have to change their own playback settings."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the rest of the recording",
+        "body": "Listen to any mixed music or other voices too. Combining stereo channels can change levels and can weaken some sounds. If the voice remains inaudible or distorted in the source, this conversion will not restore it. Space Sheep Studio develops Audio Compressor MP3 Converter."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/adjust-audio-settings-iphb80ab7516/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/audio/comments/nxfqz9"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Choose an audio file format for sharing",
+        "url": "/guides/aac-vs-mp3/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-audio-only-left-ear-export-mono.webp",
+    "figureAlt": "A single microphone and stereo headphones with both ear cups visible.",
+    "figureCaption": "AI illustration of one microphone and two headphone cups. Listen to the saved file on both sides.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "iphone-audio-only-left-ear-export-mono",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A single microphone and stereo headphones with both ear cups visible.",
+        "caption": "AI illustration of one microphone and two headphone cups. Listen to the saved file on both sides."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-audio-only-left-ear-export-mono.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/aac-vs-mp3/index.html"
+  },
+  {
+    "slug": "guides/compress-iphone-video-exchange-message-limit",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fit an iPhone Video Under an Exchange Email Limit",
+    "description": "Make an H.264 MP4 copy that leaves room for mail encoding and other message content when an iPhone video exceeds a work Exchange message limit.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6769563339",
+    "direct": "To fit an iPhone video under an Exchange message limit, compress a separate MP4 copy and leave room for email encoding and the other attachments.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check what your limit measures",
+        "body": "Ask your mail administrator or check the error for the relevant cap. A total message limit counts more than the raw video. Base64 encoding alone adds roughly one third to a binary attachment, before line wrapping, headers and the rest of the message."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the original video. Start with the limit for your mailbox and recipient. For a 20 MB whole-message cap, a 13 MB video becomes about 17.3 MB after Base64 alone. Other attachments can use the remaining room."
+      },
+      {
+        "id": "step-2",
+        "text": "In Phone Cleaner: Photo & Video, choose the clip, select MP4 with H.264, and try a smaller export. Use the preview and size comparison before sharing."
+      },
+      {
+        "id": "step-3",
+        "text": "Check the saved copy’s size and play it through. Attach that exact copy to the work draft. If the policy disallows attachments, use an approved transfer method."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep room in the draft",
+        "body": "Your organization may set an attachment cap as well as a total message cap. A recipient can apply a smaller cap. If you are near the stated limit, lower the export size again and check the smallest detail someone needs to read."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the original video",
+        "body": "Compression can remove detail. Keep the original in case someone needs it later. Space Sheep Studio develops Phone Cleaner: Photo & Video."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from learn.microsoft.com",
+        "url": "https://learn.microsoft.com/en-us/exchange/mail-flow/message-size-limits?view=exchserver-2016"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/sysadmin/comments/1uf8myd/emails_on_ios_devices_not_sending_if_attachment/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Estimate the size budget for a shorter video",
+        "url": "/guides/estimate-10mb-video-budget-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/compress-iphone-video-exchange-message-limit.webp",
+    "figureAlt": "An envelope containing a smaller video card with space left around it for the rest of the message.",
+    "figureCaption": "AI illustration of leaving room around a video attachment in the total message budget.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "compress-iphone-video-exchange-message-limit",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An envelope containing a smaller video card with space left around it for the rest of the message.",
+        "caption": "AI illustration of leaving room around a video attachment in the total message budget."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-iphone-video-exchange-message-limit.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/estimate-10mb-video-budget-iphone/index.html"
+  },
+  {
+    "slug": "guides/batch-convert-iphone-proraw-dng-jpeg",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Batch Convert iPhone ProRAW Photos to JPEG",
+    "description": "Make JPEG copies of several iPhone ProRAW DNG photos in one PhotoFix batch. Test a few scenes and check the exported set before sharing.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6816526877",
+    "direct": "Use PhotoFix’s RAW-to-JPEG conversion on a group of selected ProRAW photos, then check the JPEG set and keep the original DNGs.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Try a small group first",
+        "body": "Test a bright scene, a low-light scene and a photo with important colors. JPEG contains the rendered image, so review those copies before you process a large set."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In PhotoFix: HDR to Normal Photos, select compatible ProRAW originals and choose RAW to JPEG. Check the preview and decide whether to retain capture date and location."
+      },
+      {
+        "id": "step-2",
+        "text": "Convert in groups you can track. Save each result group separately where practical so you can check which photos are already done."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare the number of completed exports with your selection. Open a file from each group and check dimensions, appearance and format. Retry any failed image on its own."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Prepare copies for delivery",
+        "body": "Use JPEG when your recipient needs a finished, widely supported file. ProRAW keeps more editing latitude for exposure and white balance. If you want more control over the rendering, finish that edit before delivering your JPEG copy."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the batch limits",
+        "body": "The app supports device-compatible RAW files up to 60 megapixels. Each successful photo conversion uses one conversion from the free allowance, so test before starting a large batch. Space Sheep Studio develops PhotoFix."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/119916"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/applehelp/comments/1sfnwcm/apple_camera_photos/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check the first RAW to JPEG conversion",
+        "url": "/guides/convert-raw-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/batch-convert-iphone-proraw-dng-jpeg.webp",
+    "figureAlt": "Three different sample photos for testing one ProRAW conversion batch: a sunlit scene, a low-light scene and a colorful still life.",
+    "figureCaption": "AI illustration of three scenes to sample before a batch. It does not show file conversion results.",
+    "figureWidth": 1752,
+    "figureHeight": 897,
+    "i18n": {
+      "id": "batch-convert-iphone-proraw-dng-jpeg",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Three different sample photos for testing one ProRAW conversion batch: a sunlit scene, a low-light scene and a colorful still life.",
+        "caption": "AI illustration of three scenes to sample before a batch. It does not show file conversion results."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/batch-convert-iphone-proraw-dng-jpeg.webp",
+      "width": 1752,
+      "height": 897,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
+  },
+  {
+    "slug": "guides/split-long-auto-caption-at-phrase-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Split a Long Auto Caption at a Spoken Pause",
+    "description": "Split an editable auto caption into two timed phrases on iPhone, then preview the new boundary and check that all spoken words remain.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6770354079",
+    "direct": "Split an editable auto caption at a natural break in the speech, then preview the cut and check when the second phrase appears.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Find the break in the audio",
+        "body": "Play the line once. Listen for a pause or the start of the next phrase. Keep names and closely linked words together, even if they would make two lines of different lengths."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Generate captions in Subtitle Maker: Just Captions. Open the caption editor and find the long editable segment."
+      },
+      {
+        "id": "step-2",
+        "text": "Place the text cursor between the two spoken phrases and tap the scissors control in that caption row."
+      },
+      {
+        "id": "step-3",
+        "text": "Preview from a few seconds before the split. Confirm the second phrase appears when it is spoken. Adjust timing if the words appear too early or too late."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check both new segments",
+        "body": "Make sure neither piece lost a word and each stays on screen long enough to read. A line wrap changes the shape of one caption. A split makes two timed captions that can appear in sequence."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Preview the final format",
+        "body": "Check the timing and line wrap in your final aspect ratio, then export a copy. Captions already rendered into the picture need the source project or a clean source video to make this edit. Space Sheep Studio develops Subtitle Maker: Just Captions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from dcmp.org",
+        "url": "https://dcmp.org/learn/597-captioning-key---text"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/CapCut/comments/1x964cb/anyone_know_how_to_split_caption/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Keep the full phrase readable in a caption",
+        "url": "/guides/readable-captions-fewer-word-flashes/"
+      }
+    ],
+    "figure": "/assets/guides/split-long-auto-caption-at-phrase-iphone.webp",
+    "figureAlt": "A presenter speaking on camera beside two paper strips that show where one sentence can split into separate phrases.",
+    "figureCaption": "AI illustration of a phrase break. In the editor, check the exact moment against the recorded voice.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "split-long-auto-caption-at-phrase-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A presenter speaking on camera beside two paper strips that show where one sentence can split into separate phrases.",
+        "caption": "AI illustration of a phrase break. In the editor, check the exact moment against the recorded voice."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/split-long-auto-caption-at-phrase-iphone.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/readable-captions-fewer-word-flashes/index.html"
+  },
+  {
+    "slug": "guides/png-299-999-dpi-instead-of-300",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why a 300 DPI PNG Can Show 299.999 DPI",
+    "description": "Find out how pixels per metre can make a 300 DPI PNG display as 299.999 DPI. Check both pixel dimensions and the tag before sending it to print.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6822865782",
+    "direct": "A 300 DPI PNG can display as 299.999 DPI because PNG stores physical density in whole pixels per metre. Check the pixel dimensions before exporting again.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "The difference is rounding",
+        "body": "The closest whole-number setting is 11,811 pixels per metre. Multiply by 0.0254 metres per inch and you get 299.9994 pixels per inch. Readers can round that value for display in different ways."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the source and exported PNG in the file checker in DPI: Photo Print Prep. Compare their pixel dimensions and both density axes."
+      },
+      {
+        "id": "step-2",
+        "text": "Check the intended dimensions against the print order. If the pixels are unchanged, this rounding alone does not move your crop or remove image detail."
+      },
+      {
+        "id": "step-3",
+        "text": "If a strict checker rejects the file and accepts JPEG, export a separate JPEG with the required DPI and verify that saved file. If it requires PNG, ask how it handles rounding."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep transparency in mind",
+        "body": "JPEG is suitable for many print workflows, but it does not retain transparent pixels. Use the original PNG when transparency is required. Avoid repeated lossy conversion if you need to make another copy."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the file that goes to print",
+        "body": "Match the report to the filename you upload. A lab can base its effective print resolution on its own crop and paper size. A lab’s warning can still matter if the image has too few pixels for the selected size. Space Sheep Studio develops DPI: Photo Print Prep."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.w3.org",
+        "url": "https://www.w3.org/TR/png-3/#11pHYs"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-712/cs6-resolution-issues-while-saving-psd-as-png-1064793"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check what a print lab means by DPI",
+        "url": "/guides/photo-lab-reports-wrong-dpi/"
+      }
+    ],
+    "figure": "/assets/guides/png-299-999-dpi-instead-of-300.webp",
+    "figureAlt": "A small photo print with a metric ruler above it and an inch ruler below it.",
+    "figureCaption": "AI illustration of one print measured in two units. Use the file’s actual pixel dimensions for your own check.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "png-299-999-dpi-instead-of-300",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A small photo print with a metric ruler above it and an inch ruler below it.",
+        "caption": "AI illustration of one print measured in two units. Use the file’s actual pixel dimensions for your own check."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/png-299-999-dpi-instead-of-300.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/photo-lab-reports-wrong-dpi/index.html"
+  },
+  {
+    "slug": "guides/combine-running-map-and-splits-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Share a Running Map and Splits in One iPhone Image",
+    "description": "Put your route and pace splits in one shareable iPhone image. Keep distance units visible and check the exported map for private details before posting.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6810266264",
+    "direct": "Put a shareable route image above a screenshot of your pace splits, then export the two views as one tall image on your iPhone.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the parts you want people to see",
+        "body": "Start with just the activity map and the split rows you need. Keep distance and pace units visible. If you plan to post publicly, choose a map view that omits places you want to keep private, or share only the splits."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the shareable route view and take a screenshot of the split table. If you use Strava’s map controls, open the exact image you will share and check which details it shows."
+      },
+      {
+        "id": "step-2",
+        "text": "Select both images in Combine Photos: Stitch & Grid. Use a vertical layout and place the route on top. Adjust each crop and leave the split headers and units in view."
+      },
+      {
+        "id": "step-3",
+        "text": "Save one JPEG or PNG. Open the saved file on your phone and make sure you can read the split rows without zooming. Take one last look at the route start and end before posting."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use a shorter set if the text is tiny",
+        "body": "For a long run, include the splits that explain the effort you want to show. A narrow table can become hard to read when the platform scales the image. Preview your post or draft at normal phone size."
+      },
+      {
+        "id": "detail-2",
+        "heading": "The finished image is a separate copy",
+        "body": "Once you share a screenshot collage, changes to activity privacy do not update that image. Space Sheep Studio develops Combine Photos: Stitch & Grid."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.strava.com",
+        "url": "https://support.strava.com/en-us/articles/15402012-how-do-i-edit-my-map-visibility-on-strava"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/Strava/comments/1y79gaw/how_to_share_activity_with_the_map_outline/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Keep the combined image readable",
+        "url": "/guides/why-photo-collage-looks-blurry/"
+      }
+    ],
+    "figure": "/assets/guides/combine-running-map-and-splits-iphone.webp",
+    "figureAlt": "A runner’s shoes beside a printed route outline and a separate split table arranged vertically.",
+    "figureCaption": "AI illustration of a route and split table. Use your own saved images and check the visible location details.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "combine-running-map-and-splits-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A runner’s shoes beside a printed route outline and a separate split table arranged vertically.",
+        "caption": "AI illustration of a route and split table. Use your own saved images and check the visible location details."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-running-map-and-splits-iphone.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/why-photo-collage-looks-blurry/index.html"
+  },
+  {
+    "slug": "guides/add-fixed-date-watermark-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Add a Fixed Date Watermark to a PDF on iPhone",
+    "description": "Add a review or issue date that stays the same when a PDF is opened later. Export a separate watermarked copy and check the date on each page.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6769761016",
+    "direct": "Type the date as plain watermark text and export a separate PDF copy so the visible date stays the same when the document is opened later.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Name what the date means",
+        "body": "Choose the date of the event you are marking. A review date and an issue date can be different. For an international audience, choose a clear format such as 2026-12-10 and add a short label such as Reviewed."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the clean PDF in PDF Watermark & Stamp. Enter the complete text, including the fixed date, in the watermark field."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a centered or repeated layout. Preview a dense page and a sparse page to check that the date is easy to read and that the underlying text is clear."
+      },
+      {
+        "id": "step-3",
+        "text": "Export the marked PDF with a distinct filename. Reopen that copy in a PDF viewer and check the label on each page before sharing."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the same original for a new review date",
+        "body": "If another review takes place, reopen the clean master and make a new marked copy. Save each dated version separately. This avoids stacking two dates on the same document."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Use a timestamp service if you need verification",
+        "body": "A watermark shows the date you typed. It does not establish when someone signed or viewed the PDF. If your process requires a verifiable time or signature, follow that process. Space Sheep Studio develops PDF Watermark & Stamp."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from community.adobe.com",
+        "url": "https://community.adobe.com/questions-9/watermark-with-static-date-i-e-document-date-when-stamped-vs-when-opened-1243446"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Write a watermark that identifies the purpose",
+        "url": "/guides/pdf-purpose-watermark-text/"
+      }
+    ],
+    "figure": "/assets/guides/add-fixed-date-watermark-pdf-iphone.webp",
+    "figureAlt": "An example watermarked sheet with a clearly written review date beside an ordinary desk calendar.",
+    "figureCaption": "AI illustration of one fixed review date printed on a copy. Enter the date that applies to your document.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "add-fixed-date-watermark-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An example watermarked sheet with a clearly written review date beside an ordinary desk calendar.",
+        "caption": "AI illustration of one fixed review date printed on a copy. Enter the date that applies to your document."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/add-fixed-date-watermark-pdf-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/pdf-purpose-watermark-text/index.html"
+  },
+  {
+    "slug": "guides/iphone-selfie-light-under-hat-brim",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Light Your Eyes Under a Hat Brim in an iPhone Selfie",
+    "description": "Keep your hat on and get light under the brim in an iPhone selfie. Adjust the angle first, then use neutral screen fill and check the saved photo.",
+    "reviewed": "2026-12-11",
+    "published": "2026-12-11",
+    "appId": "6778131414",
+    "direct": "Tilt the brim until your eyes are visible, then bring a little neutral screen light in from the front under the brim.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check what the brim blocks",
+        "body": "Look at the front-camera preview. If the brim covers part of your eyes in the picture, tilt the hat up a little. Raising the light level will not uncover something the camera cannot see."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open GlowPop: Selfie Glow Camera and choose a white screen light at low brightness."
+      },
+      {
+        "id": "step-2",
+        "text": "Bring the phone slightly lower or tilt the brim up enough for the screen light to reach your eyes. Keep the phone near eye level so you avoid lighting your face steeply from below."
+      },
+      {
+        "id": "step-3",
+        "text": "Raise the fill a little at a time, then take a test photo. In the saved image, check that you can see your eyes and that the nose and cheeks have no strong upward shadows."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If direct sunlight is too strong",
+        "body": "Move into open shade and face a brighter open area if possible. In harsh sun, a phone screen will often add too little light to matter. Retest the photo in shade before turning brightness all the way up."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Compare the same framing",
+        "body": "Keep the angle and distance steady while you check lower and higher brightness. This makes it easier to tell whether the fill helps without changing the brim’s position in the frame. Space Sheep Studio develops GlowPop: Selfie Glow Camera."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from westernhorseman.com",
+        "url": "https://westernhorseman.com/culture/revealing-light/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Soften shadows from an overhead light",
+        "url": "/guides/selfie-overhead-light-eye-shadows/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-selfie-light-under-hat-brim.webp",
+    "figureAlt": "A cap wearer holds a phone just below the brim, with a second view showing the eyes visible beneath the tilted brim.",
+    "figureCaption": "AI lighting example using the same subject and setting. The phone position lets the screen light reach under the brim.",
+    "figureWidth": 1199,
+    "figureHeight": 1312,
+    "i18n": {
+      "id": "iphone-selfie-light-under-hat-brim",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A cap wearer holds a phone just below the brim, with a second view showing the eyes visible beneath the tilted brim.",
+        "caption": "AI lighting example using the same subject and setting. The phone position lets the screen light reach under the brim."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-selfie-light-under-hat-brim.webp",
+      "width": 1199,
+      "height": 1312,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/."
+    },
+    "discoveryBacklink": "guides/selfie-overhead-light-eye-shadows/index.html"
   }
 ]

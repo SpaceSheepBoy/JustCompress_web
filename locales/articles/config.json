@@ -1562,6 +1562,86 @@
       "locales": [],
       "translation_date": "2026-12-08",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-pdf-files-one-ircc-upload-iphone",
+      "slug": "guides/combine-pdf-files-one-ircc-upload-iphone",
+      "component": "article-combine-pdf-files-one-ircc-upload-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-video-too-dark-vlc-sdr-copy",
+      "slug": "guides/iphone-hdr-video-too-dark-vlc-sdr-copy",
+      "component": "article-iphone-hdr-video-too-dark-vlc-sdr-copy",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-audio-only-left-ear-export-mono",
+      "slug": "guides/iphone-audio-only-left-ear-export-mono",
+      "component": "article-iphone-audio-only-left-ear-export-mono",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-iphone-video-exchange-message-limit",
+      "slug": "guides/compress-iphone-video-exchange-message-limit",
+      "component": "article-compress-iphone-video-exchange-message-limit",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "batch-convert-iphone-proraw-dng-jpeg",
+      "slug": "guides/batch-convert-iphone-proraw-dng-jpeg",
+      "component": "article-batch-convert-iphone-proraw-dng-jpeg",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "split-long-auto-caption-at-phrase-iphone",
+      "slug": "guides/split-long-auto-caption-at-phrase-iphone",
+      "component": "article-split-long-auto-caption-at-phrase-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "png-299-999-dpi-instead-of-300",
+      "slug": "guides/png-299-999-dpi-instead-of-300",
+      "component": "article-png-299-999-dpi-instead-of-300",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-running-map-and-splits-iphone",
+      "slug": "guides/combine-running-map-and-splits-iphone",
+      "component": "article-combine-running-map-and-splits-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "add-fixed-date-watermark-pdf-iphone",
+      "slug": "guides/add-fixed-date-watermark-pdf-iphone",
+      "component": "article-add-fixed-date-watermark-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-selfie-light-under-hat-brim",
+      "slug": "guides/iphone-selfie-light-under-hat-brim",
+      "component": "article-iphone-selfie-light-under-hat-brim",
+      "locales": [],
+      "translation_date": "2026-12-11",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
