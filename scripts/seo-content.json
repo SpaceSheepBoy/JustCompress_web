@@ -21916,5 +21916,393 @@
       "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
     },
     "discoveryBacklink": "apps/retrophone/index.html"
+  },
+  {
+    "slug": "guides/make-sdr-photo-copy-before-instagram-carousel",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make SDR Photo Copies for an Instagram Carousel",
+    "description": "When iPhone HDR stills look different between the Instagram preview and feed, prepare SDR JPEG copies and check the published carousel against them.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6816526877",
+    "direct": "If your iPhone HDR stills change appearance between the Instagram preview and feed, make SDR JPEG copies before you build the carousel.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Create a reference you can compare",
+        "body": "The editor, the posted feed and your phone’s photo library can display the same HDR file differently. Start with one image where that change is obvious. Keep the HDR original and use a separate SDR copy as your reference."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the source image in PhotoFix: HDR to Normal Photos. Choose HDR to normal photo, then export a JPEG and save the copy."
+      },
+      {
+        "id": "step-2",
+        "text": "Review that SDR copy in Photos. Look at a bright cloud or window, check the main subject and zoom in on shadows. If the copy is suitable, convert the other HDR stills the same way. You can use batch processing."
+      },
+      {
+        "id": "step-3",
+        "text": "Choose the SDR copies when assembling the carousel. After posting, compare a feed slide with its local SDR copy on the same display. Check any crop or filter you applied in the editor."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use SDR when you want a common reference",
+        "body": "HDR photos can include bright detail that some viewers display above standard white. An SDR export maps that brightness into a standard range before the upload. A device, app or service can still alter the way the posted image looks."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep a copy of the source",
+        "body": "SDR is a separate delivery choice. Save the original HDR image for other edits or displays. Space Sheep Studio develops PhotoFix: HDR to Normal Photos."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/lightroom/desktop/edit-photos/hdr-output.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/instagramAsk/comments/1xnxof5/did_instagram_silently_remove_support_for_hdr/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/make-sdr-photo-copy-before-messaging-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/make-sdr-photo-copy-before-instagram-carousel.webp",
+    "figureAlt": "A photographer sorts outdoor still photos beside a phone, including a mountain-bike image with bright skies and dark trees.",
+    "figureCaption": "AI illustration of one set of stills to check before posting. The image does not show Instagram output or an HDR comparison.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "make-sdr-photo-copy-before-instagram-carousel",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A photographer sorts outdoor still photos beside a phone, including a mountain-bike image with bright skies and dark trees.",
+        "caption": "AI illustration of one set of stills to check before posting. The image does not show Instagram output or an HDR comparison."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/make-sdr-photo-copy-before-instagram-carousel.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/make-sdr-photo-copy-before-messaging-iphone/index.html"
+  },
+  {
+    "slug": "guides/fix-sound-alike-words-iphone-auto-captions",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Sound-Alike Words in iPhone Auto Captions",
+    "description": "Catch auto-caption mistakes like brake and break before exporting an iPhone video. Use the full sentence to choose the right word, then preview the fix.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6770354079",
+    "direct": "When an auto caption uses a word that sounds right but reads wrong, listen to the full sentence, correct the transcript, and preview the line before export.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Read the line as if the sound were off",
+        "body": "A spellchecker can accept both brake and break. The sentence tells you which one belongs. In a bike tutorial, “check the front brake” points to a part. In a rest reminder, “take a short break” points to a pause."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Generate captions in Subtitle Maker: Just Captions. Play the clip once and flag any short line that could be read two ways."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the caption text and replay the line with the words around it. Edit the word that changes the meaning. If you did not record the clip and the intended wording remains unclear, check with the speaker."
+      },
+      {
+        "id": "step-3",
+        "text": "Preview the corrected line in context. Watch it once with sound and once muted. Confirm that it reads naturally and fits on screen, then export the captioned video."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check repeated instructions",
+        "body": "If a term appears in several steps, review each occurrence. A blanket replacement can turn a correct word into an error elsewhere. Check any exported SRT copy from the same corrected project if you also deliver subtitles separately."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Correct the words before styling",
+        "body": "Highlighting a wrong word can draw extra attention to it. Review the text first, then choose the caption style. Space Sheep Studio develops Subtitle Maker: Just Captions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.merriam-webster.com",
+        "url": "https://www.merriam-webster.com/dictionary/homophone"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://captionsbro.app/blog/how-to-add-captions-on-iphone/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/caption-punctuation-meaning/"
+      }
+    ],
+    "figure": "/assets/guides/fix-sound-alike-words-iphone-auto-captions.webp",
+    "figureAlt": "A hand squeezing a bicycle brake lever beside a notepad.",
+    "figureCaption": "AI illustration of a bicycle brake. The surrounding sentence tells you whether a speaker means brake or break.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "fix-sound-alike-words-iphone-auto-captions",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A hand squeezing a bicycle brake lever beside a notepad.",
+        "caption": "AI illustration of a bicycle brake. The surrounding sentence tells you whether a speaker means brake or break."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/fix-sound-alike-words-iphone-auto-captions.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/caption-punctuation-meaning/index.html"
+  },
+  {
+    "slug": "guides/block-safari-at-night-iphone-schedule",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Block Safari at Night on iPhone With a Schedule",
+    "description": "Set a recurring iPhone rule that blocks Safari at night and leaves it available during the day. Check Safari and a second app when the rule is active.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6758529772",
+    "direct": "To block Safari at night while keeping daytime access, schedule a recurring rule for Safari alone and test it when the rule is active.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the app you want to close",
+        "body": "Select Safari by name if you see it in the app picker. Selecting a whole app category can affect more apps than you intended. Write down when you want browsing to stop and when you want it to resume."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Dying Soon: Screen Time Limit. In the app blocker, create a scheduled rule, allow Apple Screen Time access if needed, and select Safari."
+      },
+      {
+        "id": "step-2",
+        "text": "Set the start and end times. For a schedule that spans midnight, check how the chosen days are shown and verify that the rule covers both sides of midnight as intended."
+      },
+      {
+        "id": "step-3",
+        "text": "During the active rule, try opening Safari. Then check an app you need at night, such as Clock. When the rule ends, open Safari again to check that normal daytime access returns."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the daytime use you need",
+        "body": "A nightly rule uses time of day. A daily app limit can run out in the afternoon even if you only wanted a quiet evening. If Safari still opens during the rule, check the selected app, rule hours and Screen Time authorization."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the links you normally open",
+        "body": "Apps can show web pages inside their own browsers. A Safari rule applies to Safari. Check how a link opens before relying on the rule for your whole evening. Space Sheep Studio develops Dying Soon: Screen Time Limit."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://discussions.apple.com/thread/254510103?page=1&sortBy=rank"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/app-block-start-time-vs-daily-limit/"
+      }
+    ],
+    "figure": "/assets/guides/block-safari-at-night-iphone-schedule.webp",
+    "figureAlt": "An iPhone face down beside a bedside clock and a book before lights out.",
+    "figureCaption": "AI illustration of an evening routine. Check the actual start and end times on your phone.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "block-safari-at-night-iphone-schedule",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An iPhone face down beside a bedside clock and a book before lights out.",
+        "caption": "AI illustration of an evening routine. Check the actual start and end times on your phone."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/block-safari-at-night-iphone-schedule.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/app-block-start-time-vs-daily-limit/index.html"
+  },
+  {
+    "slug": "guides/compress-long-iphone-training-video-250mb",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fit a Long iPhone Training Video Under 250 MB",
+    "description": "Compress a full-length iPhone training video for a work upload limit. Estimate the data budget, verify the MP4 size, and review the hardest parts to see.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6769563339",
+    "direct": "For a 40-minute iPhone training video with a 250 MB upload cap, make a smaller MP4 copy, then check its size, speech and screen detail before uploading.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Work out the data budget",
+        "body": "250 MB over 40 minutes allows about 0.83 megabits per second for everything in the file. The video itself gets less because audio and the file container also take space. Leave room below the limit for the finished export."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original and confirm the portal’s allowed format and full duration requirement. If it accepts H.264 MP4, open the original in Phone Cleaner: Photo & Video and choose that output."
+      },
+      {
+        "id": "step-2",
+        "text": "Try a smaller quality preset or reduce the output resolution. Export a separate copy and read its actual size. If it still exceeds the limit, return to the original and try a smaller setting."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the beginning, the smallest text or fastest demonstration, and the end. Confirm that the audio is clear and the duration is complete. Check the size of the exact file you are going to attach."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the parts the viewer needs",
+        "body": "Slides can look fine while small screen text or quick hand movements blur. At a tight limit, test one demanding moment on the same display your reviewer will use if possible."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Ask before splitting the file",
+        "body": "If the acceptable copy exceeds the cap, ask whether the portal allows multiple files or another delivery method. Keep the complete original for any new export. Space Sheep Studio develops Phone Cleaner: Photo & Video."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/127765"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/techsupport/comments/1fh5k4n"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/compress-4k-iphone-video-school-upload/"
+      }
+    ],
+    "figure": "/assets/guides/compress-long-iphone-training-video-250mb.webp",
+    "figureAlt": "A work training setup with phone on a tripod, notes, and a laptop displaying a practice demonstration.",
+    "figureCaption": "AI illustration of a recorded training session. Check the saved copy at the smallest important detail.",
+    "figureWidth": 1199,
+    "figureHeight": 1312,
+    "i18n": {
+      "id": "compress-long-iphone-training-video-250mb",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A work training setup with phone on a tripod, notes, and a laptop displaying a practice demonstration.",
+        "caption": "AI illustration of a recorded training session. Check the saved copy at the smallest important detail."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-long-iphone-training-video-250mb.webp",
+      "width": 1199,
+      "height": 1312,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/compress-4k-iphone-video-school-upload/index.html"
   }
 ]
