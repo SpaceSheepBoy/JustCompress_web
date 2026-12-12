@@ -207,5 +207,14 @@
     "minimum_os": "18.0",
     "checked": "2026-12-11",
     "source": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+  },
+  "6779689980": {
+    "name": "Y2K Cam: CCD Digital Camera",
+    "url": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4",
+    "available": true,
+    "version": "1.5",
+    "minimum_os": "17.0",
+    "checked": "2026-12-12",
+    "source": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4"
   }
 }

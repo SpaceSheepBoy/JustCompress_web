@@ -1658,6 +1658,30 @@
       "locales": [],
       "translation_date": "2026-12-11",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-sdr-copy-after-effects",
+      "slug": "guides/iphone-hdr-sdr-copy-after-effects",
+      "component": "article-iphone-hdr-sdr-copy-after-effects",
+      "locales": [],
+      "translation_date": "2026-12-12",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "share-live-photo-motion-android-video",
+      "slug": "guides/share-live-photo-motion-android-video",
+      "component": "article-share-live-photo-motion-android-video",
+      "locales": [],
+      "translation_date": "2026-12-12",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "shoot-orange-date-stamp-iphone-photos",
+      "slug": "guides/shoot-orange-date-stamp-iphone-photos",
+      "component": "article-shoot-orange-date-stamp-iphone-photos",
+      "locales": [],
+      "translation_date": "2026-12-12",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

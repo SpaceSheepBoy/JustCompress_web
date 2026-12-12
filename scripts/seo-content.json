@@ -21625,5 +21625,296 @@
       "provenance": "Built-in imagegen, 2026-12-11. Original and full prompt retained in growth/output/seo-agent/2026-12-11/batch-2/."
     },
     "discoveryBacklink": "guides/live-photo-sdr-keep-motion/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-sdr-copy-after-effects",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Prepare iPhone HDR Footage for After Effects SDR",
+    "description": "Make a Rec.709 copy of iPhone HDR footage before importing it into an SDR After Effects project. Check the source profile and test the finished render.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6812821310",
+    "direct": "If your iPhone HDR footage changes color in an SDR After Effects project, make a tone-mapped Rec.709 copy first and test that copy in a short render.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Confirm the delivery format",
+        "body": "Use this workflow for a project that will be delivered in SDR. Keep the original HDR clip. Start with one shot that has a face or another midtone alongside a bright window or lamp. That makes unexpected changes easier to spot."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original clip in VideoFix: HDR Video Converter on iPhone or iPad. Choose Repair video color to export an H.264 MP4 with Rec.709 SDR color. Save the copy with SDR in its filename."
+      },
+      {
+        "id": "step-2",
+        "text": "Import the copy into After Effects. Open Interpret Footage and check the media color space. For a standard SDR project, compare that input with the project’s color working space and the intended output profile."
+      },
+      {
+        "id": "step-3",
+        "text": "Render a few seconds. Play the render and the SDR source on the same display. Check the highlights, shadow detail and skin tones before converting the remaining takes."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Conversion and interpretation do different jobs",
+        "body": "A color-space override tells After Effects how to read the values in a file. Tone mapping changes the bright HDR values to fit the SDR range. Assigning a Rec.709 profile to an HDR source without a matching conversion can give you misleading colors."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the HDR source handy",
+        "body": "Use the original for an HDR delivery workflow or for a different grade later. A converted copy cannot recover detail that was missing at capture. Space Sheep Studio develops VideoFix: HDR Video Converter."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from helpx.adobe.com",
+        "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-management/color-management.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://community.adobe.com/questions-529/import-video-from-iphone-pro-15-in-hdr-to-ae-58985"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-sdr-copy-after-effects.webp",
+    "figureAlt": "An editing workstation displays a clip with a seated subject and a bright window.",
+    "figureCaption": "AI illustration of a test frame with midtones and highlights. It does not show measured HDR or SDR output.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-hdr-sdr-copy-after-effects",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An editing workstation displays a clip with a seated subject and a bright window.",
+        "caption": "AI illustration of a test frame with midtones and highlights. It does not show measured HDR or SDR output."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-sdr-copy-after-effects.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/share-live-photo-motion-android-video",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Share iPhone Live Photo Motion With an Android Phone",
+    "description": "If an iPhone Live Photo reaches Android as a still image, export its motion as an MP4 and check that the recipient can play the video.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6823122882",
+    "direct": "Export the Live Photo as an MP4 on your iPhone, then send the new video file so the Android recipient can play its motion.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Send the video from your library or Files",
+        "body": "A Live Photo holds a still image and a short moment of motion. Some sharing routes pass along only the still. After export, start from the new video in Photos or Files. Check for a duration or a play control before you attach it."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Live Photo to Video: 4K and select the Live Photo. If it is stored only in iCloud, wait for the full item to download."
+      },
+      {
+        "id": "step-2",
+        "text": "Review the motion and sound before export. Keep the whole moment for a memory, or trim it to the part your recipient needs. Choose MP4 and save the video to Photos or Files."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the saved MP4 on your iPhone. Attach that video and ask the recipient to play it. If the chat still presents it as an image, try sending the MP4 as a file where the chat supports file attachments."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use Photos for a quick single conversion",
+        "body": "Apple Photos can also save a Live Photo as a video. Open the Live Photo, tap More and choose Save as Video. Use the dedicated app if you want to trim the motion or choose whether to include sound before export."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the Live Photo on your iPhone",
+        "body": "The MP4 is a separate file. Keep the original to retain the Live Photo in your library. If you mute the export, check that the recipient does not need the audio. Space Sheep Studio develops Live Photo to Video: 4K."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-ca/guide/iphone/iphd8dbb3291/27/ios/27"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://picway.app/guides/live-photos-become-stills-transfer-to-android/"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/guides/export-live-photos-as-separate-videos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/share-live-photo-motion-android-video.webp",
+    "figureAlt": "Three successive views of a dog bounding across grass show the moments a short clip can carry.",
+    "figureCaption": "AI illustration of successive moments in one scene. The MP4 carries the motion between frames.",
+    "figureWidth": 1672,
+    "figureHeight": 941,
+    "i18n": {
+      "id": "share-live-photo-motion-android-video",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Three successive views of a dog bounding across grass show the moments a short clip can carry.",
+        "caption": "AI illustration of successive moments in one scene. The MP4 carries the motion between frames."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/share-live-photo-motion-android-video.webp",
+      "width": 1672,
+      "height": 941,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "guides/export-live-photos-as-separate-videos-iphone/index.html"
+  },
+  {
+    "slug": "guides/shoot-orange-date-stamp-iphone-photos",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Take iPhone Photos With an Orange Digicam Date Stamp",
+    "description": "Shoot a new iPhone photo with an orange retro camera date stamp. Check the saved picture and learn how the visible stamp differs from the capture date.",
+    "reviewed": "2026-12-12",
+    "published": "2026-12-12",
+    "appId": "6779689980",
+    "direct": "Use a retro camera app with a visible date stamp, take a test shot, and check that the amber digits appear in the saved picture.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose a corner with room for the stamp",
+        "body": "A digicam date stamp is part of the picture. Leave space near the edge so the digits do not cross a face or another detail. A busy background can make the stamp hard to see even when it is present."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Y2K Cam: CCD Digital Camera on iPhone. Choose one of its retro camera looks and frame a test shot. Its built-in retro date stamp is intended as part of the look."
+      },
+      {
+        "id": "step-2",
+        "text": "Take a photo and open the saved shot in the app’s gallery. Check the digits at full size and check again after cropping or sharing a copy."
+      },
+      {
+        "id": "step-3",
+        "text": "If you also want a clean picture, take a separate shot in the iPhone Camera app. Keep that version alongside the stamped photo."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "A visible stamp and a capture date serve different purposes",
+        "body": "A decorative stamp stays in the pixels when you share the photo. The date shown in a photo’s information panel is metadata. Use the original file and check that information when the actual capture date matters."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check your storefront",
+        "body": "The App Store badge opens the verified UK listing. Availability can vary by region. Space Sheep Studio develops Y2K Cam: CCD Digital Camera."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.idownloadblog.com",
+        "url": "https://www.idownloadblog.com/2023/06/19/how-to-add-timestamp-iphone-photos/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/Cameras/comments/1cspvwc"
+      },
+      {
+        "id": "store",
+        "label": "Y2K Cam: CCD Digital Camera 1.5 on the App Store",
+        "url": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related practical guide",
+        "url": "/apps/retrophone/"
+      }
+    ],
+    "figure": "/assets/guides/shoot-orange-date-stamp-iphone-photos.webp",
+    "figureAlt": "A compact-camera-style party photograph with small amber date digits in the lower right.",
+    "figureCaption": "AI illustration of a decorative digicam date stamp. It does not show an app export or certify a capture date.",
+    "figureWidth": 1448,
+    "figureHeight": 1086,
+    "i18n": {
+      "id": "shoot-orange-date-stamp-iphone-photos",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A compact-camera-style party photograph with small amber date digits in the lower right.",
+        "caption": "AI illustration of a decorative digicam date stamp. It does not show an app export or certify a capture date."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/shoot-orange-date-stamp-iphone-photos.webp",
+      "width": 1448,
+      "height": 1086,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
+    },
+    "discoveryBacklink": "apps/retrophone/index.html"
   }
 ]
