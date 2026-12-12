@@ -13,7 +13,7 @@ APPS=json.loads((ROOT/'scripts/app-portfolio.json').read_text())['apps'];BY_ID={
 NAMES={'Just PDF Compressor':BY_ID['6769762323']['name'],'Just PDF Watermark':BY_ID['6769761016']['name'],'Just Audio Compressor':BY_ID['6769563659']['name'],'Just Video Compressor':BY_ID['6769563339']['name'],'Homebrew Calculator: Brew Day':BY_ID['6811067941']['name']}
 ICONS={f'/assets/icons/app-{key}.png':BY_ID[appid]['icon']['src'] for key,appid in [('pdf','6769762323'),('watermark','6769761016'),('audio','6769563659'),('video','6769563339')]}
 FIXES=json.loads((ROOT/'scripts/public-copy-fixes.json').read_text())
-PENDING={'audiofix','dpi','talknice','retrophone'}
+PENDING={'audiofix','dpi','talknice'}
 def clean(text):
  for old,new in ICONS.items():text=text.replace(old,new)
  for old,new in NAMES.items():text=text.replace(old,new)

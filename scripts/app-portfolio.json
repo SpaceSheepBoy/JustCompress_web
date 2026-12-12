@@ -1014,6 +1014,70 @@
           "transformation": "Lossless WebP at original dimensions"
         }
       ]
+    },
+    {
+      "id": "6779689980",
+      "slug": "retrophone",
+      "name": "Y2K Cam: CCD Digital Camera",
+      "benefit": "Shoot retro photos and videos with four CCD-inspired looks",
+      "features": [
+        "Preview HoneyShot 7, DuskCam 5, Milky 55 and FlashPop 30 in the viewfinder before you shoot.",
+        "Capture photos, video and Live Photos with grain, soft sensor texture and amber date stamps.",
+        "Use flash, the self-timer and a composition grid. Review your shots in the gallery.",
+        "Import a photo and compare the original with four retro looks. Processing stays on your device."
+      ],
+      "access": "Start with 10 free photo captures. Videos and imported-photo previews are free. The one-time Lifetime purchase or the Monthly subscription unlocks unlimited photo captures and imported-photo exports.",
+      "caveat": "The retro look is applied when you capture a photo or video. Preview the filter first and keep the original when you import a photo.",
+      "version": "1.5",
+      "minimum_os": "17.0",
+      "checked": "2026-12-12",
+      "store_url": "https://apps.apple.com/us/app/y2k-cam-ccd-digital-camera/id6779689980",
+      "website": "https://justcompress.online/apps/retrophone/",
+      "privacy": "https://justcompress.online/apps/retrophone/privacy/",
+      "application_category": "MultimediaApplication",
+      "icon": {
+        "src": "/assets/apps/b25014c5f286e78527.jpg",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/5b/c8/e55bc89e-ecdf-514e-c385-531de2da4a5d/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "sha256": "b25014c5f286e78527f9ebef045544916be5902b14643cf3cb651e1dbe37b086",
+        "bytes": 29555,
+        "width": 512,
+        "height": 512
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/screenshots/9424039082289c492d.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/90/76/a9907683-d0af-9ce3-364c-06786ff15dca/en-US-APP_IPHONE_67-a3ad26a20b2be0f8.png/0x0ss.png",
+          "sha256": "9424039082289c492dd4b8e468525eb4965ec74325ebbe9604c58871c514d8ef",
+          "bytes": 188788,
+          "width": 1320,
+          "height": 2868,
+          "original_sha256": "795a3d8b276045bb15b3aae168c61ece860f3b2196ecbc6e53076a4867adf640",
+          "original_bytes": 2934670,
+          "transformation": "WebP quality 90 at original dimensions"
+        },
+        {
+          "src": "/assets/apps/screenshots/f8e75537890a2cbe8f.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fa/0e/07/fa0e0753-4f19-048c-657e-27bdbe343997/en-US-APP_IPHONE_67-8ca5be968ab99862.png/0x0ss.png",
+          "sha256": "f8e75537890a2cbe8fdc4a9394ee09022d8711522f8e7a21c03ae725a0eabb28",
+          "bytes": 145290,
+          "width": 1320,
+          "height": 2868,
+          "original_sha256": "fedd443b388a4bb9573efaa96eca31c317f45de7fd13fc9c22f794006f761954",
+          "original_bytes": 2762236,
+          "transformation": "WebP quality 90 at original dimensions"
+        },
+        {
+          "src": "/assets/apps/screenshots/54a17e861b5fd8ece0.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/82/b9/7d/82b97d40-82bf-4f70-e403-67876f940edf/en-US-APP_IPHONE_67-9cda032520ab7c02.png/0x0ss.png",
+          "sha256": "54a17e861b5fd8ece07af87432bf54f1b3f2142e6861370beca48838b9eee267",
+          "bytes": 118492,
+          "width": 1320,
+          "height": 2868,
+          "original_sha256": "820ea3586912d9fbf3cc5bc4ca27f004b71a2e0995a938954c2bb572c730dd87",
+          "original_bytes": 2183135,
+          "transformation": "WebP quality 90 at original dimensions"
+        }
+      ]
     }
   ]
 }

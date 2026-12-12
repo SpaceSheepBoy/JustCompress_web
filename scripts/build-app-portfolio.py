@@ -56,12 +56,13 @@ for a in APPS:
   continue
  locales='<nav class="product-languages" aria-label="Product language">'+''.join(f'<a href="{alternates[k]}" lang="{k}">{E(v["label"])}</a>' for k,v in LOCALES.items())+'</nav>' if a['slug']=='collage-maker' else ''
  platform=a.get('platform','iOS'); device='Mac' if platform=='macOS' else 'iPhone'
- body=f'<header class="product-heading"><div class="product-identity">{image(a["icon"],a["name"]+" icon","product-icon",False)}<div><p class="eyebrow">{device.upper()} APP</p><h1>{E(a["name"])}</h1></div></div><p class="product-lede">{E(a["benefit"])}</p><p class="product-version">US App Store version {E(a["version"])} · {platform} {E(a["minimum_os"])} or later · Checked {a["checked"] if platform=="macOS" or a["slug"] in ("cutout","livephoto") else DATA["checked"]}</p><a class="portfolio-button" href="{E(a["store_url"])}">View on the App Store ↗</a></header>{locales}'
+ body=f'<header class="product-heading"><div class="product-identity">{image(a["icon"],a["name"]+" icon","product-icon",False)}<div><p class="eyebrow">{device.upper()} APP</p><h1>{E(a["name"])}</h1></div></div><p class="product-lede">{E(a["benefit"])}</p><p class="product-version">US App Store version {E(a["version"])} · {platform} {E(a["minimum_os"])} or later · Checked {a["checked"] if platform=="macOS" or a["slug"] in ("cutout","livephoto","retrophone") else DATA["checked"]}</p><a class="portfolio-button" href="{E(a["store_url"])}">View on the App Store ↗</a></header>{locales}'
  body+=screenshots(a['screenshots'],a['name'])
  body+='<section class="product-section"><h2>What you can do</h2><ul class="feature-list">'+''.join('<li>'+E(f)+'</li>' for f in a['features'])+'</ul></section>'
  body+=f'<section class="product-section"><h2>Access and purchases</h2><p>{E(a["access"])}</p><p>Prices and availability can differ by storefront. Apple shows the current local offer before purchase.</p></section><section class="product-section"><h2>Before you export or share</h2><p>{E(a["caveat"])}</p></section>'
  if a.get('release_notes'):body+=f'<section class="product-section"><h2>Latest published update</h2><p class="product-version">Version {E(a["version"])} · released {E(a["release_date"])}</p><p>{E(a["release_notes"]).replace(chr(10),"<br>")}</p></section>'
  related={
+  '6779689980':[('/guides/shoot-orange-date-stamp-iphone-photos/','Take iPhone Photos With an Orange Digicam Date Stamp')],
   '6820696330':[('/tutorials/record-screen-and-camera-mac/','How to record your screen and camera on Mac')],
   '6769563659':[('/compress-audio-file-iphone/','How to compress an audio file on iPhone')],
   '6769563339':[('/compress-video-for-whatsapp/','Video too big for WhatsApp: choose how to send it')],
@@ -78,7 +79,7 @@ for a in APPS:
   badge=f'<a class="catalog-store-badge" href="{E(a["store_url"])}" aria-label="Download CamRecorder on the Mac App Store"><img src="/assets/brand/mac-app-store-badges/en.svg" width="242" height="63" style="display:block;width:242px;max-width:100%;height:auto" alt="Download on the Mac App Store"></a>'
   body=body.replace(f'<a class="portfolio-button" href="{E(a["store_url"])}">View on the App Store ↗</a>',badge)
   body=body.replace(f'<a class="portfolio-button" href="{E(a["store_url"])}">Get the Mac app ↗</a>',badge)
- if a['slug'] in ('cutout','livephoto'):
+ if a['slug'] in ('cutout','livephoto','retrophone'):
   badge=f'<a class="catalog-store-badge" href="{E(a["store_url"])}" aria-label="Download {E(a["name"])} on the App Store"><img src="/assets/brand/download-on-the-app-store.svg" width="150" height="50" alt="Download on the App Store"></a>'
   body=body.replace(f'<a class="portfolio-button" href="{E(a["store_url"])}">View on the App Store ↗</a>',badge)
   body=body.replace(f'<a class="portfolio-button" href="{E(a["store_url"])}">Get the iPhone app ↗</a>',badge)
@@ -150,7 +151,7 @@ apply_camrecorder_catalog()
 # Legal paths receive only the explicitly maintained mechanical repairs.
 import subprocess,sys
 finalize=['apps/livephoto/index.html','apps/camrecorder/index.html','apps/vidkit/index.html','apps/sober-wins/index.html',
-          'apps/cutout/index.html','apps/mantra-counter/privacy/index.html','apps/talknice/privacy/index.html',
+          'apps/cutout/index.html','apps/retrophone/index.html','apps/mantra-counter/privacy/index.html','apps/talknice/privacy/index.html',
           'apps/talknice/terms/index.html','apps/talknice/support/index.html']
 subprocess.run([sys.executable,str(ROOT/'scripts/refresh-public-pages.py'),'--only',*finalize],check=True)
 # The App directory is the social-bio landing page; its consented analytics went missing
