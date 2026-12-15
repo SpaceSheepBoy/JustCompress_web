@@ -22799,5 +22799,189 @@
       "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
     },
     "discoveryBacklink": "apps/cutout/index.html"
+  },
+  {
+    "slug": "guides/add-ccd-look-to-existing-iphone-photo",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Apply a CCD Digicam Look to an Existing iPhone Photo",
+    "description": "Import an existing iPhone photo, compare four retro digicam looks against the original, then save an edited copy when export is unlocked.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6779689980",
+    "direct": "Import the photo from your iPhone library into a retro camera app that edits existing images, then compare the original with the CCD looks before saving a copy.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose a photo you can judge at full size",
+        "body": "Start with an image that has both a face or another familiar color and some fine detail. A painted sign or a knit jumper makes changes in color and texture easy to spot. Keep the original so you can go back to it."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Y2K Cam: CCD Digital Camera and choose a photo from your library. The app can show the original and four different retro looks."
+      },
+      {
+        "id": "step-2",
+        "text": "Compare them on the same photo. Look for changes in skin tone and texture in dark areas. Check any visible stamp near the edge. Zoom in on the saved copy to check the details."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the edited copy with an eligible paid unlock. Open the saved file in Photos and check the edges before you crop or share it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the preview to decide",
+        "body": "Imported photo previews are free. The paid unlock is for exports of imported photos. You can compare the four looks before you decide whether to save one."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the original camera file",
+        "body": "A CCD-style edit adds a retro treatment to an existing photo. It remains a separate rendering of the original capture. The badge opens the UK App Store listing. Space Sheep Studio develops Y2K Cam: CCD Digital Camera."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from apps.apple.com",
+        "url": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://apps.apple.com/za/app/dazz-cam-vintage-camera/id1422471180?platform=iphone&see-all=reviews"
+      },
+      {
+        "id": "store",
+        "label": "Y2K Cam: CCD Digital Camera 1.5 on the App Store",
+        "url": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/gb/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Shoot a new photo with a digicam date stamp",
+        "url": "/guides/shoot-orange-date-stamp-iphone-photos/"
+      }
+    ],
+    "figure": "/assets/guides/add-ccd-look-to-existing-iphone-photo.webp",
+    "figureAlt": "The same outdoor snapshot appears twice, with a warmer, grainier retro treatment in the lower panel.",
+    "figureCaption": "AI illustration. The upper panel shows the starting photo and the lower panel shows a simulated digicam treatment. This is not an app export.",
+    "figureWidth": 1200,
+    "figureHeight": 1200,
+    "i18n": {
+      "id": "add-ccd-look-to-existing-iphone-photo",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "The same outdoor snapshot appears twice, with a warmer, grainier retro treatment in the lower panel.",
+        "caption": "AI illustration. The upper panel shows the starting photo and the lower panel shows a simulated digicam treatment. This is not an app export."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/add-ccd-look-to-existing-iphone-photo.webp",
+      "width": 1200,
+      "height": 1200,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/y2k-import/."
+    },
+    "discoveryBacklink": "guides/shoot-orange-date-stamp-iphone-photos/index.html"
+  },
+  {
+    "slug": "guides/compress-pdf-receipt-sap-concur-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a PDF Receipt for SAP Concur on iPhone",
+    "description": "When SAP Concur rejects an oversized PDF receipt, make a smaller copy on iPhone, check the receipt details and attach the copy to the expense.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6769762323",
+    "direct": "If SAP Concur rejects a receipt PDF because it is too large, compress a copy on your iPhone, then attach it from Files after checking that the receipt is still readable.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Confirm the limit in the receipt screen",
+        "body": "SAP increased the per-file limit for Concur Expense entry uploads from 5 MB to 15 MB in February 2026. Check the limit shown where you attach the receipt. An email route or another upload screen can have different rules."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the original PDF to Files. Open it in PDF Compressor: Sign & Merge and select Compress PDF. Save the result with a different name so you can keep the original."
+      },
+      {
+        "id": "step-2",
+        "text": "In Files, check the size of the new PDF. Open it and zoom in on the merchant, date, total and any itemized lines. Make sure the last page is still there. If the receipt is hard to read, start again with the original instead of compressing the copy a second time."
+      },
+      {
+        "id": "step-3",
+        "text": "Return to the matching expense in Concur. Use the receipt attachment option to select the compressed PDF from Files. Open the attachment preview and check that it belongs to that expense."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If Concur still rejects the copy",
+        "body": "Read the error before changing the file again. If it is already below the displayed limit, check the listed file types and try opening it from Files. Keep the source receipt for your records. Space Sheep Studio develops PDF Compressor: Sign & Merge."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from help.sap.com",
+        "url": "https://help.sap.com/docs/concur-expense/concur-expense-standard-edition-release-notes/increased-per-file-size-limit-for-expense-entry-uploads"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Make a PDF scan of a paper receipt",
+        "url": "/guides/scan-receipt-pdf-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/compress-pdf-receipt-sap-concur-iphone.webp",
+    "figureAlt": "A traveler reviews a long paper receipt beside a phone and a closed laptop.",
+    "figureCaption": "AI illustration of an itemized receipt. Check that the small lines remain legible in the PDF before you attach it.",
+    "figureWidth": 1200,
+    "figureHeight": 675,
+    "i18n": {
+      "id": "compress-pdf-receipt-sap-concur-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A traveler reviews a long paper receipt beside a phone and a closed laptop.",
+        "caption": "AI illustration of an itemized receipt. Check that the small lines remain legible in the PDF before you attach it."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-pdf-receipt-sap-concur-iphone.webp",
+      "width": 1200,
+      "height": 675,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/y2k-import/."
+    },
+    "discoveryBacklink": "guides/scan-receipt-pdf-iphone/index.html"
   }
 ]

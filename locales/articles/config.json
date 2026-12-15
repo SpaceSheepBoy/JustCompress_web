@@ -1754,6 +1754,22 @@
       "locales": [],
       "translation_date": "2026-12-15",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "add-ccd-look-to-existing-iphone-photo",
+      "slug": "guides/add-ccd-look-to-existing-iphone-photo",
+      "component": "article-add-ccd-look-to-existing-iphone-photo",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-pdf-receipt-sap-concur-iphone",
+      "slug": "guides/compress-pdf-receipt-sap-concur-iphone",
+      "component": "article-compress-pdf-receipt-sap-concur-iphone",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
