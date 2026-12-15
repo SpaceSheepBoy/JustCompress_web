@@ -22304,5 +22304,500 @@
       "provenance": "Built-in imagegen, 2026-12-12. Original and full prompt retained in growth/output/seo-agent/2026-12-12/."
     },
     "discoveryBacklink": "guides/compress-4k-iphone-video-school-upload/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-video-washed-out-telegram",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Washed-Out iPhone HDR Video in Telegram",
+    "description": "Make a Rec.709 SDR copy of a washed-out iPhone video. Compare how Telegram sends the clip as a video and as a file.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6812821310",
+    "direct": "If an iPhone HDR video looks washed out after you send it in Telegram, export a Rec.709 SDR copy as an H.264 MP4 and check that copy before sending it again.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with the same clip",
+        "body": "Play the original in Photos, then play the sent clip in Telegram. If the original looks right and the sent copy looks pale, make one SDR test copy before converting the rest."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original clip in VideoFix. Space Sheep Studio makes VideoFix for iPhone and iPad."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose Repair video color to convert HDR footage to standard Rec.709 SDR and export an H.264 MP4. Keep the original."
+      },
+      {
+        "id": "step-3",
+        "text": "Play the exported MP4 in Photos or Files. Check a face or another familiar color, plus bright areas such as a window or sky."
+      },
+      {
+        "id": "step-4",
+        "text": "Send the SDR copy as a normal video attachment and ask the recipient to check playback. If it still looks different, send that same export using Telegram’s Send as File option."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "What the second send tells you",
+        "body": "Sending as a file avoids Telegram’s standard media compression. If the SDR file looks right but the inline clip does not, use the file for this handoff. If both copies look wrong on the receiving device, compare playback in the same player before changing any more export settings."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the HDR master",
+        "body": "SDR fits a smaller brightness range. A proper conversion maps highlights into that range. Renaming a file to .mp4 leaves its color unchanged. Keep your HDR original so you can edit it or deliver an HDR copy later."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from t.me",
+        "url": "https://t.me/TelegramTips/76"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check an SDR copy in VLC",
+        "url": "/guides/iphone-hdr-video-too-dark-vlc-sdr-copy/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-video-washed-out-telegram.webp",
+    "figureAlt": "An iPhone and laptop showing a sunlit skatepark clip beside a separate export card",
+    "figureCaption": "AI illustration of an original clip and a stand-alone share copy. The image does not simulate HDR or show a Telegram screen.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-hdr-video-washed-out-telegram",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An iPhone and laptop showing a sunlit skatepark clip beside a separate export card",
+        "caption": "AI illustration of an original clip and a stand-alone share copy. The image does not simulate HDR or show a Telegram screen."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-video-washed-out-telegram.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
+    },
+    "discoveryBacklink": "guides/iphone-hdr-video-too-dark-vlc-sdr-copy/index.html"
+  },
+  {
+    "slug": "guides/combine-id-front-back-one-image-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Combine Both Sides of an ID in One Image on iPhone",
+    "description": "Fit the front and back of an ID into one JPEG or PNG on iPhone when the upload form accepts a combined image.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6810266264",
+    "direct": "If a form accepts both sides of an ID in one image, stack the front above the back in a single JPEG or PNG and check that all four corners of each side are visible.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check before you combine",
+        "body": "Read the upload instructions first. Use separate originals if the form has separate slots or asks you to photograph each side in its own camera step. When a single file is allowed, check the accepted format and size limit before you export."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Photograph each side on a flat surface with even light. Frame the whole card and check both images for glare or blur."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Combine Photos: Stitch & Grid and select the front first, then the back. Space Sheep Studio makes the app."
+      },
+      {
+        "id": "step-3",
+        "text": "Choose a layout that places one image above the other. Adjust each image until the four corners fit, and keep a small space between the two sides."
+      },
+      {
+        "id": "step-4",
+        "text": "Export in the requested format. Open the saved file, zoom in on small text and compare it with the original photos before uploading."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep wide cards readable",
+        "body": "Two wide images placed side by side create a wide file. When the form scales it to fit the preview, each card can look small. A vertical stack gives each side the full width of the image."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Use the right destination",
+        "body": "Upload the finished image only to the intended service. Use a sample card when you test the layout and keep identifying information out of public screenshots. If the form rejects the file, check its dimensions and file size before making a new export."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=mci5Sn8TNHs"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8 on the App Store",
+        "url": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Compare two photos side by side",
+        "url": "/guides/compare-two-photos-side-by-side-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/combine-id-front-back-one-image-iphone.webp",
+    "figureAlt": "Front and back of a clearly fictional sample card stacked vertically with all corners visible",
+    "figureCaption": "AI illustration with a fictional sample card. Keep a gap between the two sides and show every corner.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "combine-id-front-back-one-image-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Front and back of a clearly fictional sample card stacked vertically with all corners visible",
+        "caption": "AI illustration with a fictional sample card. Keep a gap between the two sides and show every corner."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/combine-id-front-back-one-image-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
+    },
+    "discoveryBacklink": "guides/compare-two-photos-side-by-side-iphone/index.html"
+  },
+  {
+    "slug": "guides/live-photo-to-video-keep-sound-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Turn a Live Photo Into a Video With Sound",
+    "description": "Keep the original sound when you export a Live Photo as an MP4 or MOV, then check the saved video before sharing.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6823122882",
+    "direct": "To turn a Live Photo into a video with sound, start with a Live Photo that plays audio, keep sound enabled in the export, and listen to the finished MP4 or MOV.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Listen to the original first",
+        "body": "Raise the media volume and play the Live Photo in Photos. If the original seems silent, check the volume with a known video. Verify that you are using the original Live Photo and not a still image someone sent you."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in Live Photo to Video: 4K. Space Sheep Studio makes the app for iPhone."
+      },
+      {
+        "id": "step-2",
+        "text": "Review the motion range. If the sound you want happens early or late, keep that part of the clip. Leave sound enabled for this item."
+      },
+      {
+        "id": "step-3",
+        "text": "Export as MP4 or MOV. Save the result to Photos or Files and listen there before sending."
+      },
+      {
+        "id": "step-4",
+        "text": "If the exported video is silent, check the selected range and the sound setting. If the local copy has sound but the shared preview seems silent, check the shared player’s mute control."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Export the whole moment first",
+        "body": "When you are unsure where the audio starts, keep the full range for the first export. Once you can hear it, make a shorter copy and listen again. For a single untrimmed clip, Apple Photos also offers Save as Video."
+      },
+      {
+        "id": "detail-2",
+        "heading": "When the source has no sound",
+        "body": "A video export can only carry audio present in the source. Try another copy of the original Live Photo if it was shared with you as a still. Keep the original after saving the separate video."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-ie/105029"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/zb0joz/turn_live_photo_to_video_with_sound/"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Share Live Photo motion with Android",
+        "url": "/guides/share-live-photo-motion-android-video/"
+      }
+    ],
+    "figure": "/assets/guides/live-photo-to-video-keep-sound-iphone.webp",
+    "figureAlt": "A short strip of three frames of a dog shaking off water, with a waveform under the full strip",
+    "figureCaption": "AI illustration of a brief moment with sound. Trimming the motion also changes which part of the sound you keep.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "live-photo-to-video-keep-sound-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A short strip of three frames of a dog shaking off water, with a waveform under the full strip",
+        "caption": "AI illustration of a brief moment with sound. Trimming the motion also changes which part of the sound you keep."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/live-photo-to-video-keep-sound-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
+    },
+    "discoveryBacklink": "guides/share-live-photo-motion-android-video/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-photos-washed-out-google-cast",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Washed-Out iPhone HDR Photos on Google Cast",
+    "description": "Make one SDR JPEG copy and cast it next to the original to check whether the TV displays your iPhone photo with better contrast.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6816526877",
+    "direct": "If an iPhone HDR photo looks washed out when you cast it from Google Photos, make one standard SDR JPEG copy and cast it to the same TV for comparison.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Use one affected photo first",
+        "body": "Pick a still photo that looks right on the iPhone but wrong on the TV. Compare the same photo on the same input and picture mode. A JPEG can carry HDR, so checking the file extension alone does not tell you which range it uses."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the affected photo in PhotoFix: HDR to Normal Photos. Space Sheep Studio makes PhotoFix for iPhone."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose HDR to normal and export a separate SDR JPEG. Save it as a new image and keep the original."
+      },
+      {
+        "id": "step-3",
+        "text": "Make both files available in Google Photos. Select your Chromecast and display the original and SDR copy one after the other."
+      },
+      {
+        "id": "step-4",
+        "text": "Compare skin tones or familiar colors and look at deep shadows and bright areas. If only the SDR copy looks right, make copies of the other affected photos for the slideshow."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If both versions look washed out",
+        "body": "Compare with a known SDR photo on the same TV. If it also looks pale, review the TV picture mode or try another playback path before changing more photos."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep a display copy and an original",
+        "body": "The SDR JPEG is a separate display copy. Its highlights can look less bright on an HDR screen. Keep the HDR version for viewing or editing where it already looks right."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.google.com",
+        "url": "https://support.google.com/photos/answer/6295590?co=GENIE.Platform%3DiOS&hl=en"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/googlephotos/comments/1wiirum/iphone_16_pro_hdr_photos_look_extremely_washed/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Choose an HDR or SDR photo format",
+        "url": "/guides/png-hdr-or-sdr-photo/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-photos-washed-out-google-cast.webp",
+    "figureAlt": "An iPhone and TV show the same family photo beside a separate JPEG print",
+    "figureCaption": "AI illustration of a phone, a TV, and a separate display copy. It does not show measured differences in HDR playback.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "iphone-hdr-photos-washed-out-google-cast",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An iPhone and TV show the same family photo beside a separate JPEG print",
+        "caption": "AI illustration of a phone, a TV, and a separate display copy. It does not show measured differences in HDR playback."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-photos-washed-out-google-cast.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
+    },
+    "discoveryBacklink": "guides/png-hdr-or-sdr-photo/index.html"
+  },
+  {
+    "slug": "guides/batch-white-background-product-photos-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Batch White Background Product Photos on iPhone",
+    "description": "Give several product photos the same white background and image size on iPhone, then check each cutout before adding it to a listing.",
+    "reviewed": "2026-12-15",
+    "published": "2026-12-15",
+    "appId": "6839203184",
+    "direct": "To put several product photos on white backgrounds on iPhone, select them as a batch, choose one canvas size and save them as separate solid-background JPGs.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Set the shared canvas first",
+        "body": "Check the image requirements for your listing. Some marketplaces ask for a pure white main image. Keep the main photo and detail shots separate so you can choose where to use each."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open White Background Photo Cutout and select related photos as a batch. Space Sheep Studio makes the app for iPhone. A batch can contain up to 50 photos."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose white and the output size you need. The default batch canvas is 1200 by 1200 pixels. Apply a canvas or placement change to the batch when the photos need the same settings."
+      },
+      {
+        "id": "step-3",
+        "text": "Check each image around thin parts, holes and edges. Adjust a subject that is too small or close to the edge. Use Erase or Restore when the app has picked up background or missed part of the subject."
+      },
+      {
+        "id": "step-4",
+        "text": "Save the images as solid-background JPGs. Open a few in Photos and confirm that the edges, canvas size and framing match the listing."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Make room for different shapes",
+        "body": "A tall bottle and a wide shoe can use the same square canvas, but their margins will differ. Check the longest edge of each product and leave enough space so the image still looks clear in a small search thumbnail."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep detail photos available",
+        "body": "If a white cutout makes a pale edge hard to see, keep an original detail photo for an extra listing slot if the marketplace allows it. Use the cutout for the image that requires the white background."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.ebay.com",
+        "url": "https://www.ebay.com/help/selling/listings/creating-managing-listings/adding-pictures-listings?id=4148"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/poshmark/comments/154ku7m/app_to_bulkbatch_remove_background_in_sales_photo/"
+      },
+      {
+        "id": "store",
+        "label": "White Background Photo Cutout 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "See the white-background batch tools",
+        "url": "/apps/cutout/"
+      }
+    ],
+    "figure": "/assets/guides/batch-white-background-product-photos-iphone.webp",
+    "figureAlt": "The same green mug on a wooden table and on a white background",
+    "figureCaption": "AI illustration of changing the background while keeping the product in place.",
+    "figureWidth": 1122,
+    "figureHeight": 1402,
+    "i18n": {
+      "id": "batch-white-background-product-photos-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "The same green mug on a wooden table and on a white background",
+        "caption": "AI illustration of changing the background while keeping the product in place."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/batch-white-background-product-photos-iphone.webp",
+      "width": 1122,
+      "height": 1402,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/."
+    },
+    "discoveryBacklink": "apps/cutout/index.html"
   }
 ]

@@ -1714,6 +1714,46 @@
       "locales": [],
       "translation_date": "2026-12-12",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-video-washed-out-telegram",
+      "slug": "guides/iphone-hdr-video-washed-out-telegram",
+      "component": "article-iphone-hdr-video-washed-out-telegram",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "combine-id-front-back-one-image-iphone",
+      "slug": "guides/combine-id-front-back-one-image-iphone",
+      "component": "article-combine-id-front-back-one-image-iphone",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "live-photo-to-video-keep-sound-iphone",
+      "slug": "guides/live-photo-to-video-keep-sound-iphone",
+      "component": "article-live-photo-to-video-keep-sound-iphone",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "iphone-hdr-photos-washed-out-google-cast",
+      "slug": "guides/iphone-hdr-photos-washed-out-google-cast",
+      "component": "article-iphone-hdr-photos-washed-out-google-cast",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "batch-white-background-product-photos-iphone",
+      "slug": "guides/batch-white-background-product-photos-iphone",
+      "component": "article-batch-white-background-product-photos-iphone",
+      "locales": [],
+      "translation_date": "2026-12-15",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
