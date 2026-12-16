@@ -15,10 +15,10 @@
     }
   }));
   const search = document.getElementById('find-app');
-  const cards = [...document.querySelectorAll('.app-card')];
+  const cards = [...document.querySelectorAll('.app-card, [data-directory-guide]')];
   search.addEventListener('input', () => {
     const q = search.value.toLowerCase().trim();
-    cards.forEach(card => { card.hidden = !(card.textContent + card.querySelector('input').value).toLowerCase().includes(q); });
+    cards.forEach(card => { card.hidden = !(card.textContent + (card.querySelector('input')?.value || '')).toLowerCase().includes(q); });
     document.getElementById('no-results').hidden = cards.some(card => !card.hidden);
   });
   if (location.hash) {
