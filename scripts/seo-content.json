@@ -23273,5 +23273,106 @@
       "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
     },
     "discoveryBacklink": "guides/5x7-photo-crop-ratio/index.html"
+  },
+  {
+    "slug": "guides/save-two-frames-from-one-live-photo-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Save Two Frames From One Live Photo on iPhone",
+    "description": "Pick two moments from one iPhone Live Photo, save each as a separate image and leave the original key photo unchanged.",
+    "reviewed": "2026-12-16",
+    "published": "2026-12-16",
+    "appId": "6823122882",
+    "direct": "To save two moments from one Live Photo, extract the first frame and save it to Photos. Then choose a different frame from the same Live Photo and save that one too.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Keep the original key photo",
+        "body": "The key photo is the image you see before the motion plays. You can leave it in place. In this example, the goal is to keep two pictures of the walker, one near each end of the sequence."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Live Photo to Video: 4K by Space Sheep Studio. Open the frame extraction tool, tap Choose from Photos and select one Live Photo."
+      },
+      {
+        "id": "step-2",
+        "text": "Move along the timeline. Use Previous frame or Next frame to find the first moment you want. Note its frame number, then tap Extract Frame."
+      },
+      {
+        "id": "step-3",
+        "text": "Wait for Saved to Photos. If automatic saving is off, tap Save to Photos before moving the timeline. Changing the selected frame clears the current result."
+      },
+      {
+        "id": "step-4",
+        "text": "Choose another frame number. Tap Extract Frame again and check that the second image has saved. In Photos, open both images and compare the position of the moving subject."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the frame size before you print",
+        "body": "Each image uses the resolution of its source frame. Its pixel dimensions can differ from the original key photo. Check the dimensions shown after extraction. Changing the trim or playback speed does not change the extracted image."
+      },
+      {
+        "id": "detail-2",
+        "heading": "How many free uses do two frames take?",
+        "body": "Two successful extractions use two of the three free conversions shared across the app. Check the remaining count before you start."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Apple Support on changing a Live Photo key photo",
+        "url": "https://support.apple.com/en-us/104966"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphonehelp/comments/1qs27aw/help_editing_a_live_photo/"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Save several Live Photos as separate videos",
+        "url": "/guides/export-live-photos-as-separate-videos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/save-two-frames-from-one-live-photo-iphone.webp",
+    "figureAlt": "Three views of a walker carrying an orange umbrella. Check marks identify the first and third frames.",
+    "figureCaption": "AI illustration. The two check marks show which moments to save as separate pictures.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "save-two-frames-from-one-live-photo-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Three views of a walker carrying an orange umbrella. Check marks identify the first and third frames.",
+        "caption": "AI illustration. The two check marks show which moments to save as separate pictures."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/save-two-frames-from-one-live-photo-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/livephoto/."
+    },
+    "discoveryBacklink": "guides/export-live-photos-as-separate-videos-iphone/index.html"
   }
 ]
