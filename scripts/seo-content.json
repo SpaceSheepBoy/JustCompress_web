@@ -23075,5 +23075,106 @@
       "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
     },
     "discoveryBacklink": "guides/compress-video-iphone/index.html"
+  },
+  {
+    "slug": "guides/photograph-white-product-on-white-background-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Photograph a White Product on a White Background With iPhone",
+    "description": "Use a gray backdrop to capture the edges of a white product, check the cutout, then save a white-background JPEG on iPhone.",
+    "reviewed": "2026-12-16",
+    "published": "2026-12-16",
+    "appId": "6839203184",
+    "direct": "Photograph the white product against a matte gray backdrop, check that its edges survived the cutout, then switch the final background to white.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the edge on a darker color",
+        "body": "A temporary gray background makes a missing edge easier to see. If the full edge is there on gray and disappears on white, change the lighting and take another photo."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Put the product on matte gray paper. Light it from one side with a large window or a diffused lamp. Check that the rim, seams and other white details are visible before you take the photo."
+      },
+      {
+        "id": "step-2",
+        "text": "Open one photo in White Background Photo Cutout, an iPhone app from Space Sheep Studio. Remove the background and choose a darker solid color for the check."
+      },
+      {
+        "id": "step-3",
+        "text": "Zoom in and check thin parts and outside edges. Compare with the original. Use Restore where a real part of the product is missing. Use Erase if gray paper remains around the edge."
+      },
+      {
+        "id": "step-4",
+        "text": "Switch the canvas to white and save a solid-background JPG. Open the saved file in Photos. Check the outside edge at full size and the shape at thumbnail size."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the product white",
+        "body": "Soft side lighting gives a white object visible shape. Preserve that shading when you change the background. If the edge was blown out in the original, move the light or reduce exposure and take a new photo."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the listing rules",
+        "body": "Amazon's general main-image rules call for a pure white background. Check the rules for your category before you upload. The gray test image is for inspection. Use the white export for the main image."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from sellercentral.amazon.com",
+        "url": "https://sellercentral.amazon.com/gp/help/external/G1881?language=en_US"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/11e6e2c1-305f-4960-8f12-970bcb65464d"
+      },
+      {
+        "id": "store",
+        "label": "White Background Photo Cutout 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Prepare a batch of white-background product photos",
+        "url": "/guides/batch-white-background-product-photos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/photograph-white-product-on-white-background-iphone.webp",
+    "figureAlt": "The same white ceramic mug photographed on gray paper and shown as a cutout on a white background",
+    "figureCaption": "AI illustration of a gray capture backdrop and the final white canvas. The rim and handle stay visible in both.",
+    "figureWidth": 1122,
+    "figureHeight": 1402,
+    "i18n": {
+      "id": "photograph-white-product-on-white-background-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "The same white ceramic mug photographed on gray paper and shown as a cutout on a white background",
+        "caption": "AI illustration of a gray capture backdrop and the final white canvas. The rim and handle stay visible in both."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/photograph-white-product-on-white-background-iphone.webp",
+      "width": 1122,
+      "height": 1402,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
+    },
+    "discoveryBacklink": "guides/batch-white-background-product-photos-iphone/index.html"
   }
 ]
