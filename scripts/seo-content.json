@@ -23239,6 +23239,11 @@
         "id": "related",
         "label": "Check the crop on a 5 × 7 print",
         "url": "/guides/5x7-photo-crop-ratio/"
+      },
+      {
+        "id": "dpi-tag-only",
+        "label": "If you only need a 300 DPI tag, keep the original pixel dimensions",
+        "url": "/guides/change-72-to-300-dpi/#iphone-export"
       }
     ],
     "figure": "/assets/guides/13x18-cm-vs-5x7-photo-print.webp",

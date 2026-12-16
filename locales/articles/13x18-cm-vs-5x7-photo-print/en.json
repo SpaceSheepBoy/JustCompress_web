@@ -13,6 +13,7 @@
   "sources.reader-question.label": "Public reader discussion",
   "sources.store.label": "DPI: Photo Print Prep 1.0.1 on the App Store",
   "related.related.label": "Check the crop on a 5 × 7 print",
+  "related.dpi-tag-only.label": "If you only need a 300 DPI tag, keep the original pixel dimensions",
   "steps.step-1.text": "Check the order details for the exact paper size, the requested resolution and any borders. If the lab lists both names as one size, ask for the dimensions in millimeters.",
   "steps.step-2.text": "Open DPI: Photo Print Prep from Space Sheep Studio. Set the confirmed print size and the resolution your lab requests. Preview the crop and check faces or text close to the edges.",
   "steps.step-3.text": "After export, check the pixel dimensions and physical size in the verification report. Check the lab’s final preview for any extra crop before you place the order.",
