@@ -1770,6 +1770,14 @@
       "locales": [],
       "translation_date": "2026-12-15",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "compress-iphone-video-for-signal",
+      "slug": "guides/compress-iphone-video-for-signal",
+      "component": "article-compress-iphone-video-for-signal",
+      "locales": [],
+      "translation_date": "2026-12-16",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

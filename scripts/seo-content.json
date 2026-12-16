@@ -22983,5 +22983,97 @@
       "provenance": "Built-in imagegen, 2026-12-15. Original and full prompt retained in growth/output/seo-agent/2026-12-15/y2k-import/."
     },
     "discoveryBacklink": "guides/scan-receipt-pdf-iphone/index.html"
+  },
+  {
+    "slug": "guides/compress-iphone-video-for-signal",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress an iPhone Video for Signal",
+    "description": "When Signal says your iPhone video is too large, export a smaller MP4 copy and test it in Note to Self before you send it.",
+    "reviewed": "2026-12-16",
+    "published": "2026-12-16",
+    "appId": "6769563339",
+    "direct": "If Signal says your iPhone video is too large, export a smaller MP4 copy and test it in Note to Self before sending it to someone else.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Start with the size shown in the error",
+        "body": "If Signal shows a limit, leave some room below it. If the error gives no number, make one smaller copy and try it. A size that worked for someone else may differ from what your version accepts."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Phone Cleaner: Photo & Video from Space Sheep Studio and select the original clip. Choose MP4 with H.264 and a smaller quality preset. Export the copy and compare the two file sizes."
+      },
+      {
+        "id": "step-2",
+        "text": "Play the exported copy. Check that the last few seconds are present and that speech, motion or small writing is clear enough. If you need a smaller copy, use the original for the next export."
+      },
+      {
+        "id": "step-3",
+        "text": "In Signal, open Note to Self and attach the smaller copy. Once it sends, play the sent video through to the end. Use that copy in your chat if it passes."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the original while you test",
+        "body": "A smaller file can lose detail. Signal can also process videos, so check the sent copy as well as the export. If the export plays in full but the sent video ends early, check the trim handles in Signal’s preview before reducing the size again."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.signal.org",
+        "url": "https://support.signal.org/hc/en-us/articles/360043272451-Note-to-Self"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/signal/comments/1g3byoe/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Choose iPhone video compression settings",
+        "url": "/guides/compress-video-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/compress-iphone-video-for-signal.webp",
+    "figureAlt": "A phone playing a skateboarding clip beside an illustration of a smaller MP4 copy of the same video.",
+    "figureCaption": "AI illustration. The two file sizes are examples. Check your own export and play it through to the end.",
+    "figureWidth": 1254,
+    "figureHeight": 1254,
+    "i18n": {
+      "id": "compress-iphone-video-for-signal",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone playing a skateboarding clip beside an illustration of a smaller MP4 copy of the same video.",
+        "caption": "AI illustration. The two file sizes are examples. Check your own export and play it through to the end."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-iphone-video-for-signal.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
+    },
+    "discoveryBacklink": "guides/compress-video-iphone/index.html"
   }
 ]
