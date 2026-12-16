@@ -23176,5 +23176,97 @@
       "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
     },
     "discoveryBacklink": "guides/batch-white-background-product-photos-iphone/index.html"
+  },
+  {
+    "slug": "guides/13x18-cm-vs-5x7-photo-print",
+    "tag": "PRACTICAL GUIDE",
+    "title": "13 × 18 cm vs 5 × 7 Photo Prints",
+    "description": "Check the exact difference between 13 × 18 cm and 5 × 7 inch photo prints, and prepare the right crop and pixel dimensions on your iPhone.",
+    "reviewed": "2026-12-16",
+    "published": "2026-12-16",
+    "appId": "6822865782",
+    "direct": "A 13 × 18 cm print is 3 mm wider and 2.2 mm taller than a true 5 × 7 inch print. Ask the lab which dimensions it uses before you prepare the file.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pixel sizes for a lab that asks for 300 ppi",
+        "body": "For exactly 130 × 180 mm, aim for about 1535 × 2126 pixels. For exactly 5 × 7 inches (127 × 177.8 mm), use 1500 × 2100 pixels. These examples are for portrait prints. Swap the numbers for landscape."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check the order details for the exact paper size, the requested resolution and any borders. If the lab lists both names as one size, ask for the dimensions in millimeters."
+      },
+      {
+        "id": "step-2",
+        "text": "Open DPI: Photo Print Prep from Space Sheep Studio. Set the confirmed print size and the resolution your lab requests. Preview the crop and check faces or text close to the edges."
+      },
+      {
+        "id": "step-3",
+        "text": "After export, check the pixel dimensions and physical size in the verification report. Check the lab’s final preview for any extra crop before you place the order."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test the frame opening as well as the paper size",
+        "body": "If you already have the frame, measure the opening and the space behind the lip. A 5 × 7 print may fit a 13 × 18 cm frame when the lip covers the edges. If you have a mat cut to an exact size, use those measurements when you talk to the lab."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from eastsidestudiolondon.co.uk",
+        "url": "https://eastsidestudiolondon.co.uk/es/collections/5x7-frames"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/IKEA/comments/1sfw1o5/built_a_gallery_wall_using_all_ikea_rødalm_frames/"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Check the crop on a 5 × 7 print",
+        "url": "/guides/5x7-photo-crop-ratio/"
+      }
+    ],
+    "figure": "/assets/guides/13x18-cm-vs-5x7-photo-print.webp",
+    "figureAlt": "An overhead illustration of two closely sized photo prints labeled 130 × 180 mm and 127 × 177.8 mm.",
+    "figureCaption": "AI illustration of two nominal sizes. Measure the actual frame opening before you order.",
+    "figureWidth": 1254,
+    "figureHeight": 1254,
+    "i18n": {
+      "id": "13x18-cm-vs-5x7-photo-print",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An overhead illustration of two closely sized photo prints labeled 130 × 180 mm and 127 × 177.8 mm.",
+        "caption": "AI illustration of two nominal sizes. Measure the actual frame opening before you order."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/13x18-cm-vs-5x7-photo-print.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/."
+    },
+    "discoveryBacklink": "guides/5x7-photo-crop-ratio/index.html"
   }
 ]

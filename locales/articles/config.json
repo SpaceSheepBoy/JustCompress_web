@@ -1786,6 +1786,14 @@
       "locales": [],
       "translation_date": "2026-12-16",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "13x18-cm-vs-5x7-photo-print",
+      "slug": "guides/13x18-cm-vs-5x7-photo-print",
+      "component": "article-13x18-cm-vs-5x7-photo-print",
+      "locales": [],
+      "translation_date": "2026-12-16",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }
