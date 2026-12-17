@@ -1866,6 +1866,30 @@
       "locales": [],
       "translation_date": "2026-12-17",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "retro-flash-party-photos-iphone",
+      "slug": "guides/retro-flash-party-photos-iphone",
+      "component": "article-retro-flash-party-photos-iphone",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "davinci-resolve-iphone-hevc-audio-only-windows",
+      "slug": "guides/davinci-resolve-iphone-hevc-audio-only-windows",
+      "component": "article-davinci-resolve-iphone-hevc-audio-only-windows",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "convert-sony-arw-to-jpeg-from-files-iphone",
+      "slug": "guides/convert-sony-arw-to-jpeg-from-files-iphone",
+      "component": "article-convert-sony-arw-to-jpeg-from-files-iphone",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

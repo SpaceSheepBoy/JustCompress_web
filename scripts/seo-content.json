@@ -24150,5 +24150,296 @@
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
     "discoveryBacklink": "guides/photo-white-border-mm/index.html"
+  },
+  {
+    "slug": "guides/retro-flash-party-photos-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Take Retro Flash Party Photos on iPhone",
+    "description": "Use the rear flash at close range and a live retro preset to take an iPhone party photo with a bright subject and a darker room behind it.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6779689980",
+    "direct": "To get a retro flash look on iPhone, use the rear flash on a nearby subject in a dim room. Add a retro capture preset if you also want grain and styled color.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Give the flash a nearby subject",
+        "body": "The flash lights the person close to the camera. A wall farther away gets less light and can look darker. Start with one person and review a test shot before you photograph the group."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Y2K Cam: CCD Digital Camera from Space Sheep Studio. Use the rear camera and turn on the real flash."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose FlashPop 30 for a retro look in the viewfinder. Frame the person close enough for the flash to reach them, with some distance between them and the background."
+      },
+      {
+        "id": "step-3",
+        "text": "Take one picture and review the saved photo. If the face is too bright, step back a little. If the person is still too dark, move closer or use more room light."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the test shot simple",
+        "body": "Try a plain wall or a dim room with a lamp in the distance. Check the face and nearby shiny objects first. A reflective surface can become the brightest thing in the image."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Decide when to use the flash",
+        "body": "Ask the person before using it. In a room where flash would be distracting, use existing light and treat the preset as a color choice."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.digitalcameraworld.com",
+        "url": "https://www.digitalcameraworld.com/photography/photo-technique/instagrams-retro-flash-filter-is-both-viral-and-controversial-but-im-a-photographer-and-that-retro-flash-look-is-actually-easy-to-create-with-almost-any-camera"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/creators/comments/1qi0gog/ok_i_think_i_just_found_the_digicam_dupe/"
+      },
+      {
+        "id": "store",
+        "label": "Y2K Cam: CCD Digital Camera 1.5 on the App Store",
+        "url": "https://apps.apple.com/us/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/y2k-cam-ccd-digital-camera/id6779689980?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/add-ccd-look-to-existing-iphone-photo/"
+      }
+    ],
+    "figure": "/assets/guides/retro-flash-party-photos-iphone.webp",
+    "figureAlt": "A nearby person at an indoor party is lit brightly by a small direct flash, while warm lamps remain visible in the dim background.",
+    "figureCaption": "AI illustration of a nearby subject and darker background. This is a lighting example.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "retro-flash-party-photos-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A nearby person at an indoor party is lit brightly by a small direct flash, while warm lamps remain visible in the dim background.",
+        "caption": "AI illustration of a nearby subject and darker background. This is a lighting example."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/retro-flash-party-photos-iphone.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/add-ccd-look-to-existing-iphone-photo/index.html"
+  },
+  {
+    "slug": "guides/davinci-resolve-iphone-hevc-audio-only-windows",
+    "tag": "PRACTICAL GUIDE",
+    "title": "DaVinci Resolve Imports Only Audio From iPhone Video",
+    "description": "If DaVinci Resolve on Windows imports your iPhone clip as audio only, test an H.264 MP4 copy and check the picture in the Media Pool.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6812821310",
+    "direct": "If DaVinci Resolve on Windows imports only audio from an iPhone HEVC clip, try a separate H.264 MP4 copy. First check that the original still plays with sound and picture on your iPhone.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check the codec before you convert",
+        "body": "MOV and MP4 are containers. Either container can hold HEVC. Check Blackmagic’s codec list for your version of Resolve and your operating system before changing the whole batch."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open one source clip in VideoFix: HDR Video Converter from Space Sheep Studio on your iPhone. Choose Repair video color to make an H.264 MP4."
+      },
+      {
+        "id": "step-2",
+        "text": "Copy the MP4 to your Windows PC with a new name. Import it into the Resolve Media Pool as a separate clip."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the new clip from the Media Pool and confirm the viewer plays a picture with its audio. If it does, test it on a timeline before you convert more files."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the original for grading",
+        "body": "VideoFix re-encodes the video and converts HDR input to Rec.709 SDR. Keep the original when you need the HDR master or want to return to the original footage for a grade."
+      },
+      {
+        "id": "detail-2",
+        "heading": "If the copy also plays audio only",
+        "body": "Check the MP4 in a separate video player. If picture appears there but not in Resolve, check your exact Resolve version, codec support and whether the Media Pool shows a video track."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from documents.blackmagicdesign.com",
+        "url": "https://documents.blackmagicdesign.com/SupportNotes/DaVinci_Resolve_21_Supported_Codec_List.pdf#page=9"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/davinciresolve/comments/1xxml14/how_do_i_solve_the_hecv_video_problem_on_windows/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/premiere-import-iphone-hevc-audio-only/"
+      }
+    ],
+    "figure": "/assets/guides/davinci-resolve-iphone-hevc-audio-only-windows.webp",
+    "figureAlt": "An iPhone and a Windows laptop sit at an editing desk beside a small camera, illustrating a phone-to-PC video transfer.",
+    "figureCaption": "AI illustration of the transfer from iPhone to a Windows editing desk.",
+    "figureWidth": 1752,
+    "figureHeight": 897,
+    "i18n": {
+      "id": "davinci-resolve-iphone-hevc-audio-only-windows",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An iPhone and a Windows laptop sit at an editing desk beside a small camera, illustrating a phone-to-PC video transfer.",
+        "caption": "AI illustration of the transfer from iPhone to a Windows editing desk."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/davinci-resolve-iphone-hevc-audio-only-windows.webp",
+      "width": 1752,
+      "height": 897,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/premiere-import-iphone-hevc-audio-only/index.html"
+  },
+  {
+    "slug": "guides/convert-sony-arw-to-jpeg-from-files-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Convert Sony ARW to JPEG From Files on iPhone",
+    "description": "Save a compatible Sony ARW file to Files, import it directly on iPhone, and export a JPEG while keeping the camera original.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6816526877",
+    "direct": "To make a JPEG from a compatible Sony ARW file on iPhone, save the RAW file to Files and import it from there. You can then save a JPEG copy for Photos or sharing.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Check your exact camera model",
+        "body": "Apple lists the Sony Alpha 6400 among supported RAW formats for iOS 26. Check the list for your device software and exact camera before trying other ARW files."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Download a full copy of the ARW to Files. Open its Files folder and confirm the download has finished."
+      },
+      {
+        "id": "step-2",
+        "text": "Open PhotoFix: HDR to Normal Photos from Space Sheep Studio. Use the Files import option and choose the ARW. Select RAW-to-JPEG conversion."
+      },
+      {
+        "id": "step-3",
+        "text": "Save or share the JPEG. Open the copy and check that it shows the full photo and that the file type is JPEG."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the ARW cannot open",
+        "body": "Check that the original finished downloading and that Apple supports the camera’s RAW format. Test a single unedited camera file before you try the whole folder."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the camera original",
+        "body": "A JPEG is a rendered copy. Save the ARW separately so you can edit the original RAW later. The JPEG copy is the one to use when the receiving app needs a standard photo."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/122870"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/SonyAlpha/comments/1d37688/edit_raw_arw_images_on_iphone/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/convert-raw-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/convert-sony-arw-to-jpeg-from-files-iphone.webp",
+    "figureAlt": "A compact mirrorless camera on a travel desk next to an iPhone showing a mountain photo.",
+    "figureCaption": "AI illustration of a camera photo prepared for sharing on iPhone.",
+    "figureWidth": 1086,
+    "figureHeight": 1448,
+    "i18n": {
+      "id": "convert-sony-arw-to-jpeg-from-files-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A compact mirrorless camera on a travel desk next to an iPhone showing a mountain photo.",
+        "caption": "AI illustration of a camera photo prepared for sharing on iPhone."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/convert-sony-arw-to-jpeg-from-files-iphone.webp",
+      "width": 1086,
+      "height": 1448,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
   }
 ]
