@@ -1842,6 +1842,30 @@
       "locales": [],
       "translation_date": "2026-12-17",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "make-iphone-video-smaller-without-zip",
+      "slug": "guides/make-iphone-video-smaller-without-zip",
+      "component": "article-make-iphone-video-smaller-without-zip",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "auto-caption-iphone-video-offline",
+      "slug": "guides/auto-caption-iphone-video-offline",
+      "component": "article-auto-caption-iphone-video-offline",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "fit-11x14-photo-print-without-cropping-iphone",
+      "slug": "guides/fit-11x14-photo-print-without-cropping-iphone",
+      "component": "article-fit-11x14-photo-print-without-cropping-iphone",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

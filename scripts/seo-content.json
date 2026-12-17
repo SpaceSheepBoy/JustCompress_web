@@ -23859,5 +23859,296 @@
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
     "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/make-iphone-video-smaller-without-zip",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make an iPhone Video Smaller Without ZIP",
+    "description": "Export a smaller MP4 on iPhone, compare it with the original, and confirm the new video plays before you send or upload it.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6769563339",
+    "direct": "To make an iPhone video smaller and keep it playable, export a compressed video copy. The Compress command in Files makes a ZIP archive.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Choose the output you need",
+        "body": "Use ZIP when you want to package files for someone to extract. Use a smaller MP4 when the recipient needs to open the video directly. Zipping an already compressed movie often saves little space."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in Phone Cleaner: Photo & Video from Space Sheep Studio and choose video compression."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose MP4 with H.264 for broad playback support and pick a smaller quality preset. Save a separate copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare the exported size with the original. Play the copy and check that speech and any small text are clear, then select that file for upload."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If the export is still too large",
+        "body": "Try the next smaller preset from the original clip. A smaller output can lose detail, so play it again before you send it."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check what you are sending",
+        "body": "Select the MP4 extension in the upload picker. If the file ends in ZIP, the recipient will need to extract the video first. Keep the original in case you need a higher-quality copy later."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/102532"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/techsupport/comments/1ft2l5n/"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/compress-video-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/make-iphone-video-smaller-without-zip.webp",
+    "figureAlt": "A video scene of a cyclist shown on a phone beside a small closed zip pouch holding memory cards.",
+    "figureCaption": "AI illustration. A ZIP archive packages a file. Video compression makes a new playable copy.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "make-iphone-video-smaller-without-zip",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A video scene of a cyclist shown on a phone beside a small closed zip pouch holding memory cards.",
+        "caption": "AI illustration. A ZIP archive packages a file. Video compression makes a new playable copy."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/make-iphone-video-smaller-without-zip.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/compress-video-iphone/index.html"
+  },
+  {
+    "slug": "guides/auto-caption-iphone-video-offline",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Auto-Caption an iPhone Video Without Internet",
+    "description": "Prepare a local iPhone clip, generate captions on your device, then check the captioned export before you send it or go back online.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6770354079",
+    "direct": "To auto-caption a video without internet, keep a local copy of the clip and use on-device caption generation. Test one full export while you still have time to prepare.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Test before you lose signal",
+        "body": "Pick a short sample in the language you will use. Turn on Airplane Mode and make sure Wi-Fi is off. Start from the local video and check that you can play the finished captioned copy."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the source clip on your iPhone. Open it in Subtitle Maker: Just Captions from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Use core caption generation, then read the result alongside the voiceover. Fix names, numbers, and any words the app missed by editing the transcript directly."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a captioned MP4 and play it with the sound off. Check that the first and last captions appear at the right moment."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the clip available",
+        "body": "If the video lives only in the cloud, download it before leaving. Start with a short clip so you can test the actual language and export style on your own phone."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Leave online options for later",
+        "body": "Optional AI Correct and AI Translate require internet access. You can revise the transcript yourself while offline. Free single-video exports include a Just Captions watermark."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/108785"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/ContentCreators/comments/1vdxd18/offline_captions_app_for_mobile/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/burn-captions-into-video-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/auto-caption-iphone-video-offline.webp",
+    "figureAlt": "A hiker at a remote campsite speaking toward a phone mounted on a small tripod.",
+    "figureCaption": "AI illustration of recording a voiceover far from a network connection.",
+    "figureWidth": 1536,
+    "figureHeight": 1024,
+    "i18n": {
+      "id": "auto-caption-iphone-video-offline",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A hiker at a remote campsite speaking toward a phone mounted on a small tripod.",
+        "caption": "AI illustration of recording a voiceover far from a network connection."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/auto-caption-iphone-video-offline.webp",
+      "width": 1536,
+      "height": 1024,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/burn-captions-into-video-iphone/index.html"
+  },
+  {
+    "slug": "guides/fit-11x14-photo-print-without-cropping-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fit a Photo to an 11 × 14 Print Without Cropping",
+    "description": "Fit the full iPhone photo inside an 11 × 14 print canvas with white margin, then check the crop preview before ordering.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6822865782",
+    "direct": "For an 11 × 14 print without cropping, fit your whole photo inside an 11 × 14 canvas. Empty space on two sides keeps all the original edges visible.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Give the original enough room",
+        "body": "At 300 pixels per inch, an 11 × 14 canvas is 3300 × 4200 pixels. A portrait 2:3 photo scaled to the full 4200-pixel height is 2800 pixels wide. That leaves 250 pixels of white margin on each side when centered."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the photo in DPI: Photo Print Prep from Space Sheep Studio. Select the 11 × 14 print size."
+      },
+      {
+        "id": "step-2",
+        "text": "Use Fit to keep the whole frame. Review the white space and make sure no important detail touches the edge."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a copy. Select 11 × 14 at the lab and use its crop preview to check that the full image and the expected margins still appear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check your source detail",
+        "body": "A 300 PPI canvas does not add detail to a low-resolution source. Zoom in on the export and use your lab’s pixel guidance."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Leave room for the mat",
+        "body": "Use a little more room if a frame mat covers the paper edge. Check the mat opening separately from the outside dimensions of the print."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.bwc.net",
+        "url": "https://www.bwc.net/bwc/images/color_managment.pdf#page=2"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/AskPhotography/comments/18f6h4x"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Read the related guide",
+        "url": "/guides/photo-white-border-mm/"
+      }
+    ],
+    "figure": "/assets/guides/fit-11x14-photo-print-without-cropping-iphone.webp",
+    "figureAlt": "A tall portrait is printed on a wider sheet with clean white margin on both sides and the whole head and shoulders visible.",
+    "figureCaption": "AI illustration of fitting a complete portrait inside a wider print shape.",
+    "figureWidth": 1111,
+    "figureHeight": 1415,
+    "i18n": {
+      "id": "fit-11x14-photo-print-without-cropping-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A tall portrait is printed on a wider sheet with clean white margin on both sides and the whole head and shoulders visible.",
+        "caption": "AI illustration of fitting a complete portrait inside a wider print shape."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/fit-11x14-photo-print-without-cropping-iphone.webp",
+      "width": 1111,
+      "height": 1415,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/photo-white-border-mm/index.html"
   }
 ]
