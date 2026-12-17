@@ -23398,7 +23398,7 @@
       },
       {
         "id": "step-2",
-        "text": "Set a square canvas, such as 1200 by 1200 pixels, and choose a solid background. Pinch to scale the subject down. Drag it to leave clear space around the longest edge."
+        "text": "In Canvas size, open Marketplace and choose eBay (1600 × 1600). Pick a solid background. Pinch to scale the subject and drag it to leave space around the edges."
       },
       {
         "id": "step-3",
@@ -23470,7 +23470,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/batch-white-background-product-photos-iphone/index.html"
+    "discoveryBacklink": "guides/batch-white-background-product-photos-iphone/index.html",
+    "appScreen": {
+      "src": "/assets/guides/square-ebay-listing-photos-without-cropping-iphone-app.webp",
+      "width": 1170,
+      "height": 2532,
+      "alt": "Canvas size showing the eBay listing photo preset under Marketplace.",
+      "hint": "Open Canvas size, choose Marketplace, then tap eBay for a 1600 × 1600 square. Pinch to fit the whole item inside it.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/turn-video-into-live-photo-iphone",
@@ -23567,7 +23575,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/save-two-frames-from-one-live-photo-iphone/index.html"
+    "discoveryBacklink": "guides/save-two-frames-from-one-live-photo-iphone/index.html",
+    "appScreen": {
+      "src": "/assets/guides/turn-video-into-live-photo-iphone-app.webp",
+      "width": 221,
+      "height": 480,
+      "alt": "App Store preview of the video range used to create a Live Photo.",
+      "hint": "Choose Video to Live Photo and move the selection over the moment you want to keep. You can save up to three seconds.",
+      "source": "App Store preview"
+    }
   },
   {
     "slug": "guides/put-four-photos-on-one-4x6-print-iphone",
@@ -23664,7 +23680,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/4x6-photo-pixels-300-dpi/index.html"
+    "discoveryBacklink": "guides/4x6-photo-pixels-300-dpi/index.html",
+    "appScreen": {
+      "src": "/assets/guides/put-four-photos-on-one-4x6-print-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Choose a layout screen with Grid at the top left of Templates.",
+      "hint": "Select Grid at the top left of Templates. With four photos, use two rows of two and set the canvas ratio to match the paper.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/trim-audio-yoto-card-iphone",
@@ -23761,7 +23785,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/trim-interview-audio-before-transcription/index.html"
+    "discoveryBacklink": "guides/trim-interview-audio-before-transcription/index.html",
+    "appScreen": {
+      "src": "/assets/guides/trim-audio-yoto-card-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Trim Range showing the two handles, Play Start and Play End.",
+      "hint": "Drag the left trim handle past the intro. Tap Play Start to check the first word before you save the clip.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/compress-i864-pdf-ceac-iphone",
@@ -23858,7 +23890,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html",
+    "appScreen": {
+      "src": "/assets/guides/compress-i864-pdf-ceac-iphone-app.webp",
+      "width": 221,
+      "height": 480,
+      "alt": "App Store screenshot showing the size comparison after PDF compression.",
+      "hint": "Compare the original and compressed sizes on the results screen. Open the smaller copy to check the text before uploading it.",
+      "source": "App Store preview"
+    }
   },
   {
     "slug": "guides/make-iphone-video-smaller-without-zip",
@@ -23955,7 +23995,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/compress-video-iphone/index.html"
+    "discoveryBacklink": "guides/compress-video-iphone/index.html",
+    "appScreen": {
+      "src": "/assets/guides/make-iphone-video-smaller-without-zip-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Convert Video screen showing MP4 and H.264 in Details.",
+      "hint": "In Convert Video, choose MP4 for Format and H.264 for Encoding. Adjust the output size and save a playable copy.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/auto-caption-iphone-video-offline",
@@ -24052,7 +24100,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/burn-captions-into-video-iphone/index.html"
+    "discoveryBacklink": "guides/burn-captions-into-video-iphone/index.html",
+    "appScreen": {
+      "src": "/assets/guides/auto-caption-iphone-video-offline-app.webp",
+      "width": 221,
+      "height": 480,
+      "alt": "App Store screenshot of the caption preview and style controls.",
+      "hint": "Generate captions from a local video, then preview the words over the picture. Edit the transcript yourself while offline.",
+      "source": "App Store preview"
+    }
   },
   {
     "slug": "guides/fit-11x14-photo-print-without-cropping-iphone",
@@ -24077,7 +24133,7 @@
       },
       {
         "id": "step-2",
-        "text": "Use Fit to keep the whole frame. Review the white space and make sure no important detail touches the edge."
+        "text": "Select Add borders to keep the whole frame. Review the white space and make sure no important detail touches the edge."
       },
       {
         "id": "step-3",
@@ -24149,7 +24205,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/photo-white-border-mm/index.html"
+    "discoveryBacklink": "guides/photo-white-border-mm/index.html",
+    "appScreen": {
+      "src": "/assets/guides/fit-11x14-photo-print-without-cropping-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Print requirements showing Add borders next to Crop to fill.",
+      "hint": "Choose Fit to print size and select 11 × 14 inches. Switch from Crop to fill to Add borders to keep the whole photo.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/retro-flash-party-photos-iphone",
@@ -24246,7 +24310,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/add-ccd-look-to-existing-iphone-photo/index.html"
+    "discoveryBacklink": "guides/add-ccd-look-to-existing-iphone-photo/index.html",
+    "appScreen": {
+      "src": "/assets/guides/retro-flash-party-photos-iphone-app.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Camera controls with Flash on and FlashPop 30 in the filter strip.",
+      "hint": "Turn on Flash and select FlashPop 30. Check the light on a nearby face before taking the group photo.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/davinci-resolve-iphone-hevc-audio-only-windows",
@@ -24343,7 +24415,15 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/premiere-import-iphone-hevc-audio-only/index.html"
+    "discoveryBacklink": "guides/premiere-import-iphone-hevc-audio-only/index.html",
+    "appScreen": {
+      "src": "/assets/guides/davinci-resolve-iphone-hevc-audio-only-windows-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "VideoFix home screen with Repair video color as the first tool.",
+      "hint": "Choose Repair video color to convert one HEVC clip to an H.264 MP4. Test that copy in Resolve before converting the rest.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/convert-sony-arw-to-jpeg-from-files-iphone",
@@ -24368,7 +24448,7 @@
       },
       {
         "id": "step-2",
-        "text": "Open PhotoFix: HDR to Normal Photos from Space Sheep Studio. Use the Files import option and choose the ARW. Select RAW-to-JPEG conversion."
+        "text": "In PhotoFix: HDR to Normal Photos from Space Sheep Studio, select RAW to JPEG. Tap Choose from Files and pick your downloaded ARW."
       },
       {
         "id": "step-3",
@@ -24440,6 +24520,14 @@
       "kind": "educational-illustration",
       "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
     },
-    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html",
+    "appScreen": {
+      "src": "/assets/guides/convert-sony-arw-to-jpeg-from-files-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "PhotoFix import screen showing Choose from Files below the photo picker.",
+      "hint": "Select RAW to JPEG, then tap Choose from Files to open a compatible Sony ARW you downloaded to your iPhone.",
+      "source": "App screenshot"
+    }
   }
 ]

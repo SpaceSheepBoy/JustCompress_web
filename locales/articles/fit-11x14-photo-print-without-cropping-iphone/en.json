@@ -16,7 +16,7 @@
   "sources.store.label": "DPI: Photo Print Prep 1.0.1 on the App Store",
   "related.related.label": "Read the related guide",
   "steps.step-1.text": "Open the photo in DPI: Photo Print Prep from Space Sheep Studio. Select the 11 × 14 print size.",
-  "steps.step-2.text": "Use Fit to keep the whole frame. Review the white space and make sure no important detail touches the edge.",
+  "steps.step-2.text": "Select Add borders to keep the whole frame. Review the white space and make sure no important detail touches the edge.",
   "steps.step-3.text": "Export a copy. Select 11 × 14 at the lab and use its crop preview to check that the full image and the expected margins still appear.",
   "ui.navigation": "Main navigation",
   "ui.guides": "Guides (English)",

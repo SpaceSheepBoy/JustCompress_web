@@ -16,7 +16,7 @@
   "sources.store.label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
   "related.related.label": "Read the related guide",
   "steps.step-1.text": "Download a full copy of the ARW to Files. Open its Files folder and confirm the download has finished.",
-  "steps.step-2.text": "Open PhotoFix: HDR to Normal Photos from Space Sheep Studio. Use the Files import option and choose the ARW. Select RAW-to-JPEG conversion.",
+  "steps.step-2.text": "In PhotoFix: HDR to Normal Photos from Space Sheep Studio, select RAW to JPEG. Tap Choose from Files and pick your downloaded ARW.",
   "steps.step-3.text": "Save or share the JPEG. Open the copy and check that it shows the full photo and that the file type is JPEG.",
   "ui.navigation": "Main navigation",
   "ui.guides": "Guides (English)",

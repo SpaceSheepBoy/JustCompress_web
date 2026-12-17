@@ -11,6 +11,9 @@ const pages = JSON.parse(fs.readFileSync(path.join(root, 'scripts/seo-content.js
 }));
 // Every newly published article requires a useful photographic/example bitmap.
 for(const p of pages.filter(p=>p.published>='2026-10-28')) {
+ if (p.published >= '2026-12-17' && p.appId && !p.appScreen) {
+   throw new Error('Add a task-specific app screenshot and a matching instruction to ' + p.slug);
+ }
  if(!p.photoExample?.src || !p.photoExample.provenance || !p.i18n?.photo?.alt || !p.i18n?.photo?.caption || !fs.existsSync(path.join(root,p.photoExample.src.replace(/^\//,''))))throw new Error('Missing required article photo/example and provenance: '+p.slug);
 }
 for(const p of pages.filter(p=>p.photoExample?.kind==='source-output-comparison')) {
@@ -28,13 +31,52 @@ function workflow(page) {
 function photographicExample(page) {
  if(!page.photoExample)return '';
  const p=page.photoExample,t=page.i18n.photo;
- let image=`<img src="${esc(p.src)}" width="${p.width}" height="${p.height}" alt="${esc(t.alt)}" fetchpriority="high" decoding="async">`;
+ let image=`<img src="${esc(p.src)}" width="${p.width}" height="${p.height}" alt="${esc(t.alt)}" ${page.appScreen ? 'loading="lazy"' : 'fetchpriority="high"'} decoding="async">`;
  if(p.kind==='source-output-comparison')return `<figure class="article-photo"><div class="photo-comparison source-output-comparison"><div><h3>${esc(t.before)}</h3><img src="${esc(p.beforeSrc)}" width="${p.width}" height="${p.height}" alt="${esc(t.beforeAlt)}" decoding="async"></div><div><h3>${esc(t.after)}</h3>${image}</div></div><figcaption>${esc(t.caption)}</figcaption></figure>`;
  if(p.kind==='app-screenshot')image=`<a href="${esc(p.src)}" aria-label="Open full-size App screen">${image}</a>`;
  if(p.kind==='format-compatibility')return `<figure class="article-photo"><div class="photo-comparison format-compatibility"><div class="format-card format-blocked"><h3>${esc(t.before)}</h3><div class="format-unavailable" aria-label="${esc(t.blocked)}"><span class="format-file-icon" aria-hidden="true">.HEIC</span><strong>${esc(t.originalFile)}</strong><p>${esc(t.blocked)}</p></div></div><div class="format-card format-ready"><h3>${esc(t.after)}</h3>${image}<div class="format-result"><strong>${esc(t.compatibleFile)}</strong><p>${esc(t.ready)}</p></div></div></div><figcaption>${esc(t.caption)}</figcaption></figure>`;
  if(p.kind==='format-comparison'||p.kind==='clean-source-comparison')return `<figure class="article-photo"><div class="photo-comparison"><div><h3>${esc(t.before)}</h3><div class="caption-frame">${image}${p.kind==='clean-source-comparison'?`<span class="example-subtitle">${esc(t.subtitle)}</span>`:''}</div></div><div><h3>${esc(t.after)}</h3><div class="caption-frame">${image}</div></div></div><figcaption>${esc(t.caption)}</figcaption></figure>`;
  return p.kind==='caption-comparison' ? `<figure class="article-photo"><div class="photo-comparison"><div><h3>${esc(t.before)}</h3><div class="caption-frame">${image}</div></div><div><h3>${esc(t.after)}</h3><div class="caption-frame">${image}<span class="example-subtitle">${esc(t.subtitle)}</span></div></div></div><figcaption>${esc(t.caption)}</figcaption></figure>` : `<figure class="article-photo${p.kind==='app-screenshot'?' screenshot':''}">${image}<figcaption>${esc(t.caption)}</figcaption></figure>`;
 }
+function appGuideHeader(page, product, storeUrl, heading) {
+  const shot = page.appScreen;
+  if (!/^\/assets\/guides\/[a-z0-9-]+-app\.webp$/.test(shot.src) ||
+      !fs.existsSync(path.join(root, shot.src)) || !shot.alt || !shot.hint ||
+      !Number.isInteger(shot.width) || !Number.isInteger(shot.height)) {
+    throw new Error('Invalid app screenshot for ' + page.slug);
+  }
+  return `<header class="guide-heading app-guide">
+    <div>${heading}
+      <aside class="guide-cta app-intro">
+        <strong>${esc(product.name)}</strong>
+        <p>${esc(shot.hint)}</p>
+        <a class="guide-store-badge" href="${esc(storeUrl)}"><img src="/assets/brand/app-store-badges/en.svg" width="180" height="60" alt="Download on the App Store"></a>
+      </aside>
+    </div>
+    <figure>
+      <a href="${esc(shot.src)}"><img src="${esc(shot.src)}" width="${shot.width}" height="${shot.height}" alt="${esc(shot.alt)}" fetchpriority="high"></a>
+      <figcaption>${esc(shot.source)} · <a href="${esc(shot.src)}">View full size</a></figcaption>
+    </figure>
+  </header>`;
+}
+
+const appGuideStyle = `<style>
+.guide-heading.app-guide{display:grid;grid-template-columns:minmax(0,1fr) min(30%,290px);gap:clamp(24px,5vw,72px);max-width:100%;align-items:center}
+.app-guide figure{margin:0 auto;width:min(100%,290px);text-align:center}
+.app-guide figure img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 6px 24px #2413421a}
+.app-guide figcaption{font-size:14px;margin-top:12px;color:#625b6e}
+.app-guide .app-intro{display:block;padding:20px 24px;margin:20px 0 0}
+.app-guide .app-intro strong{font-size:21px}
+.app-guide .app-intro p{font-size:17px;line-height:1.5;margin:6px 0 0}
+.app-guide .app-intro .guide-store-badge{display:block;width:min(100%,180px);margin-top:16px}
+@media(max-width:760px){
+  .guide-heading.app-guide{grid-template-columns:minmax(0,1fr);gap:22px}
+  .app-guide .app-intro{padding:16px}
+  .app-guide .guide-lede{font-size:17px;line-height:1.5}
+  .guide-heading.app-guide h1{font-size:clamp(30px,8vw,40px)}
+}
+</style>`;
+
 function render(page) {
   if (page.video && (!/^[A-Za-z0-9_-]{11}$/.test(page.video.id) || !/^\/assets\/guides\/[a-z0-9-]+\.jpg$/.test(page.video.poster))) throw new Error('Invalid tutorial video reference');
   const labels={jump:'In this guide',choose:'Choose the approach',steps:'Follow the checks',details:'Read the details',chooseHeading:'Choose the approach before changing the file',stepsHeading:'Three checks before you send',...page.i18n?.ui};
@@ -44,6 +86,7 @@ function render(page) {
   const dpiGuide = page.slug === 'guides/change-72-to-300-dpi';
   const storeUrl = dpiGuide ? 'https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&ct=dpi-300-export-20261204&mt=8' : product.url;
   const download = `<aside class="guide-cta" style="padding:24px;gap:24px"><div><strong>${esc(product.name)}</strong><p>Our App by Space Sheep Studio. See the App Store for current access and purchase options.</p></div><a class="guide-store-badge" style="width:min(100%,240px);margin:24px 0 0" href="${esc(storeUrl)}"><img src="/assets/brand/app-store-badges/en.svg" width="240" height="80" alt="Download on the App Store"></a></aside>`;
+  const heading = `<p class="guide-eyebrow">${esc(page.tag)} · REVIEWED <time datetime="${page.reviewed}">${page.reviewed}</time></p><h1>${esc(page.title)}</h1><p class="guide-lede">${esc(page.direct)}</p>`;
   const schema = ld({'@type':'Article',headline:page.title,description:page.description,...(page.published?{datePublished:page.published}:{}),dateModified:page.reviewed,mainEntityOfPage:url,author:{'@type':'Organization',name:'Space Sheep Studio'},publisher:{'@type':'Organization',name:'Space Sheep Studio'}})
     + ld({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Just Compress',item:site+'/'},{'@type':'ListItem',position:2,name:'Guides',item:site+'/guides/'},{'@type':'ListItem',position:3,name:page.title,item:url}]})
     + (page.faqs.length ? ld({'@type':'FAQPage',mainEntity:page.faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}) : '');
@@ -52,17 +95,17 @@ function render(page) {
 <title>${esc(page.title)} | Just Compress</title><meta name="description" content="${esc(page.description)}"><link rel="canonical" href="${url}">
 <meta property="og:title" content="${esc(page.title)}"><meta property="og:description" content="${esc(page.description)}"><meta property="og:type" content="article"><meta property="og:url" content="${url}"><meta property="og:image" content="${site}${page.figure}">
 <link rel="icon" href="/assets/icons/just-compress-icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/tutorial-guides.css?v=20261108-badges"><link rel="stylesheet" href="/assets/legacy-guides.css?v=20261024">
-${page.workflowHtml?`<style>.diagnostic-flow{background:#eaf2fb;padding:16px;border-radius:18px;display:grid;gap:22px}.diagnostic-flow>div{background:white;border:1px solid #a7c3dd;border-radius:14px;padding:18px;position:relative}.diagnostic-flow h3{font-size:1.2rem;margin:0 0 10px}.diagnostic-flow p{font-size:1.05rem;line-height:1.5;margin:6px 0}.diagnostic-flow>div+div:before{content:"↓";position:absolute;top:-26px;left:48%;font-size:22px;color:#284f77}</style>`:""}${page.photoExample?`<style>.article-photo{margin:20px 0 32px!important}.article-photo img{display:block;width:100%;height:auto;border-radius:14px;aspect-ratio:auto;object-fit:contain}${page.photoExample.kind==='app-screenshot'?'.article-photo.screenshot{max-width:420px;margin-inline:auto!important}.article-photo.screenshot img{aspect-ratio:auto;object-fit:contain}':''}.article-photo figcaption{font-size:.9rem;line-height:1.5;margin-top:10px;color:#535260}.photo-comparison{display:grid;grid-template-columns:1fr 1fr;gap:20px}.source-output-comparison img{aspect-ratio:auto;object-fit:contain}.photo-comparison h3{font-size:1.08rem;margin:0 0 10px}.format-card{padding:16px;border:1px solid #ddd;border-radius:16px;min-width:0}.format-blocked{background:#fff3f0;border-color:#e9b9ad}.format-ready{background:#f0f8f1;border-color:#b4d8bb}.format-unavailable{min-height:250px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;gap:16px}.format-file-icon{display:grid;place-items:center;border:3px solid #b44933;border-radius:12px;width:106px;height:132px;color:#a33a25;font-size:1.5rem;font-weight:750;background:#fff}.format-unavailable p,.format-result p{margin:0;font-size:1rem;line-height:1.5}.format-result{padding-top:12px;display:grid;gap:5px}.format-result strong{color:#21633a}.caption-frame{position:relative}.example-subtitle{position:absolute;bottom:8%;left:5%;right:5%;width:max-content;max-width:90%;margin:auto;background:#111e;color:#fff;border-radius:5px;padding:7px 10px;text-align:center;font-size:clamp(16px,2vw,23px);line-height:1.3;font-weight:700}.guide-page .guide-article{max-width:100%}@media(max-width:680px){.photo-comparison{grid-template-columns:1fr;gap:20px}}</style>`:''}${schema}<script defer src="/assets/posthog-init.js?v=20261022-3"></script></head><body class="guide-page"><div class="guide-shell">
+${page.workflowHtml?`<style>.diagnostic-flow{background:#eaf2fb;padding:16px;border-radius:18px;display:grid;gap:22px}.diagnostic-flow>div{background:white;border:1px solid #a7c3dd;border-radius:14px;padding:18px;position:relative}.diagnostic-flow h3{font-size:1.2rem;margin:0 0 10px}.diagnostic-flow p{font-size:1.05rem;line-height:1.5;margin:6px 0}.diagnostic-flow>div+div:before{content:"↓";position:absolute;top:-26px;left:48%;font-size:22px;color:#284f77}</style>`:""}${page.photoExample?`<style>.article-photo{margin:20px 0 32px!important}.article-photo img{display:block;width:100%;height:auto;border-radius:14px;aspect-ratio:auto;object-fit:contain}${page.photoExample.kind==='app-screenshot'?'.article-photo.screenshot{max-width:420px;margin-inline:auto!important}.article-photo.screenshot img{aspect-ratio:auto;object-fit:contain}':''}.article-photo figcaption{font-size:.9rem;line-height:1.5;margin-top:10px;color:#535260}.photo-comparison{display:grid;grid-template-columns:1fr 1fr;gap:20px}.source-output-comparison img{aspect-ratio:auto;object-fit:contain}.photo-comparison h3{font-size:1.08rem;margin:0 0 10px}.format-card{padding:16px;border:1px solid #ddd;border-radius:16px;min-width:0}.format-blocked{background:#fff3f0;border-color:#e9b9ad}.format-ready{background:#f0f8f1;border-color:#b4d8bb}.format-unavailable{min-height:250px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;gap:16px}.format-file-icon{display:grid;place-items:center;border:3px solid #b44933;border-radius:12px;width:106px;height:132px;color:#a33a25;font-size:1.5rem;font-weight:750;background:#fff}.format-unavailable p,.format-result p{margin:0;font-size:1rem;line-height:1.5}.format-result{padding-top:12px;display:grid;gap:5px}.format-result strong{color:#21633a}.caption-frame{position:relative}.example-subtitle{position:absolute;bottom:8%;left:5%;right:5%;width:max-content;max-width:90%;margin:auto;background:#111e;color:#fff;border-radius:5px;padding:7px 10px;text-align:center;font-size:clamp(16px,2vw,23px);line-height:1.3;font-weight:700}.guide-page .guide-article{max-width:100%}@media(max-width:680px){.photo-comparison{grid-template-columns:1fr;gap:20px}}</style>`:''}${page.appScreen ? appGuideStyle : ''}${schema}<script defer src="/assets/posthog-init.js?v=20261022-3"></script></head><body class="guide-page"><div class="guide-shell">
 <nav class="guide-nav" aria-label="Main navigation"><a class="guide-brand" href="/">Just Compress</a><div>${links.map(([n,u])=>`<a href="${u}">${n}</a>`).join('')}</div></nav>
-<main><header class="guide-heading"><p class="guide-eyebrow">${esc(page.tag)} · REVIEWED <time datetime="${page.reviewed}">${page.reviewed}</time></p><h1>${esc(page.title)}</h1><p class="guide-lede">${esc(page.direct)}</p>${download}</header>
+<main>${page.appScreen ? appGuideHeader(page, product, storeUrl, heading) : `<header class="guide-heading">${heading}${download}</header>`}
 <nav class="repair-jump" aria-label="${esc(labels.jump)}">${dpiGuide ? '<a href="#iphone-export">Export on iPhone</a>' : ''}<a href="#choose">${esc(labels.choose)}</a><a href="#steps">${esc(labels.steps)}</a><a href="#details">${esc(labels.details)}</a></nav>
 <article class="guide-article" data-maintained-article>
-${dpiGuide ? fs.readFileSync(path.join(root, 'scripts/dpi-export-check.html'), 'utf8') : ''}${photographicExample(page)}
+${dpiGuide ? fs.readFileSync(path.join(root, 'scripts/dpi-export-check.html'), 'utf8') : ''}${page.appScreen ? '' : photographicExample(page)}
 ${page.video?`<section aria-label="Related video"><h2>${esc(page.video.title)}</h2><a href="https://www.youtube.com/watch?v=${page.video.id}"><img style="display:block;width:100%;height:auto;border-radius:14px" src="${esc(page.video.poster)}" width="480" height="360" alt="${esc(page.video.title)} video preview" loading="lazy"><p>▶ Watch on YouTube</p></a></section>`:''}
 <section id="choose"><h2>${esc(labels.chooseHeading)}</h2><div class="repair-cards">${page.cards.map(([h,b])=>`<div><h3>${esc(h)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
 ${page.omitWorkflow?'':`<figure id="workflow">${page.workflowHtml?workflow(page):`<img src="${page.figure}" alt="${esc(page.figureAlt)}" width="${page.figureWidth||640}" height="${page.figureHeight||580}">`}<figcaption>${esc(page.figureCaption)}</figcaption></figure>`}</section>
 <section id="steps"><h2>${esc(labels.stepsHeading)}</h2><ol>${page.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${page.workflowHtml?'':`<p><a class="guide-button" href="${page.primaryCta}">${esc(page.primaryCtaLabel||('Open the free '+(page.appId==='6769762323'?'PDF':'video')+' compressor'))} ↗</a></p>`}</section>
-<section id="details">${page.sections.map(([h,b])=>`<h2>${esc(h)}</h2><p>${esc(b)}</p>`).join('')}</section>
+${page.appScreen ? photographicExample(page) : ''}<section id="details">${page.sections.map(([h,b])=>`<h2>${esc(h)}</h2><p>${esc(b)}</p>`).join('')}</section>
 ${download}
 ${page.faqs.length?`<section class="guide-faq"><h2>Common questions</h2>${page.faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`:''}
 <section><h2>Sources and scope</h2><p>Official help checked on ${page.reviewed}. Limits and interfaces may change. Read the relevant section for your platform and account.</p><ul>${page.sources.map(([n,u])=>`<li><a href="${esc(u)}">${esc(n)}</a></li>`).join('')}</ul></section>
