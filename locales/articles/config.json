@@ -1802,6 +1802,22 @@
       "locales": [],
       "translation_date": "2026-12-16",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "square-ebay-listing-photos-without-cropping-iphone",
+      "slug": "guides/square-ebay-listing-photos-without-cropping-iphone",
+      "component": "article-square-ebay-listing-photos-without-cropping-iphone",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "turn-video-into-live-photo-iphone",
+      "slug": "guides/turn-video-into-live-photo-iphone",
+      "component": "article-turn-video-into-live-photo-iphone",
+      "locales": [],
+      "translation_date": "2026-12-17",
+      "publication_authorization": "Authorized daily English original for verified paying public App."
     }
   ]
 }

@@ -23374,5 +23374,199 @@
       "provenance": "Built-in imagegen, 2026-12-16. Original and full prompt retained in growth/output/seo-agent/2026-12-16/livephoto/."
     },
     "discoveryBacklink": "guides/export-live-photos-as-separate-videos-iphone/index.html"
+  },
+  {
+    "slug": "guides/square-ebay-listing-photos-without-cropping-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Make Square eBay Listing Photos Without Cropping",
+    "description": "Fit an existing product photo onto a square canvas on iPhone, keep the full item visible, and check the first photo in your eBay listing.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6839203184",
+    "direct": "To make an existing eBay listing photo square without cutting off the item, fit the full subject on a square canvas, then export a JPEG and check the first listing photo on your phone.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Fit the item inside the square",
+        "body": "A horizontal photo can look fine on the listing page and lose its edges in a search thumbnail. A centered square with space around the item gives the thumbnail more room to show its full outline."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the source photo in White Background Photo Cutout, an iPhone app from Space Sheep Studio."
+      },
+      {
+        "id": "step-2",
+        "text": "Set a square canvas, such as 1200 by 1200 pixels, and choose a solid background. Pinch to scale the subject down. Drag it to leave clear space around the longest edge."
+      },
+      {
+        "id": "step-3",
+        "text": "Save a JPEG copy. Add it as the first photo in your eBay listing. Check it at thumbnail size and on the listing page."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check both ends and all small details",
+        "body": "Look at any straps, handles, and thin edges before you save. Use the restore brush if background removal cuts into the item. Keep separate close-up photos of wear, labels, and included parts so the buyer can see their condition."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the first photo on mobile",
+        "body": "eBay uses the first photo beside the title in search results. If the item still sits too close to an edge, give it more room on the canvas and replace the listing copy. Keep the original photo so you can adjust the framing again."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from www.ebay.com",
+        "url": "https://www.ebay.com/help/selling/listings/adding-pictures-listings?id=4148"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/eBaySellers/comments/15y7ndt"
+      },
+      {
+        "id": "store",
+        "label": "White Background Photo Cutout 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/white-background-photo-cutout/id6839203184?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Make a consistent batch of white-background product photos",
+        "url": "/guides/batch-white-background-product-photos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/square-ebay-listing-photos-without-cropping-iphone.webp",
+    "figureAlt": "A long boot fits inside a square white listing photo with margin around the heel and toe.",
+    "figureCaption": "AI illustration of square framing. Leave space around the whole item, including the toe and heel.",
+    "figureWidth": 1254,
+    "figureHeight": 1254,
+    "i18n": {
+      "id": "square-ebay-listing-photos-without-cropping-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A long boot fits inside a square white listing photo with margin around the heel and toe.",
+        "caption": "AI illustration of square framing. Leave space around the whole item, including the toe and heel."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/square-ebay-listing-photos-without-cropping-iphone.webp",
+      "width": 1254,
+      "height": 1254,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/batch-white-background-product-photos-iphone/index.html"
+  },
+  {
+    "slug": "guides/turn-video-into-live-photo-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Turn a Video Into a Live Photo on iPhone",
+    "description": "Choose up to three seconds from an existing iPhone video, save it as a Live Photo, and check that the new photo plays in Apple Photos.",
+    "reviewed": "2026-12-17",
+    "published": "2026-12-17",
+    "appId": "6823122882",
+    "direct": "To turn an existing iPhone video into a Live Photo, choose up to three seconds of motion, export that selection as a Live Photo, and test it in Apple Photos.",
+    "cards": [
+      {
+        "id": "decision",
+        "heading": "Pick one short moment",
+        "body": "Start where the action is about to happen. A short moment such as a dog catching a ball works well because the movement is easy to see when you press and hold the photo."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Live Photo to Video: 4K, an iPhone app from Space Sheep Studio, and choose its video-to-Live-Photo tool."
+      },
+      {
+        "id": "step-2",
+        "text": "Select the source video and set a range of up to three seconds. Preview the range before saving so the action fits inside it."
+      },
+      {
+        "id": "step-3",
+        "text": "Save as a Live Photo. In Photos, go to Collections, then Media Types and Live Photos. Open the saved item and press and hold it to play."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Look for the saved Live Photo",
+        "body": "If you still see a video player, check that you opened the new item in the Live Photos collection. The source video and the exported Live Photo are separate items. Keep the original for its full duration."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check where you want to use it",
+        "body": "Test the saved item in Photos first. Lock Screen motion uses a separate check on iPhone, so a Live Photo that plays in Photos may still be unavailable as a moving wallpaper."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Reference from support.apple.com",
+        "url": "https://support.apple.com/en-us/104966"
+      },
+      {
+        "id": "reader-question",
+        "label": "Public reader discussion",
+        "url": "https://www.reddit.com/r/iphone/comments/1af4ckx"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Save two frames as separate still photos",
+        "url": "/guides/save-two-frames-from-one-live-photo-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/turn-video-into-live-photo-iphone.webp",
+    "figureAlt": "A sequence shows the same dog watching a ball, jumping for it, and catching it.",
+    "figureCaption": "AI illustration of one short moment to select from a longer video.",
+    "figureWidth": 1024,
+    "figureHeight": 1536,
+    "i18n": {
+      "id": "turn-video-into-live-photo-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A sequence shows the same dog watching a ball, jumping for it, and catching it.",
+        "caption": "AI illustration of one short moment to select from a longer video."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/turn-video-into-live-photo-iphone.webp",
+      "width": 1024,
+      "height": 1536,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+    },
+    "discoveryBacklink": "guides/save-two-frames-from-one-live-photo-iphone/index.html"
   }
 ]
