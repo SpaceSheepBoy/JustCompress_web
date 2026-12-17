@@ -7,37 +7,37 @@
     "app": "6812821310",
     "video": "LOVAaPCPssQ",
     "steps": [
-      "Open VideoFix and select the HDR video. Keep the original in Photos.",
-      "Choose Convert HDR to SDR. This creates an H.264 MP4 with Rec.709 SDR color.",
-      "Choose your output resolution and any size limit you need, then start conversion.",
-      "Save the exported copy and check it in the app or device where you plan to use it."
+      "Open VideoFix on your iPhone. Choose Repair video color. Look for HDR → SDR.",
+      "Select one short HDR original with a bright area and a shadow. Check the output line for MP4, H.264 and Rec.709 SDR.",
+      "Tap Convert. Save the SDR copy separately and keep the original.",
+      "Play the copy on the screen you plan to use. Check faces, bright areas, shadows and sound."
     ],
     "sections": [
       [
-        "When an SDR copy helps",
-        "HDR footage can look washed out, too bright or different after it moves between apps and displays. That does not prove the original is broken. First compare the original in Photos with the shared copy. If the destination expects standard dynamic range, make an SDR copy for that destination and retain the HDR original for future edits."
+        "Why does my iPhone video look washed out on a PC?",
+        "If the picture looks fine on your iPhone but pale on your PC, the player or display may handle HDR differently. Check playback before you convert anything."
       ],
       [
-        "Color conversion and file format solve different problems",
-        "HDR describes the color and brightness range. HEVC and H.264 are video codecs, while MOV and MP4 are containers. Renaming a MOV file to MP4 does not map HDR highlights to SDR. VideoFix re-encodes the footage and maps the color to Rec.709. Use the HDR checker linked below if you need to inspect a file before choosing a workflow."
+        "Did the transfer change the video?",
+        "Check the original on your phone and the copy on your PC. The checker reads the video tags in your browser. You can keep private clips off public upload sites."
       ],
       [
-        "Check the result before sending the whole batch",
-        "Preview skin tones, bright windows and shadows in the exported file. Compare both copies on the same display at the same brightness. Then try the actual destination. Display settings and the receiving app still affect appearance, so a successful conversion is not a promise that every screen will look identical."
+        "Will changing MOV to MP4 fix the color?",
+        "Renaming a file leaves its picture untouched. An MP4 can still carry HDR. For a screen that needs SDR, choose a conversion that maps HDR brightness into the SDR range."
       ],
       [
-        "What is free",
-        "The first three VideoFix conversions are free. Further conversions require a lifetime purchase or an auto-renewing monthly plan. Processing runs on your iPhone, and the original stays untouched."
+        "Retest with the same player",
+        "Compare the original and the SDR copy on the same monitor at the same brightness. Pause at the same moment in the player that first looked pale. Check the face and the view through the window. If both copies still look pale, stop before converting more clips. An SDR export cannot recover detail lost during recording."
       ]
     ],
     "faq": [
       [
-        "Does changing the file extension fix HDR?",
-        "No. A different filename does not change the codec or perform color mapping. Export a converted copy."
+        "Should I replace the HDR original?",
+        "Keep the original and a backup for future edits. Use the SDR copy for the screen that needs it. VideoFix re-encodes the video and leaves the original unchanged."
       ],
       [
-        "Will my HDR original disappear?",
-        "VideoFix keeps the original untouched. Check your exported SDR copy before manually deleting any original."
+        "Will the video look washed out on a Blu-ray disc?",
+        "A PC preview alone cannot tell you. Test one clip through your disc software and on the target player first. VideoFix creates a video file. It does not author a Blu-ray disc."
       ]
     ],
     "related": [
@@ -46,7 +46,20 @@
       "/hdr-video-checker/",
       "/guides/hdr-vs-sdr-video/"
     ],
-    "modified": "2026-10-23"
+    "modified": "2026-12-17",
+    "videofix_case": "pc",
+    "steps_ja": [
+      "パソコンで同じ動画を別のプレーヤーで開きます。自然な色で見られれば、変換は不要です。",
+      "どちらでも白っぽい場合は、画面のHDR設定を確認します。拡張子をMOVからMP4に変えても、色は変わりません。",
+      "SDRのコピーが必要なら、iPhoneのVideoFixで「ビデオの色を修復」を選びます。短いHDR動画を1本選び、「変換」をタップします。元動画は残します。",
+      "最初のプレーヤーと画面で、同じ場面の顔色や日陰を見比べます。どちらも白っぽいままなら、残りの動画の変換は見送りましょう。"
+    ],
+    "problem_summary": "If your iPhone video looks washed out on a PC, try the same file in another player first. If you need SDR, convert one HDR clip and compare it.",
+    "shorts_date": "2026-12-17",
+    "shorts_durations": {
+      "en": "PT17.933S",
+      "ja": "PT21.6S"
+    }
   },
   {
     "slug": "hevc-to-mp4-iphone",
@@ -101,44 +114,59 @@
     "app": "6812821310",
     "video": "qquq1bcRf4U",
     "steps": [
-      "Open VideoFix and select the videos you want to convert together.",
-      "Choose Convert HDR to SDR and set the resolution or size limit for this batch.",
-      "Start the conversion and keep the app available while it processes the clips.",
-      "Review the completed exports, then save or share the converted copies."
+      "Open VideoFix on your iPhone. Choose Repair video color for HDR → SDR.",
+      "Select one short HDR original. Check the H.264 MP4 output and resolution. Leave room for the copies.",
+      "Tap Convert. Save the test copy separately. Play it on the target screen and check its color and sound.",
+      "If the test works, select only the remaining clips. Use the same settings. For two remaining clips, tap Convert 2 videos. Save each copy."
     ],
     "sections": [
       [
-        "Choose a batch with the same destination",
-        "Batch processing is useful when several clips need the same output settings. For example, a set of iPhone HDR clips may all need standard SDR MP4 copies for one editor. Split clips into different batches when their destinations need different resolutions or frame rates. One preset is not necessarily the right choice for every project."
+        "How to keep an archive of older MOV files",
+        "Turning off HDR in Camera only changes future recordings. For older clips, keep the originals and make separate SDR copies for playback."
       ],
       [
-        "Try a representative clip first",
-        "Before starting a large batch, convert a short clip containing both bright and dark areas. Inspect its color and sound in the destination app. This is especially helpful when you are unsure whether the problem is HDR handling or something else, such as an upload-size limit."
+        "Three recordings, three viewing copies",
+        "Imagine you have three HDR clips from a family trip. Make three folders in Files or on your computer."
       ],
       [
-        "Allow space for the exported copies",
-        "Conversion makes new files and leaves originals untouched. Leave room for those copies, particularly with long 4K footage. The final size depends on the footage and settings. Keep important originals backed up, and do not delete them based only on the completion message."
+        "Check the first and last few seconds",
+        "Open each copy in the intended player. Match it to the original by scene and duration. Play the start and the end with sound on. Check for missing speech, an abrupt ending or an unexpected rotation. If one file fails, retry just that original."
       ],
       [
-        "Check every result",
-        "Open each exported clip, confirm its duration and sound, and check that all selected clips produced output. Test at least one in the destination before sharing the rest. The first three conversions are free; unlimited conversions require a lifetime purchase or monthly plan."
+        "What we checked in three sample files",
+        "Space Sheep Studio compared three original MOV files with their VideoFix MP4 exports. The video tracks ran about 21.77, 10.84 and 10.37 seconds. Each export matched its source duration. The originals used HEVC with HLG and BT.2020 primaries. The copies used H.264 with BT.709 tags. We checked the files. Judge playback on your own screen."
       ]
     ],
     "faq": [
       [
-        "Does batch conversion change my originals?",
-        "No. The app exports converted copies and keeps the source videos untouched."
+        "Does a batch conversion change my originals?",
+        "VideoFix re-encodes each video into a separate file and leaves the original untouched. Keep a backup of important recordings."
       ],
       [
-        "Will every clip shrink by the same percentage?",
-        "No. Size depends on source encoding, duration, resolution, content and export settings."
+        "Will every clip shrink by the same amount?",
+        "File sizes depend on the footage, duration and export settings. Leave room for all the copies, especially with long 4K videos."
       ]
     ],
     "related": [
       "/guides/hdr-to-sdr-iphone/",
       "/guides/batch-resize-videos-iphone/",
       "/apps/videofix/"
-    ]
+    ],
+    "modified": "2026-12-17",
+    "videofix_case": "batch",
+    "store_link": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?utm_source=justcompress&utm_medium=guide&utm_campaign=tutorial-library",
+    "steps_ja": [
+      "撮影済みのHDR動画が3本あるとします。「元動画」「お試し」「パソコン用」のフォルダを作り、元の3本は別の場所にも保存します。",
+      "VideoFixの「ビデオの色を修復」で短い1本を選び、「変換」をタップします。SDRのコピーを「お試し」に保存します。",
+      "パソコンで冒頭と最後の数秒を音声付きで再生します。映像が白っぽいままだったり、音が途切れたりしたら、残りの変換は見送りましょう。",
+      "問題がなければコピーを「パソコン用」に移します。残りの2本だけを選び、同じ設定で「2本の動画を変換」をタップします。最後に3本そろったか確認します。"
+    ],
+    "problem_summary": "Turning off HDR will not change older iPhone videos. Test one SDR copy on your PC, then batch convert the remaining HDR clips with the same settings.",
+    "shorts_date": "2026-12-17",
+    "shorts_durations": {
+      "en": "PT18.6S",
+      "ja": "PT19.767S"
+    }
   },
   {
     "slug": "apple-log-to-rec709-iphone",

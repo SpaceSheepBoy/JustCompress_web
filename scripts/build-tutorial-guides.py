@@ -77,7 +77,11 @@ for g in GUIDES:
 <article class="guide-article">{video(g['video']) if g.get('video') else ''}{steps}{shot}{sections}{sources}<section class="guide-faq"><h2>Common questions</h2>{faqs}</section>{cta(g['app'], g.get('store_link'))}<section><h2>Related guides and tools</h2><ul>{related}</ul><p><a href="/guides/">Browse all guides →</a></p></section></article>'''
  if g.get('layout'):
   body=(ROOT/'scripts/guide-layouts'/g['layout']).read_text().replace('{{CTA}}',cta(g['app'], g.get('store_link'))).replace('{{DATE}}',E(updated))
- dest=ROOT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page(path,g['title'],g['summary'],body,schema))
+ html=page(path,g['title'],g['summary'],body,schema)
+ if g.get('videofix_case'):
+  from videofix_guides import render
+  html=render(html,g)
+ dest=ROOT/path.strip('/')/'index.html';dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(html)
 body=f'<header class="guide-heading"><p class="guide-eyebrow">REAL APP WALKTHROUGHS</p><h1>{"Video caption guides for Mac and iPhone" if CAPTIONS else "iPhone video, audio and photo guides"}</h1><p class="guide-lede">Watch the tutorial, follow the written steps and open the app for the task.</p></header>'
 if CAPTIONS:
  links=[('/how-to-batch-add-captions-to-videos/','Batch add captions on iPhone'),('/how-to-translate-captions-to-multiple-languages/','Translate one video into several languages'),('/guides/batch-translate-captions-iphone/','Batch translate captions on iPhone'),('/create-srt-file-on-iphone/','Export an SRT subtitle file'),('/add-captions-to-tiktok/','Captions for TikTok'),('/add-captions-to-instagram-reels/','Captions for Reels'),('/add-captions-to-youtube-shorts/','Captions for Shorts')]

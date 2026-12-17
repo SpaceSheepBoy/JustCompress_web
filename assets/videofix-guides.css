@@ -1,0 +1,20 @@
+.vf-nav { display:flex; flex-wrap:wrap; gap:8px 24px; align-items:center; font-size:16px; font-weight:650; }
+.vf-nav a { padding:6px 0; color:#604288; }
+.vf-watch { display:grid; grid-template-columns:minmax(0,320px) minmax(0,1fr); align-items:center; gap:28px; }
+.vf-watch video { display:block; width:100%; max-width:350px; height:auto; aspect-ratio:9/16; margin:0 auto; background:#14121d; border-radius:14px; object-fit:contain; }
+.guide-page .vf-watch li { margin:0 0 15px; }
+.guide-page .vf-watch ol { margin:0; }
+.guide-page .vf-note, .vf-example figcaption { font-size:15px; line-height:1.55; color:#5f586b; }
+.vf-language { border-bottom:1px solid #dcd7e3; padding:4px 0; }
+.vf-language summary { cursor:pointer; padding:12px 0; font-weight:650; }
+#vf-ja { line-break:strict; overflow-wrap:anywhere; }
+#vf-ja .vf-watch li { line-height:1.75; }
+.vf-example { margin:25px auto; max-width:740px; }
+.vf-example img { width:100%; height:auto; display:block; object-fit:contain; border-radius:14px; }
+.vf-example figcaption { margin-top:9px; }
+:is(#pc-check,#archive) h3 { margin-top:32px; }
+:is(#pc-check,#archive,#vf-steps,#vf-ja) { scroll-margin-top:16px; }
+@media (max-width:730px) {
+  .vf-watch { display:flex; flex-direction:column; gap:20px; }
+  .vf-watch video { max-width:min(350px,42svh); }
+}

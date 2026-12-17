@@ -120,6 +120,8 @@ if not m.CAPTIONS:
 
 # Topic-specific imagegen illustrations are applied after all article renderers.
 if not m.CAPTIONS:
+ from videofix_guides import apply as apply_video_guides
+ apply_video_guides()
  from task_links import apply as apply_task_links
  apply_task_links()
  from article_image_overrides import apply as apply_article_images

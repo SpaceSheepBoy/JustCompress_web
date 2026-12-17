@@ -311,7 +311,7 @@
       ]
     },
     "guides/hdr-to-sdr-iphone/index.html": {
-      "src": "/assets/guides/editorial/hdr-brightness.webp",
+      "src": "/assets/guides/editorial/hdr-brightness-web-be60c099c1d2.webp",
       "width": 1536,
       "height": 1024,
       "alt": "A bright window scene and brightness ranges explain HDR-to-SDR tone mapping without pretending this webpage displays HDR.",
@@ -347,7 +347,7 @@
       ]
     },
     "guides/batch-convert-hdr-videos-iphone/index.html": {
-      "src": "/assets/guides/editorial/batch-video-workflows.webp",
+      "src": "/assets/guides/editorial/batch-video-workflows-web-678e75509d3d.webp",
       "width": 1536,
       "height": 1024,
       "alt": "Several source clips receive shared output settings and become separate video copies rather than one merged movie.",
