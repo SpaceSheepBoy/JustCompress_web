@@ -86,7 +86,7 @@ def build():
     stores = load('store-snapshots.json')
     portfolio = json.loads((ROOT / 'scripts/app-portfolio.json').read_text())['apps']
     order = json.loads((ROOT / 'scripts/app-display-order.json').read_text())['app_ids']
-    ios_apps = sorted((a for a in portfolio if a.get('platform') != 'macOS'), key=lambda a: order.index(a['id']))
+    ios_apps = sorted((a for a in portfolio if a.get('platform') != 'macOS' and not a.get('english_only')), key=lambda a: order.index(a['id']))
     apps = [a for a in ios_apps if not a.get('directory_localizations')]
     directory_apps = [a for a in ios_apps if a.get('directory_localizations')]
     baseline = load('source-baseline.json')

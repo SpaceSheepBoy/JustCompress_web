@@ -14,7 +14,7 @@ from seo_metadata import COPY as SEO_COPY
 
 ROOT = Path(__file__).resolve().parents[1]
 apps = json.loads((ROOT/'scripts/app-portfolio.json').read_text())['apps']
-localized_apps = [a for a in apps if a.get('platform') != 'macOS' and not a.get('directory_localizations')]
+localized_apps = [a for a in apps if a.get('platform') != 'macOS' and not a.get('directory_localizations') and not a.get('english_only')]
 directory_apps = [a for a in apps if a.get('directory_localizations')]
 mac_apps = [a for a in apps if a.get('platform') == 'macOS']
 directory_intro = build.load('directory-platform.json')
@@ -55,6 +55,9 @@ for lang in build.TARGETS:
             assert soup.select_one('.catalog-heading p').get_text() == directory_intro[lang],route
             assert soup.select_one('meta[name="description"]')['content'] == SEO_COPY['descriptions'].get(route, directory_intro[lang]),route
             assert 'iPhone' in directory_intro[lang] and 'Mac' in directory_intro[lang],route
+            for app in apps:
+                if app.get('english_only'):
+                    assert not soup.select_one('[data-app="'+app['id']+'"]'), (route, 'untranslated card')
             for app in directory_apps:
                 card = soup.select_one('[data-app="'+app['id']+'"]')
                 local = app['directory_localizations'][lang]

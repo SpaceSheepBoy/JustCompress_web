@@ -1078,6 +1078,75 @@
           "transformation": "WebP quality 90 at original dimensions"
         }
       ]
+    },
+    {
+      "id": "6840921653",
+      "slug": "audio-sync",
+      "name": "Audio Sync for Video",
+      "english_only": true,
+      "benefit": "Replace camera sound with an external microphone recording from the same take",
+      "features": [
+        "Choose your video and a WAV or M4A recording. For waveform matching, keep the original camera audio so the app can line up the two recordings.",
+        "Preview a spoken word or a clap. Check the timing near the end, then save a new video to Photos or Files.",
+        "Match several clips in one batch. Each video must be 5 to 45 seconds long. Only confirmed pairs can be saved.",
+        "If both devices share a clock, use Timecode. The app reads embedded video timecode and Broadcast WAV timestamps. It can detect an LTC audio channel and leave its tone out of the result."
+      ],
+      "access": "Your first full export is free. Further exports require a one-time Lifetime purchase. The app processes media on your iPhone. No account is required.",
+      "caveat": "For batch matching, use continuous takes with clear camera sound. Start the camera and recorder within about 30 seconds of each other. Check each pair before you save.",
+      "version": "1.1",
+      "minimum_os": "17.0",
+      "checked": "2026-12-17",
+      "release_date": "2026-12-01",
+      "store_url": "https://apps.apple.com/us/app/audio-sync-for-video/id6840921653",
+      "website": "https://justcompress.online/apps/audio-sync/",
+      "privacy": "https://justcompress.online/apps/audio-sync/privacy/",
+      "rating_count": 0,
+      "application_category": "MultimediaApplication",
+      "icon": {
+        "src": "/assets/apps/audio-sync.png",
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/ca/64/12ca64e0-508c-f6e0-170d-d834990da5f0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "width": 1024,
+        "height": 1024,
+        "sha256": "645e8a2cc7e15af416e7faabeb91005883de9c7e4384e5ef8212b419c29efbea"
+      },
+      "screenshots": [
+        {
+          "src": "/assets/apps/screenshots/audio-sync-01.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/94/68/b4/9468b464-5857-7ae9-9132-56878b110780/audio-sync-brand-en-US-large-01-sync-microphone-90ea7e3c8d53.png/0x0ss.png",
+          "width": 1290,
+          "height": 2796,
+          "sha256": "77713b23c1724c643ed43299e1525d0ce699f768a3da038f3a9c9325aefc9265",
+          "original_sha256": "90ea7e3c8d534f4f60a7f3210dea7eca8a818dd3fd061e9d664bbc3e09d20c7c",
+          "alt": "Sync an external microphone recording with iPhone video"
+        },
+        {
+          "src": "/assets/apps/screenshots/audio-sync-02.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a4/89/23/a489230e-9f9e-33b1-1eb5-903e0b74153c/audio-sync-brand-en-US-large-02-replace-camera-sound-b19529f39e81.png/0x0ss.png",
+          "width": 1290,
+          "height": 2796,
+          "sha256": "a796e25058290ca77bddf6c5be27390cf1b6b374e70a439edd8397174cb44cd6",
+          "original_sha256": "b19529f39e81f8dd1973ef08820b3f05cff4f14a49a1673e3b4a86692ed4fe10",
+          "alt": "Replace the sound recorded by the camera"
+        },
+        {
+          "src": "/assets/apps/screenshots/audio-sync-03.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/6e/d7/7d6ed78d-27cf-3c98-2830-03fb8795cd07/audio-sync-brand-en-US-large-03-match-multiple-takes-c9d17c975c7a.png/0x0ss.png",
+          "width": 1290,
+          "height": 2796,
+          "sha256": "d28926bacf0f455b2943b7f7b8c4141acf2220104392058c486b117b1b6ded09",
+          "original_sha256": "c9d17c975c7acf1a88293417362edc6872ea81151be03cda2c4a948cc177337e",
+          "alt": "Match multiple short clips with their audio files"
+        },
+        {
+          "src": "/assets/apps/screenshots/audio-sync-04.webp",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/bc/24/65bc2471-66e0-2d7f-d68a-53b2c90afbd7/audio-sync-brand-en-US-large-04-auto-detect-audio-ltc-422cb2f7675a.png/0x0ss.png",
+          "width": 1290,
+          "height": 2796,
+          "sha256": "71527c74cb439f385bf8c279a230962ee36dee35706c0c87b0061c7a5dc778ab",
+          "original_sha256": "422cb2f7675a75a4ee715c0fbf0b9b1e72ae74fc677ec67951fcabce3c1b4f67",
+          "alt": "Detect LTC timecode recorded on an audio channel"
+        }
+      ]
     }
   ]
 }
