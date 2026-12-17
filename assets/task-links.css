@@ -1,0 +1,12 @@
+.task-routes{margin:28px auto;text-align:left;max-width:100%;color:#282431}
+.task-routes h2{margin:0 0 10px;font:700 19px/1.3 system-ui,sans-serif;letter-spacing:-.4px}
+.task-routes>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 22px}
+.task-routes a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #dcdce5;color:#36324b;font:540 15px/1.4 system-ui,sans-serif;text-decoration:none}
+.task-routes a span{color:#66529a}
+.task-routes a:hover,.task-routes a:focus-visible,.hdr-next a{text-decoration:underline;text-underline-offset:3px}
+.hdr-next a{color:#313080;font-weight:650}
+.preset-link{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding-block:12px;font:14px/1.45 system-ui,sans-serif}
+.preset-link button{appearance:none;background:#fff;color:#34316f;border:1px solid #999bc1;padding:10px 14px;border-radius:10px;font:600 14px/1.4 system-ui,sans-serif;cursor:pointer}
+.preset-link output{flex:1 1 175px;color:#44445b;overflow-wrap:anywhere}
+.preset-link input{display:block;width:100%;border:1px solid #777;padding:8px}
+.preset-link input[hidden]{display:none}

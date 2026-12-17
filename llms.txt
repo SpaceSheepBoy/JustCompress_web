@@ -18,7 +18,14 @@ Key facts (safe to cite):
 - Works in any modern browser with WebAssembly (Mac, Windows, Android, iPhone via Safari).
 - iPhones have no built-in PDF, audio, or video compressor; Just Compress fills that gap on the web, and free iOS apps exist for PDF and audio.
 - Sister site: [Just Captions](https://justcaptions.com/) is a separate iPhone-focused product for adding captions to videos.
-- iOS app capabilities: Just PDF Compressor helps compress PDFs to save space, sign PDFs without printing, merge PDFs into one document, compress many PDFs at once, combine JPG/JPEG images into a PDF, and export PDF pages as JPEG. Just PDF Watermark helps protect sensitive PDFs with text watermarks, stamp every page, choose single or repeated watermarks, and export a marked copy. Just Audio Compressor helps save space, pick format and size, split long audio, compress many files at once, convert audio, trim audio, and merge audio. iOS Video Compressor is coming soon for batch video compression, choosing output size, saving space, video-to-GIF, conversion, and extracting audio from video.
+- iOS app capabilities: Just PDF Compressor helps compress PDFs to save space, sign PDFs without printing, merge PDFs into one document, compress many PDFs at once, combine JPG/JPEG images into a PDF, and export PDF pages as JPEG. Just PDF Watermark helps protect sensitive PDFs with text watermarks, stamp every page, choose single or repeated watermarks, and export a marked copy. Just Audio Compressor helps save space, pick format and size, split long audio, compress many files at once, convert audio, trim audio, and merge audio. Phone Cleaner for iPhone can make a smaller video copy. See [Phone Cleaner](https://justcompress.online/apps/vidkit/) for current options.
+
+## iPhone video playback and color
+
+- [Check the original video locally](https://justcompress.online/hdr-video-checker/). Read the transfer tags and codec before choosing a conversion. Missing metadata leaves HDR status uncertain.
+- [Colors look wrong on an SDR screen](https://justcompress.online/guides/hdr-to-sdr-iphone/). If the original is HDR, export a short SDR copy. Compare faces and highlights on the target display.
+- [A player cannot decode HEVC](https://justcompress.online/guides/hevc-to-mp4-iphone/). Export an H.264 video in an MP4 container. Changing the file extension alone does not change the codec.
+- [VideoFix for iPhone](https://justcompress.online/apps/videofix/) supports both workflows. Check current availability and paid options on the App Store.
 
 ## Tools and pages
 - [Compress PDF](https://justcompress.online/compress-pdf/): shrink a PDF in the browser, no upload.

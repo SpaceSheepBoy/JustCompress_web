@@ -22,7 +22,21 @@ function analyze(file){
    for(const [label,value] of [['Codec',t.Format],['HDR format',t.HDR_Format],['Transfer',t.transfer_characteristics],['Color primaries',t.colour_primaries],['Bit depth',t.BitDepth?`${t.BitDepth}-bit`:null],['Resolution',t.Width&&t.Height?`${t.Width} × ${t.Height}`:null]]){
     const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=label;dd.textContent=value||'Not reported';dl.append(dt,dd);
    }
-   section.append(dl);$('results').append(section);
+   section.append(dl);
+   const routes=[];
+   if(c.state==='hdr'){
+    routes.push(['Colors look wrong? Make an SDR copy on iPhone','hdr-to-sdr-iphone']);
+   }
+   if(/^(HEVC|H\.265)$/i.test(t.Format||'')){
+    routes.push(['Video won’t play? Try an H.264 copy','hevc-to-mp4-iphone']);
+   }
+   if(!routes.length)routes.push(['Read the color and codec tags before converting','hdr-vs-hevc-vs-mp4']);
+   for(const [text,slug] of routes){
+    const row=document.createElement('p'),link=document.createElement('a');
+    row.className='hdr-next';link.textContent=text;link.href='/guides/'+slug+'/';
+    row.append(link);section.append(row);
+   }
+   $('results').append(section);
   }
   $('results').hidden=false;$('status').textContent='Done. Results describe file metadata, not a visual color-quality test.';
  };

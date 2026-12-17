@@ -40,6 +40,13 @@
             if (/^\$?(initial_)?(utm_|gclid|fbclid|msclkid)/i.test(name) || name === '$set' || name === '$set_once') delete props[name];
           });
           props.site = site;
+          // Distinguish the shared layout on consented visits and store clicks only.
+          if (site === 'justcompress' && location.pathname === '/compress-audio/' &&
+              document.documentElement && document.documentElement.dataset &&
+              document.documentElement.dataset.audioLayout === 'shared' &&
+              (event.event === '$pageview' || event.event === 'app_store_click')) {
+            props.page_variant = 'audio_shared';
+          }
           return event;
         },
         loaded: function (posthog) {
