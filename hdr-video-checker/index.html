@@ -25,6 +25,9 @@
 <p>Download both clips. Run these commands in the download folder. Compare the decoded video hashes, since the MP4 files have different headers.</p>
 <pre>ffmpeg -v error -i bars-hlg.mp4 -map 0:v:0 -f hash -hash sha256 -
 ffmpeg -v error -i bars-709.mp4 -map 0:v:0 -f hash -hash sha256 -</pre><p>Expected SHA-256 for each decoded sequence</p><code>f0193c6511b5b71c5cfbf3fa62207f535a74f814a23973556d62143895748da6</code></details>
+<h3>Check exports in a script or a local agent</h3>
+<p>Use the <a href="https://github.com/SpaceSheepBoy/JustCompress_web/tree/main/skills/check-hdr-export">check-hdr-export skill on GitHub</a> or download the <a href="/skills/check-hdr-export/scripts/compare.py" download>Python script</a>. It reads the first video stream with FFprobe and lists changed tags in JSON. It runs locally and leaves both files untouched.</p>
+<pre>python3 compare.py original.MOV export.mp4</pre>
 <h3>Before you re-export the whole project</h3>
 <p>If the export still says HLG or PQ, check the project’s output color space. If it says BT.709, test a short section from the original with HDR to SDR tone mapping enabled once. Compare highlights and skin tones in the target player. If only one player looks wrong, check its HDR and range settings before you convert again.</p>
 <p lang="ja" id="ja"><strong>SDRに書き出しても、iPhoneの動画が白っぽいときは？</strong><br>BT.709と表示されても、明るさがSDR向けに変換されたとは限りません。上の「Original」に元動画を、「Export」に書き出した動画を指定して、Transferの欄を比べてください。全編を書き出し直す前に、空や肌が映る数秒だけ元動画から変換し、実際に使うパソコンで見比べましょう。<a href="/guides/hdr-to-sdr-iphone/ja/">Windowsでの確認手順と動画を見る</a></p>

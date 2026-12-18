@@ -8,6 +8,18 @@ Free, privacy-first file compressors that run **entirely in the browser**. Files
 
 Static site, hosted on GitHub Pages. No build step.
 
+## Check a washed-out iPhone export
+
+[Compare the original and the export in your browser](https://justcompress.online/hdr-video-checker/). The [reproducible color test](https://justcompress.online/hdr-video-checker/#tag-test) includes two 24-frame MP4 files. Their decoded pixels match even though one signals HLG and the other signals BT.709.
+
+For a local agent or a batch check, use [check-hdr-export](skills/check-hdr-export/SKILL.md) with Python 3 and FFprobe. From the repository root, try the included test pair.
+
+```sh
+python3 skills/check-hdr-export/scripts/compare.py hdr-video-checker/fixtures/bars-hlg.mp4 hdr-video-checker/fixtures/bars-709.mp4
+```
+
+The JSON describes the first video stream in each file. Check the picture in your target player before you approve an export.
+
 ## Open-source components
 
 - **Ghostscript** (PDF engine) is loaded at runtime from `@jspawn/ghostscript-wasm` (AGPL-3.0). This site's source is public, satisfying AGPL's source-availability requirement.
