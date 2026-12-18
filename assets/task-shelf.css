@@ -5,3 +5,9 @@
 [data-task-shelf] ul{list-style:none;padding:0;margin:0}
 [data-task-shelf] li{display:block;margin:0;padding:0}
 [data-task-shelf] a{display:block;padding:6px 0;color:#363a87;font:470 15px/1.4 system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px}
+[data-task-shelf]>h3{margin:24px 0 10px;font-size:19px}
+[data-task-shelf]>.more-guides{gap:8px 22px;align-items:start}
+[data-task-shelf] summary{font:630 15px/1.45 system-ui,sans-serif;cursor:pointer;padding:12px 0;color:#363a87}
+[data-task-shelf] details{border-bottom:1px solid #d5d4dd}
+[data-task-shelf] details[open]{padding-bottom:10px}
+[data-task-shelf] summary:hover{text-decoration:underline}

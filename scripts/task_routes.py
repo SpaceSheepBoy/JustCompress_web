@@ -60,6 +60,93 @@ GROUPS = [
 ]
 
 
+MORE_GUIDES = [
+    (
+        "Video colour and playback",
+        [
+            ("apple-log-to-rec709-iphone", "Turn flat Apple Log footage into Rec. 709"),
+            ("hdr-vs-sdr-video", "Compare HDR and SDR playback"),
+            ("hdr-vs-hevc-vs-mp4", "Tell HDR, HEVC and MP4 apart"),
+            ("technical-vs-creative-luts", "Choose a conversion or a creative LUT"),
+            ("rec-709-vs-rec-2020", "Choose Rec. 709 or Rec. 2020"),
+            ("hlg-vs-pq-hdr-video", "Identify HLG or PQ video"),
+            ("hdr-tone-mapping-highlights", "Keep detail in bright highlights"),
+        ],
+    ),
+    (
+        "Smaller videos and subtitles",
+        [
+            ("batch-resize-videos-iphone", "Resize several videos at once"),
+            ("compress-video-iphone", "Make an iPhone video smaller"),
+            ("change-video-frame-rate-iphone", "Change a clip’s frame rate"),
+            ("compress-video-for-discord", "Fit a video under a Discord upload limit"),
+            ("make-video-gif-smaller-iphone", "Shrink a GIF made from a video"),
+            ("h264-to-hevc-smaller-copy", "Save a smaller HEVC copy"),
+            ("export-srt-subtitles-iphone", "Export a separate SRT file"),
+            ("burn-captions-into-video-iphone", "Make captions part of the picture"),
+        ],
+    ),
+    (
+        "Audio and music",
+        [
+            ("audio-bitrate-file-size", "Estimate file size from audio bitrate"),
+            ("compress-audio-for-whatsapp", "Shrink audio for WhatsApp"),
+            ("aac-vs-mp3", "Choose AAC or MP3 for sharing"),
+            ("pitch-vs-tempo-music-practice", "Slow a song without changing pitch"),
+            ("wav-to-mp3-editing-copy", "Make an MP3 and keep the WAV master"),
+        ],
+    ),
+    (
+        "Printing and collages",
+        [
+            ("4x6-photo-pixels-300-dpi", "Check pixel dimensions for a 4 × 6 print"),
+            ("5x7-photo-crop-ratio", "Preview the crop for a 5 × 7 print"),
+            ("combine-photos-iphone", "Combine photos on iPhone"),
+            ("why-photo-collage-looks-blurry", "Find what makes a collage blurry"),
+            ("photo-collage-crop-faces", "Keep faces inside the collage frame"),
+        ],
+    ),
+    (
+        "Photos and selfies",
+        [
+            ("hdr-photos-to-sdr-iphone", "Share an SDR copy of an HDR photo"),
+            ("convert-raw-to-jpeg-iphone", "Convert RAW to JPEG"),
+            ("remove-photo-location-export", "Check location data before sharing"),
+            ("screen-fill-light-selfies", "Use the screen as a selfie light"),
+            ("selfie-glasses-screen-reflections", "Reduce screen glare on glasses"),
+        ],
+    ),
+    (
+        "Documents and focus",
+        [
+            ("pdf-pages-to-jpg-iphone", "Save PDF pages as JPEGs"),
+            ("draft-watermark-pdf-readable", "Keep text legible under a draft stamp"),
+            ("pdf-watermark-not-redaction", "Check what a watermark leaves visible"),
+            ("block-apps-study-session", "Block distractions for a study session"),
+            ("block-apps-at-bedtime-iphone", "Set an app limit for bedtime"),
+        ],
+    ),
+]
+
+
+def more_guides():
+    blocks = []
+    for topic, pages in MORE_GUIDES:
+        links = []
+        for slug, label in pages:
+            if not (ROOT / "guides" / slug / "index.html").is_file():
+                raise ValueError(f"Missing guide: {slug}")
+            links.append(f'<li><a href="/guides/{slug}/">{escape(label)}</a></li>')
+        blocks.append(
+            f"<details><summary>{escape(topic)}</summary><ul>{''.join(links)}</ul></details>"
+        )
+    return (
+        '<h3>More how-to guides</h3><div class="more-guides">'
+        + "".join(blocks)
+        + "</div>"
+    )
+
+
 def apply():
     articles = json.loads((ROOT / "scripts/seo-content.json").read_text())
     tasks = {p["taskGuide"]["app"]: p for p in articles if p.get("taskGuide")}
@@ -92,7 +179,9 @@ def apply():
     shelf = (
         '<section data-task-shelf=""><h2>Find a fix</h2><div>'
         + "".join(groups)
-        + "</div></section>"
+        + "</div>"
+        + more_guides()
+        + "</section>"
     )
     if "/assets/task-shelf.css" not in home:
         home = home.replace(
