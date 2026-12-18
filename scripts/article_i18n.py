@@ -34,6 +34,8 @@ def digest(value):
 
 
 def context(page):
+    if page.get('adapter') == 'videofix':
+        return {key:page[key] for key in ('slug', 'appId', 'reviewed', 'figure', 'links', 'guide', 'store')}
     return {**{key:page[key] for key in ('appId','reviewed','figure','primaryCta')},
             **({'photoExample':page['photoExample']} if page.get('photoExample') else {}),
             **{field:{row['id']:row['url'] for row in page[field]} for field in ('sources','related')}}
@@ -46,6 +48,24 @@ def documents(root=ROOT):
     pages = load(root/'scripts/seo-content.json')
     result = []
     for entry in load(directory/'config.json')['articles']:
+        if entry.get('adapter') == 'videofix':
+            # These existing tutorials have different templates and source fields.
+            guide = next(g for g in load(root/'scripts/tutorial-guides.json')
+                         if 'guides/'+g['slug'] == entry['slug'])
+            record = load(directory/entry['id']/'source.json')
+            source = record['strings']
+            if (guide['app'] != '6812821310' or guide.get('videofix_case') not in ('pc','batch')
+                    or record['id'] != guide['slug'] or entry['id'] != record['id']
+                    or entry['locales'] != ['ja']
+                    or any(not isinstance(v,str) or not v.strip() for v in source.values())):
+                raise ValueError('Invalid VideoFix tutorial source: '+entry['id'])
+            page = {'slug':entry['slug'], 'adapter':'videofix', 'appId':guide['app'],
+                    'reviewed':entry.get('translation_modified', entry['translation_date']),
+                    'figure':record['figure'], 'links':record['links'], 'guide':guide,
+                    'store':{k:v for k,v in load(root/'locales/store-snapshots.json')['videofix']['ja'].items()
+                             if k in ('trackName','trackViewUrl')}}
+            result.append((entry, page, source))
+            continue
         matches = [p for p in pages if p['slug'] == entry['slug']]
         if len(matches) != 1 or matches[0].get('i18n', {}).get('id') != entry['id']:
             raise ValueError('Article source/identity not found: '+entry['id'])
@@ -134,6 +154,9 @@ def render(entry, page, text, lang, root=ROOT):
     def ui(key): return t('ui.'+key)
     url = SITE+route(page,lang)
     alternates, languages = language_markup(entry,page,lang,text,config)
+    if entry.get('adapter') == 'videofix':
+        from videofix_guides import localized
+        return localized(entry, page, text, lang, url, alternates, languages, root)
     sections = ''.join('<h2>'+t('sections.'+row['id']+'.heading')+'</h2><p>'+t('sections.'+row['id']+'.body')+'</p>' for row in page['sections'])
     cards = ''.join('<div><h3>'+t('cards.'+row['id']+'.heading')+'</h3><p>'+t('cards.'+row['id']+'.body')+'</p></div>' for row in page['cards'])
     steps = ''.join('<li>'+t('steps.'+row['id']+'.text')+'</li>' for row in page['steps'])
@@ -159,13 +182,17 @@ def render(entry, page, text, lang, root=ROOT):
 <footer class="guide-footer"><span>© 2026 Space Sheep Studio</span><a href="/guides/">{ui('guides')}</a><a href="/privacy/">{ui('privacy')}</a><a href="/terms/">{ui('terms')}</a><a href="/support/">{ui('support')}</a></footer></div></body></html>\n'''
 
 
-def build(root=ROOT):
+def build(root=ROOT, only=None):
     from seo_metadata import normalize as normalize_seo_metadata
 
     articles = validate(root)  # All review gates run before any page writes.
     writes = {}
     config = load(root/'locales/config.json')
+    if only and set(only) - {entry['id'] for entry, _, _ in articles}:
+        raise ValueError('Unregistered article requested')
     for entry,page,source in articles:
+        if only and entry['id'] not in only:
+            continue
         for lang in entry['locales']:
             text = load(root/'locales/articles'/entry['id']/(lang+'.json'))
             localized_route = route(page,lang)
@@ -191,6 +218,8 @@ def build(root=ROOT):
     existing = {n.findtext('{'+NS+'}loc') for n in ET.fromstring(sitemap)}
     additions = []
     for entry,page,_ in articles:
+        if only and entry['id'] not in only:
+            continue
         for lang in entry['locales']:
             url = SITE+route(page,lang)
             if url not in existing:
@@ -217,8 +246,9 @@ def build(root=ROOT):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action',choices=['check','build'])
+    parser.add_argument('--only', nargs='+', help='Build only these article IDs plus shared discovery links')
     args = parser.parse_args()
     if args.action=='build':
-        build()
+        build(only=args.only)
     else:
         print('Validated article catalogs:',len(validate()))

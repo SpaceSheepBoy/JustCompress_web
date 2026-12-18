@@ -1,0 +1,20 @@
+.vf-localized { line-break: strict; overflow-wrap: anywhere; }
+.vf-localized .guide-heading h1 { font-size:clamp(28px,4.6vw,48px); line-height:1.35; letter-spacing:0; }
+.vf-localized .guide-article h2, .vf-localized .guide-article h3 { letter-spacing:0; line-height:1.45; }
+.vf-localized .guide-lede, .vf-localized .guide-article :is(p,li) { line-height:1.85; }
+.vf-localized .guide-store-badge { display:block; width:min(100%,240px); max-width:240px; padding:0; margin:24px 0; flex:0 1 240px; }
+.vf-localized .official-app-store-badge { display:block; width:100%; height:auto; max-width:240px; object-fit:contain; border-radius:0; }
+.vf-localized .vf-nav a { padding-block:10px; }
+.vf-localized .guide-cta { flex-wrap:wrap; }
+.vf-localized .guide-cta > div { flex:1 1 300px; }
+@media (max-width:730px) {
+  .vf-localized .guide-cta { display:block; }
+  .vf-localized .guide-article h2 { font-size:23px; }
+}
+.vf-localized :is(h1,h2,h3) { text-wrap:balance; }
+.vf-localized .i18n-selector { padding:0; margin:4px 0 16px; }
+@media (max-width:730px) {
+  .vf-localized .guide-heading h1 { font-size:clamp(23px,6.6vw,32px); }
+  .vf-localized .guide-heading { padding-block:14px; }
+  .vf-localized .vf-nav { gap:2px 15px; font-size:15px; }
+}

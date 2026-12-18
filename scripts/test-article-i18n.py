@@ -38,7 +38,17 @@ for entry,page,source in articles:
                 assert value in soup.get_text() or value in str(soup),(key,'missing target unit')
             assert not soup.select('img[src$="pdf-email-checks.svg"]'),'English diagram leaked'
             assert soup.select_one('.article-workflow[aria-label]')
-            badge=soup.select_one('.official-app-store-badge')
+            # The final official badge pass can replace the original image element.
+            badge=soup.select_one('a:is(.localized-store-badge,.guide-store-badge)[href^="https://apps.apple.com/"] > img')
+            assert badge and badge.get('alt')
+            if entry.get('adapter')=='videofix':
+                assert badge.parent['href']==page['links']['store']
+                video=soup.select_one('#vf-ja video[controls][playsinline][preload="none"]')
+                assert video['lang']==lang and 'autoplay' not in video.attrs
+                track=video.select_one('track[kind="captions"]')
+                assert track['srclang']==lang
+                for asset in [video['src'], video['poster'], track['src'], page['figure']]:
+                    assert (root/asset.lstrip('/')).is_file(), asset
             assert badge['src']==f'/assets/brand/app-store-badges/{lang}.svg'
             for link in soup.select('a[href^="/"]'):
                 url=link['href'].split('#')[0].split('?')[0]
@@ -53,7 +63,7 @@ with tempfile.TemporaryDirectory() as temp:
     for path in ['locales','assets']:
         shutil.copytree(root/path,sandbox/path)
     (sandbox/'scripts').mkdir()
-    for name in ['seo-content.json','app-portfolio.json']:
+    for name in ['seo-content.json','app-portfolio.json','tutorial-guides.json']:
         shutil.copy(root/'scripts'/name,sandbox/'scripts'/name)
     shutil.copy(root/'sitemap.xml',sandbox/'sitemap.xml')
     shutil.copytree(root/'guides',sandbox/'guides')

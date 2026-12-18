@@ -1,0 +1,30 @@
+#guide-topics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 0 24px;
+  margin-bottom: 48px;
+  scroll-margin-top: 20px;
+}
+#guide-topics a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  padding: 10px 0;
+  gap: 8px;
+  border-bottom: 1px solid #ded8e5;
+  font: 600 16px/1.35 system-ui, sans-serif;
+  text-decoration: none;
+}
+#guide-topics a::after { content: "↓"; color: #685b7b; }
+#guide-topics a:hover, .guide-topic a:hover { color: #6939a2; text-decoration: underline; }
+.guide-topic { border-top: 1px solid #ded8e5; margin: 40px 0; }
+.guide-topic h2 { scroll-margin-top: 24px; }
+.guide-topic ul { columns: 2 360px; column-gap: 48px; list-style: none; padding: 0; }
+.guide-topic li { break-inside: avoid; margin: 0; padding: 0; }
+.guide-topic a { display: block; min-height: 44px; padding: 10px 0; line-height: 1.45; }
+.guide-topic > a { display: inline-block; font-size: 15px; color: #685b7b; }
+@media (max-width: 520px) {
+  #guide-topics { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; align-items: stretch; }
+  #guide-topics a { font-size: 14px; }
+}

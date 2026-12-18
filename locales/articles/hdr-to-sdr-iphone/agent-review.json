@@ -1,0 +1,15 @@
+{
+  "reviewer_type": "agent",
+  "reviewed_at": "2026-12-18T09:52:53.198223+01:00",
+  "source_sha256": "23e3a38905f8d1f301c293242539bb432bae5da3868adaf434dfa9f36b0ea3ca",
+  "context_sha256": "e57363ecd50bb30bff0019caf3c24e1fc6e0e7180ee6059dbd0bdf10a596f099",
+  "catalogs": {
+    "ja": "5f70a19be61dde069677d235b6b68d920a1e6593ea63caa5c777ffef163eb789"
+  },
+  "review_notes": [
+    "Reviewed all 48 English and Japanese units against the tutorial, VideoFix 1.0.13 interface, Japanese store listing and local export samples.",
+    "Verified the HDR and SDR distinction, the per-file free limit and the conditional stop before batch conversion. Kept private video checks local.",
+    "Compared localized navigation, labels and official Japanese App Store badge with the existing site. Agent review only.",
+    "Reviewed the dedicated Japanese tracking link for app 6812821310. English campaigns stay unchanged."
+  ]
+}

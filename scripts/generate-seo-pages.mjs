@@ -1,5 +1,6 @@
 // Maintained legacy URLs. Rebuild complete articles without compacting their answers.
 import fs from 'node:fs';
+import {guideDirectory, updateGuideDates} from './guide-index.mjs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 const root = path.resolve(new URL('..', import.meta.url).pathname);
@@ -119,15 +120,6 @@ for (const page of pages) {
 }
 // Touch dates only for the articles actually revised, preserving their original URLs.
 const sitemapPath=path.join(root,'sitemap.xml');
-let sitemap=fs.readFileSync(sitemapPath,'utf8');
-for (const page of pages) {
-  const url=`${site}/${page.slug}/`;
-  sitemap=sitemap.replace(/<url>[\s\S]*?<\/url>/g, block=>{
-    if(!block.includes(`<loc>${url}</loc>`))return block;
-    return /<lastmod>/.test(block)?block.replace(/<lastmod>.*?<\/lastmod>/,`<lastmod>${page.reviewed}</lastmod>`):block.replace('</loc>',`</loc><lastmod>${page.reviewed}</lastmod>`);
-  });
-}
-fs.writeFileSync(sitemapPath,sitemap);
 const llmsPath=path.join(root,'llms.txt');
 if(fs.existsSync(llmsPath)){
   let lines=fs.readFileSync(llmsPath,'utf8').split('\n');
@@ -139,7 +131,9 @@ execFileSync('python3',[path.join(root,'scripts/article_i18n.py'),'build'],{stdi
 
 // Structured records own their discovery links, without inventing translations.
 const enrolled=pages.filter(p=>p.published);
-for(const [file, marker, items] of [['guides/index.html','structured-article-index',enrolled], ...enrolled.map(p=>[p.discoveryBacklink,'structured-article-backlink-'+p.i18n.id,[p]])]) {
+const directory = path.join(root, 'guides/index.html');
+fs.writeFileSync(directory, guideDirectory(fs.readFileSync(directory, 'utf8'), enrolled, esc));
+for(const [file, marker, items] of enrolled.map(p=>[p.discoveryBacklink,'structured-article-backlink-'+p.i18n.id,[p]])) {
  if(!file)continue;
  const filename=path.join(root,file); let html=fs.readFileSync(filename,'utf8');
  const pattern=new RegExp('<section data-'+marker+'(?:="")?>[\\s\\S]*?</section>','g');html=html.replace(pattern,'');
@@ -148,6 +142,6 @@ for(const [file, marker, items] of [['guides/index.html','structured-article-ind
 }
 let currentMap=fs.readFileSync(sitemapPath,'utf8');
 for(const p of enrolled){const url=site+'/'+p.slug+'/';if(!currentMap.includes('<loc>'+url+'</loc>'))currentMap=currentMap.replace('</urlset>','<url><loc>'+url+'</loc><lastmod>'+p.reviewed+'</lastmod></url>\n</urlset>');}
-fs.writeFileSync(sitemapPath,currentMap);
+fs.writeFileSync(sitemapPath, updateGuideDates(currentMap, site, pages));
 execFileSync('python3',[path.join(root,'scripts/seo_metadata.py'),...pages.map(page=>page.slug+'/index.html')],{stdio:'inherit'});
 execFileSync('python3',[path.join(root,'scripts/optimize-web-images.py')],{stdio:'inherit'});

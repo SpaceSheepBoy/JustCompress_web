@@ -1890,6 +1890,28 @@
       "locales": [],
       "translation_date": "2026-12-17",
       "publication_authorization": "Authorized daily English original for verified paying public App."
+    },
+    {
+      "id": "hdr-to-sdr-iphone",
+      "slug": "guides/hdr-to-sdr-iphone",
+      "adapter": "videofix",
+      "component": "article-hdr-to-sdr-iphone",
+      "locales": [
+        "ja"
+      ],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "User authorized these two Japanese VideoFix guides in addition to the daily editorial schedule."
+    },
+    {
+      "id": "batch-convert-hdr-videos-iphone",
+      "slug": "guides/batch-convert-hdr-videos-iphone",
+      "adapter": "videofix",
+      "component": "article-batch-convert-hdr-videos-iphone",
+      "locales": [
+        "ja"
+      ],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "User authorized these two Japanese VideoFix guides in addition to the daily editorial schedule."
     }
   ]
 }

@@ -137,6 +137,7 @@ def render(raw, guide):
         {player(topic, 'ja', ja_title)}
         <div><ol>{ja_steps}</ol>
          <p class="vf-note">動画は以前の画面です。手順はVideoFix 1.0.13に合わせています。最初の3回は無料です。一括変換でも、変換が完了した動画1本につき1回と数えます。4回目以降は購入が必要です。</p>
+         <p><a href="/guides/{guide['slug']}/ja/" hreflang="ja">日本語で全文を読む</a></p>
          <p><a href="/apps/videofix/ja/">VideoFixの日本語ページを見る</a></p>
         </div>
       </div>
@@ -155,6 +156,108 @@ def render(raw, guide):
             block = f'<section {marker}><h2>Related practical guides</h2><ul><li>{link}</li></ul></section>'
             soup.main.append(BeautifulSoup(block, 'html.parser'))
     return str(soup)
+
+
+def localized(entry, page, text, lang, url, alternates, languages, root):
+    """Render a reviewed tutorial with its native player and local App Store badge."""
+    from hashlib import sha256
+    from urllib.parse import urljoin
+
+    guide = page['guide']
+    topic = guide['videofix_case']
+    anchor = TOPICS[topic][0]
+    pc = topic == 'pc'
+    media = urljoin(url, f'/videos/videofix-{topic}-{lang}')
+    figure = urljoin(url, page['figure'])
+
+    def t(key):
+        return escape(text[key])
+
+    def link(key):
+        return f'<a href="{escape(page["links"][key])}">{t("links."+key)}</a>'
+
+    def paragraph(key):
+        return f'<p>{t(key)}</p>'
+
+    def ordered(keys):
+        return '<ol>'+''.join(f'<li>{t(key)}</li>' for key in keys)+'</ol>'
+
+    def stylesheet(name):
+        version = sha256((root/'assets'/name).read_bytes()).hexdigest()[:12]
+        return f'<link rel="stylesheet" href="/assets/{name}?v={version}">'
+
+    styles = ''.join(stylesheet(name) for name in (
+        'tutorial-guides.css','i18n.css','videofix-guides.css','videofix-ja.css'))
+    video = {'@type':'VideoObject', 'name':text['video.title'], 'inLanguage':lang,
+             'description':text['direct'], 'contentUrl':media+'.mp4',
+             'thumbnailUrl':media+'.jpg', 'uploadDate':guide['shorts_date'],
+             'duration':guide['shorts_durations'][lang]}
+    studio = {'@type':'Organization','name':'Space Sheep Studio'}
+    article = {'@type':'Article','headline':text['title'],'description':text['description'],
+               'inLanguage':lang,'datePublished':entry['translation_date'],'dateModified':page['reviewed'],
+               'mainEntityOfPage':url,'author':studio,'publisher':studio,'image':figure,'video':video}
+    trail = {'@type':'BreadcrumbList','itemListElement':[
+        {'@type':'ListItem','position':i,'name':label,'item':urljoin(url,path)}
+        for i,(label,path) in enumerate([('Just Compress','/'), (text['ui.guides'],'/guides/'),
+                                         (text['title'],url)],1)]}
+    faq_keys = ['faq.original.', 'faq.disc.' if pc else 'faq.size.']
+    answers = {'@type':'FAQPage','inLanguage':lang,'mainEntity':[
+        {'@type':'Question','name':text[key+'q'],'acceptedAnswer':{'@type':'Answer','text':text[key+'a']}}
+        for key in faq_keys]}
+    ld = ''.join('<script type="application/ld+json">'+json.dumps(
+        {'@context':'https://schema.org',**schema},ensure_ascii=False).replace('</','<\\/')+'</script>'
+        for schema in (article,trail,answers))
+    faq = ''.join(f'<details><summary>{t(k+"q")}</summary>{paragraph(k+"a")}</details>' for k in faq_keys)
+    image = f'''<figure class="vf-example">
+        <img src="{page['figure']}" width="1536" height="1024" decoding="async" alt="{t('figureAlt')}">
+        <figcaption>{t('figureCaption')}</figcaption></figure>'''
+    if pc:
+        check = f'''{ordered(['check.pause','check.player','check.system'])}
+            <p>{link('support')}</p>{image}
+            <h3>{t('details.transfer.heading')}</h3>{paragraph('details.transfer.body')}
+            <p>{link('checker')}</p>{paragraph('details.tags')}
+            <h3>{t('details.format.heading')}</h3>{paragraph('details.format.body')}
+            <p>{link('format')}</p>'''
+        samples = ''
+    else:
+        check = f'''<p>{link('checker')}</p><h3>{t('folders.title')}</h3>{paragraph('folders.body')}
+            {image}{ordered(['folders.original','folders.test','folders.destination'])}'''
+        samples = f'''<h3>{t('samples.title')}</h3>{paragraph('samples.body')}<p>{link('support')}</p>'''
+    steps = ordered(['steps.mode','steps.output','steps.convert','steps.verify'])
+    return f'''<!doctype html>
+<html lang="{lang}" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{t('title')} | Just Compress</title><meta name="description" content="{t('description')}">
+<link rel="canonical" href="{url}">{alternates}
+<meta property="og:title" content="{t('title')}"><meta property="og:description" content="{t('description')}">
+<meta property="og:type" content="article"><meta property="og:url" content="{url}">
+<meta property="og:image" content="{figure}"><meta property="og:image:alt" content="{t('figureAlt')}">
+<link rel="icon" href="/assets/icons/just-compress-icon.svg">{styles}{ld}
+<script defer src="/assets/i18n-ui.js"></script><script defer src="/assets/posthog-init.js?v=20261022-3"></script>
+</head><body class="guide-page vf-localized"><div class="guide-shell">
+<nav class="guide-nav" aria-label="{t('ui.navigation')}"><a class="guide-brand" href="/">Just Compress</a>
+<div><a href="/guides/">{t('ui.guides')}</a><a href="/apps/{lang}/">{t('ui.apps')}</a></div></nav>
+{languages}<main><header class="guide-heading">
+<p class="guide-eyebrow">{t('ui.tag')} · {t('ui.reviewed')} <time datetime="{page['reviewed']}">{page['reviewed']}</time></p>
+<h1>{t('title')}</h1><p class="guide-lede">{t('direct')}</p>
+<nav class="vf-nav" aria-label="{t('ui.jump')}"><a href="#{anchor}">{t('ui.check')}</a>
+<a href="#vf-ja">{t('ui.watch')}</a><a href="#faq">{t('ui.faq')}</a></nav></header>
+<article class="guide-article" data-weblate-article="{entry['id']}">
+<section id="{anchor}"><h2>{t('check.title')}</h2>{paragraph('check.body')}{check}</section>
+<section id="vf-ja"><h2 id="vf-steps">{t('video.title')}</h2>
+<div class="vf-watch article-workflow" role="group" aria-label="{t('video.title')}">
+{player(topic, lang, t('video.title'))}<div>{steps}<p class="vf-note">{t('ui.interface')}</p></div></div>
+<h3>{t('after.title')}</h3>{paragraph('after.body')}{samples}</section>
+<aside class="guide-cta guide-download"><div><strong>{escape(page['store']['trackName'])}</strong>
+{paragraph('ui.price')}</div>
+<a class="guide-store-badge" href="{escape(page['links']['store'])}">
+<img class="official-app-store-badge" src="/assets/brand/app-store-badges/{lang}.svg" width="240" height="88" alt="{t('ui.store')}"></a></aside>
+<section class="guide-faq" id="faq"><h2>{t('ui.faq')}</h2>{faq}</section>
+<section><h2>{t('ui.related')}</h2><ul><li>{link('next')}</li>
+<li><a href="/apps/videofix/{lang}/">{t('ui.app')}</a></li></ul></section>
+</article></main><footer class="guide-footer"><span>© 2026 Space Sheep Studio</span>
+<a href="/privacy/">{t('ui.privacy')}</a><a href="/terms/">{t('ui.terms')}</a>
+<a href="/support/">{t('ui.support')}</a></footer></div></body></html>
+'''
 
 
 def apply():
