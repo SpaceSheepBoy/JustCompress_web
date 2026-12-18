@@ -1,0 +1,254 @@
+[
+  {
+    "id": "6812821310",
+    "slug": "videofix",
+    "name": "VideoFix: HDR Video Converter",
+    "question": "Why does my iPhone video look washed out on a PC?",
+    "answer": "Open the same file in a second player on the same display. If the colors look right, keep the original. If the clip is HDR and your display needs SDR, use VideoFix to export one H.264 MP4 in Rec.709 SDR. Compare both files in the original player at the same time in the clip.",
+    "check": "Changing a MOV filename to MP4 leaves the colors unchanged. Check the first copy before converting more clips.",
+    "guide": "hdr-to-sdr-iphone",
+    "label": "Check desktop playback",
+    "platforms": {
+      "iPhone": "1.0.13",
+      "Mac": "1.0.5"
+    }
+  },
+  {
+    "id": "6816526877",
+    "slug": "photofix",
+    "name": "PhotoFix: HDR to Normal Photos",
+    "question": "How can I send an HDR photo that looks too bright on another screen?",
+    "answer": "Make one SDR copy with PhotoFix. For a recipient who cannot open HEIC, also choose JPEG. Compare the copy on the recipient’s display before converting the rest of the album.",
+    "check": "HEIC describes a file format. Check whether you need a format change, a brightness conversion, or both. Keep the original for future edits.",
+    "guide": "hdr-photos-to-sdr-iphone",
+    "label": "Check an SDR photo",
+    "platforms": {
+      "iPhone": "1.6"
+    }
+  },
+  {
+    "id": "6769563659",
+    "slug": "audio-compressor",
+    "name": "Audio Compressor MP3 Converter",
+    "question": "How do I send a long voice memo under a file size limit?",
+    "answer": "Keep the recording and compress a copy in Audio Compressor. For speech, try 64 kbps. Ten minutes at that rate is about 4.8 MB before file overhead. Play a quiet part and check the exported size before sending.",
+    "check": "If the result is still too large, split it at a pause. A second round of compression can make quiet speech harder to understand.",
+    "guide": "send-long-voice-memo-iphone",
+    "label": "Send a long voice memo",
+    "platforms": {
+      "iPhone": "1.2.4",
+      "Mac": "1.0.3"
+    }
+  },
+  {
+    "id": "6769761016",
+    "slug": "pdf-watermarker",
+    "name": "PDF Watermark & Stamp",
+    "question": "Can I put a purpose and a date on every page of a PDF?",
+    "answer": "In PDF Watermark & Stamp, enter the recipient, purpose and date as one short line. Choose a repeated diagonal mark or a centered stamp. Check the lightest and darkest pages before exporting a separate copy.",
+    "check": "A visible mark identifies the copy. Anyone who can open the file can still read it. Keep confidential details out of the mark.",
+    "guide": "add-fixed-date-watermark-pdf-iphone",
+    "label": "Add a fixed date to a PDF",
+    "platforms": {
+      "iPhone": "1.4.6"
+    }
+  },
+  {
+    "id": "6769762323",
+    "slug": "pdf-compressor",
+    "name": "PDF Compressor: Sign & Merge",
+    "question": "How can I get a scanned PDF under an upload limit?",
+    "answer": "Save the original. In PDF Compressor, make a smaller copy of the complete document. Check the actual byte limit on the upload form, then zoom in on small print and thin lines on the most detailed page.",
+    "check": "Image-heavy scans often shrink more than text documents. If important details disappear, try a higher quality setting before you submit.",
+    "guide": "compress-i864-pdf-ceac-iphone",
+    "label": "Check a compressed form",
+    "platforms": {
+      "iPhone": "1.3.3",
+      "Mac": "1.0.2"
+    }
+  },
+  {
+    "id": "6778131414",
+    "slug": "glowpop",
+    "name": "GlowPop: Selfie Glow Camera",
+    "question": "How can I light my face when a bright window is behind me?",
+    "answer": "Turn toward the window if you can. For a close selfie, open GlowPop and use the screen as a fill light. Start at low brightness and move the phone closer until the shadows under your eyes soften.",
+    "check": "If you wear glasses, tilt the phone slightly and check the reflection in the preview. Screen light works best at close range.",
+    "guide": "dark-selfie-window-behind-you",
+    "label": "Balance a backlit selfie",
+    "platforms": {
+      "iPhone": "1.0.6"
+    }
+  },
+  {
+    "id": "6758529772",
+    "slug": "dying-soon",
+    "name": "Dying Soon: Screen Time Limit",
+    "question": "How do I block distracting apps for a single study session?",
+    "answer": "Choose the apps in Dying Soon using the Screen Time picker. Start a 30-minute session. Leave your study tools outside the selection and test that you can open them before you settle in.",
+    "check": "For a short break, choose a temporary unlock. Use a recurring schedule only when you want the same block again.",
+    "guide": "block-apps-study-session",
+    "label": "Set up a study session",
+    "platforms": {
+      "iPhone": "2.3.4"
+    }
+  },
+  {
+    "id": "6769563339",
+    "slug": "vidkit",
+    "name": "Phone Cleaner: Photo & Video",
+    "question": "How do I choose which duplicate iPhone video to keep?",
+    "answer": "Open Storage Clean in Phone Cleaner and review the duplicate videos. Play the start and end of both clips. Check whether one contains a trim, extra sound or the only high-quality original. Select only the copy you no longer need.",
+    "check": "Two similar thumbnails can hide different edits. Keep both when you are unsure. Compress a separate copy if size is the only issue.",
+    "guide": "review-duplicate-videos",
+    "label": "Review duplicate videos",
+    "platforms": {
+      "iPhone": "1.3.3"
+    }
+  },
+  {
+    "id": "6770354079",
+    "slug": "just-captions",
+    "name": "Subtitle Maker: Just Captions",
+    "question": "How do I keep subtitles visible when someone plays my video on mute?",
+    "answer": "Generate captions from speech in Just Captions. Correct names and numbers, then preview the smallest text against the brightest scene. Export a captioned copy and open it with the sound off in another player.",
+    "check": "Keep an uncaptioned original if you might need a different language or layout later.",
+    "guide": "burn-captions-into-video-iphone",
+    "label": "Check captions in a saved video",
+    "platforms": {
+      "iPhone": "2.9",
+      "Mac": "1.0"
+    }
+  },
+  {
+    "id": "6810266264",
+    "slug": "collage-maker",
+    "name": "Combine Photos: Stitch & Grid",
+    "question": "How do I put several receipt screenshots into one upload?",
+    "answer": "Select the screenshots in reading order in Combine Photos. Use a vertical layout for long receipts, or a grid for similar short images. Export a JPEG or PNG and zoom in on the total and date.",
+    "check": "If the form requires a PDF, check the accepted formats before combining. An image file may not qualify.",
+    "guide": "combine-receipt-screenshots-one-upload-iphone",
+    "label": "Prepare a single receipt image",
+    "platforms": {
+      "iPhone": "1.8.1",
+      "Mac": "1.3"
+    }
+  },
+  {
+    "id": "6811067941",
+    "slug": "sober-wins",
+    "name": "Sober Wins: Sobriety Tracker",
+    "question": "Can I correct a missed day in my alcohol-free calendar?",
+    "answer": "Open the earlier date in Sober Wins and enter what happened that day. Review the surrounding dates to check the streak. Keep the earlier entries when starting a new streak.",
+    "check": "Money saved is an estimate based on your usual daily spending. You can compare the estimate with your own records.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.3.1"
+    }
+  },
+  {
+    "id": "6820696330",
+    "slug": "camrecorder",
+    "name": "CamRecorder: Camera Recorder",
+    "question": "How do I record one Mac window and my camera together?",
+    "answer": "Choose Window + Camera in CamRecorder. Select the app window and put the camera in a corner that leaves the controls visible. Record a short sample with your microphone and any computer sound you need.",
+    "check": "Play the sample and compare the two audio levels. Use Full Screen + Camera only if viewers need to see you switch windows.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "Mac": "1.0"
+    }
+  },
+  {
+    "id": "6779689980",
+    "slug": "retrophone",
+    "name": "Y2K Cam: CCD Digital Camera",
+    "question": "How can I get a compact digital camera look on an iPhone?",
+    "answer": "Frame the same subject in Y2K Cam with HoneyShot 7 and DuskCam 5. Take a short test shot with each. Compare the color, grain and timestamp on the saved images before recording the whole scene.",
+    "check": "The look is applied when you capture the shot. Use the regular Camera app as well if you need a clean original.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.5"
+    }
+  },
+  {
+    "id": "6823122882",
+    "slug": "livephoto",
+    "name": "Live Photo to Video: 4K",
+    "question": "Why did the sound disappear when I shared a Live Photo?",
+    "answer": "Play the original Live Photo with sound on. If it has audio, select the motion you want in Live Photo to Video and keep the sound enabled. Export a video and listen to the saved copy before sharing.",
+    "check": "A GIF cannot carry audio. If the original is silent, exporting it as a video cannot recreate the sound.",
+    "guide": "live-photo-to-video-keep-sound-iphone",
+    "label": "Keep the sound from a Live Photo",
+    "platforms": {
+      "iPhone": "1.0.0"
+    }
+  },
+  {
+    "id": "6839203184",
+    "slug": "cutout",
+    "name": "White Background Photo Cutout",
+    "question": "How do I fit a tall product into a square photo without cropping it?",
+    "answer": "Remove the background in White Background Photo Cutout. Leave space around the subject on a white square canvas. Inspect the top and bottom edges and check the smallest thumbnail you plan to use.",
+    "check": "For a reusable cutout, keep a transparent PNG as well. A white background is part of the finished image.",
+    "guide": "square-ebay-listing-photos-without-cropping-iphone",
+    "label": "Check a square product thumbnail",
+    "platforms": {
+      "iPhone": "1.0.2"
+    }
+  },
+  {
+    "id": "6840921653",
+    "slug": "audio-sync",
+    "name": "Audio Sync for Video",
+    "question": "Can I replace camera audio with a separate microphone recording?",
+    "answer": "Choose the video and the recording from the same take in Audio Sync for Video. For waveform matching, use camera sound that captured the same speech. Preview a sharp word or a clap near the start and end, then save a new video.",
+    "check": "A constant delay and a growing drift need different checks. If the end loses sync, check the timing before exporting a long take.",
+    "guide": "iphone-video-audio-drifts-out-of-sync",
+    "label": "Check an audio timing problem",
+    "platforms": {
+      "iPhone": "1.1"
+    }
+  },
+  {
+    "id": "6822865782",
+    "slug": "dpi",
+    "name": "DPI: Photo Print Prep",
+    "question": "How many pixels do I need for a 4 × 6 print at 300 DPI?",
+    "answer": "A 4 × 6 inch print at 300 DPI needs 1200 × 1800 pixels after cropping. Check the crop and actual export dimensions in DPI: Photo Print Prep.",
+    "check": "Changing the DPI tag alone cannot add missing detail.",
+    "guide": "4x6-photo-pixels-300-dpi",
+    "label": "Check a 4 × 6 crop",
+    "platforms": {
+      "iPhone": "1.0.1"
+    }
+  },
+  {
+    "id": "6820699302",
+    "slug": "hop-town",
+    "name": "Hop Town: Beer & Tile Match",
+    "question": "Which tile game lets me build a virtual beer collection?",
+    "answer": "Match tiles in Hop Town to earn coins and collect virtual beers from five illustrated towns. Arrange your collection in fridges and a freezer.",
+    "check": "The items are virtual collectibles. No alcohol is sold or delivered.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "0.1.3"
+    }
+  },
+  {
+    "id": "6848288571",
+    "slug": "rowlilt",
+    "name": "Knitting Calculator: RowLilt",
+    "question": "How do I space eight increases across 72 stitches?",
+    "answer": "Enter 72 as the starting count and 80 as the target in RowLilt. Choose flat knitting or knitting in the round and set aside any edge stitches before calculating.",
+    "check": "The selected increase method and reserved edges affect placement. Check the final stitch count against your pattern.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.0"
+    }
+  }
+]

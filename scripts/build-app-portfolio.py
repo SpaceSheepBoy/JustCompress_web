@@ -159,6 +159,10 @@ subprocess.run([sys.executable,str(ROOT/'scripts/refresh-public-pages.py'),'--on
 # after the 2026-10-24 rebuild, so keep reattaching it here.
 subprocess.run([sys.executable,str(ROOT/'scripts/install-posthog.py'),'--only',*finalize,'apps/index.html'],check=True)
 
+from verified_product_pages import build as build_verified_products
+from product_answers import apply as apply_answers
+build_verified_products()
+apply_answers()
 from seo_metadata import apply as apply_seo_metadata
 apply_seo_metadata([*(ROOT/'apps').rglob('index.html'), ROOT/'legal/index.html'])
 subprocess.run([sys.executable, str(ROOT/'scripts/optimize-web-images.py')], check=True)

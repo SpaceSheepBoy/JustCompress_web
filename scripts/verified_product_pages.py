@@ -1,0 +1,171 @@
+"""Build three English product and help pages from the US listings verified on 2026-12-18."""
+from html import escape as esc
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = "https://justcompress.online"
+STUDIO = "Space Sheep Studio"
+BADGE = "/assets/brand/app-store-badges/en.svg"
+
+# These are original US App Store screenshots. The number in each filename is
+# its position on the store. A page may show a different screen first.
+PRODUCTS = {
+    "dpi": {
+        "id": "6822865782", "name": "DPI: Photo Print Prep", "version": "1.0.1",
+        "category": "MultimediaApplication", "os": "iOS 17.0", "policy": "/apps/dpi/",
+        "store": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782",
+        "dimensions": (1290, 2796),
+        "question": "How many pixels do I need for a 4 × 6 print at 300 DPI?",
+        "answer": "For a borderless 4 × 6 print, keep 1200 × 1800 pixels after cropping. Multiply each side in inches by 300. Changing the DPI tag alone leaves the pixel count unchanged.",
+        "description": "Check the crop and pixel count for a 4 × 6 print at 300 DPI. Prepare a proof, export a copy and verify the saved file on your iPhone.",
+        "access": "Single-photo DPI changes are free. The first three successful advanced exports are free.",
+        "task": "Check the crop before you print",
+        "steps": [
+            ("Set the paper size", "Open a photo and choose Fit to print size. Select 300 DPI, switch to inches and enter 4 × 6. Choose Crop to fill for a borderless print."),
+            ("Check what will be cut off", "Review the crop before you confirm it. If the photo loses an important edge, add borders or choose a different paper size. A larger pixel count from resampling cannot recover fine detail."),
+            ("Verify the saved copy", "Export the file and open its verification report. For this borderless example, look for 1200 × 1800 pixels and 300 DPI on both axes. The two pixel dimensions swap for a landscape photo."),
+        ],
+        "shots": [
+            (1, "Print requirements with 300 DPI selected and controls for paper size and borders"),
+            (2, "Test print preview with the detail area selected", "Make a test print", "Print the 4 × 6 PDF at 100% scale. Measure the 100 mm ruler to check whether the printer scaled the page."),
+            (3, "Export verification screen showing a size warning for a JPEG", "Read the export report", "A warning identifies a file whose actual size or DPI differs from your request. Check that file before you send the set."),
+        ],
+        "faq": [
+            ("Can I change 72 DPI to 300 without resizing?", "Yes. Choose Change DPI only. Keep the original format, color and location settings to preserve the image data. If the photo has too few pixels, changing the tag will not make the print sharper."),
+            ("Which files can I use?", "DPI processes JPEG, PNG and HEIC on your device. Resizing, format or color conversion and location removal save a new image. A re-saved file loses the original HDR gain map."),
+            ("What counts as an advanced export?", "Fitting a print size, exporting a batch, converting color or JPEG format and removing location data use advanced features. After three successful advanced exports, Pro is available by monthly or yearly subscription or a lifetime purchase. Single-photo DPI changes stay free."),
+        ],
+    },
+    "hop-town": {
+        "id": "6820699302", "name": "Hop Town: Beer & Tile Match", "version": "0.1.3",
+        "category": "GameApplication", "os": "iOS 17.0", "policy": "/beer-fridge/",
+        "store": "https://apps.apple.com/us/app/hop-town-beer-tile-match/id6820699302",
+        "dimensions": (1290, 2796),
+        "question": "How do I collect my first beer in Hop Town?",
+        "answer": "Match three identical food tiles to earn coins. Spend the coins on a virtual beer in a town shop, then place it in your fridge. You can earn enough coins through play.",
+        "description": "Learn how to match food tiles, earn coins and put your first virtual beer in the fridge. Check what resets between runs and how Hop Town saves progress.",
+        "access": "Free to play. Coin packs and rewarded ads are optional. All beers in the game are virtual.",
+        "task": "From the first match to the fridge",
+        "steps": [
+            ("Match the food tiles", "Choose three matching tiles to clear a set. Finish stages to earn coins. Each run has 18 stages and starts at stage one."),
+            ("Pick a collectible", "Open a town shop and check the coin price below each beer. Choose one within your balance. If the item you want is unavailable, you can wait for the shop to restock."),
+            ("Arrange your fridge", "Open the fridge and place your new collectible in an empty slot. Different cabinets hold 3, 6 or 9 items. The rest stay in your collection."),
+        ],
+        "shots": [
+            (3, "Stage one with a grid of identical food tiles to match for coins"),
+            (1, "A town shop displaying bottles and their in-game coin prices", "Check the coin price", "The shop shows your balance and the cost of each item. There are 313 virtual beers across five towns."),
+            (2, "A red fridge with three collectibles and a shelf of extra beers below", "Save a fridge snapshot", "Open Snapshot to choose a format. Save the image to Photos or choose a destination with Share."),
+        ],
+        "faq": [
+            ("Why am I back at stage one?", "The stage number belongs to the current run. When a new run starts, you begin at stage one. Your collection and coin balance are saved on this device."),
+            ("How do I open another town?", "Collect map pieces or reach a collection milestone. Map pieces can appear from stage three. Opening a town does not include the beers in its shops."),
+            ("What happens if I change phones?", "Hop Town keeps progress locally without a game account. Keep the original device and app until you have checked your progress on the new phone. Previously delivered coin packs cannot be restored a second time."),
+        ],
+    },
+    "rowlilt": {
+        "id": "6848288571", "name": "Knitting Calculator: RowLilt", "version": "1.0",
+        "category": "LifestyleApplication", "os": "iOS 18.0", "policy": "/apps/rowlilt/",
+        "store": "https://apps.apple.com/us/app/knitting-calculator-rowlilt/id6848288571",
+        "dimensions": (1320, 2868),
+        "question": "How do I increase 8 stitches evenly across 72?",
+        "answer": "Enter 72 as the starting count and 80 as the target. For the example shown, choose In the round and M1L. The first instruction is K5, M1L. Knit five stitches, then make one left.",
+        "description": "Work a row from 72 to 80 stitches with RowLilt. Check the first increase, follow the stitch count and see how a sleeve plan handles paired decreases.",
+        "access": "Single rows and sleeve previews are free. One purchase unlocks additional project and tracking features.",
+        "task": "Read the row one step at a time",
+        "steps": [
+            ("Set the two stitch counts", "Choose One row and open Change counts. Enter 72 in Start and 80 in Target. Choose the technique your pattern calls for. For flat knitting, use Each edge to leave border stitches unchanged."),
+            ("Check the first increase", "With In the round and M1L selected, tap Use these counts. M1L makes a new stitch from the strand between stitches. It uses none of the original 72 stitches."),
+            ("Follow the row", "Tap Start knitting. Work the instruction on screen, then tap Next. If you advance too far, tap Undo. Check that you have 80 stitches when the row ends."),
+        ],
+        "shots": [
+            (1, "RowLilt showing 72 starting stitches, 80 target stitches and eight M1L increases in the round"),
+            (2, "Step three with K9, M1L and stitch totals changing from 74 to 75", "Check the running count", "Before and After show the total on your needles. Stitches left counts only the original stitches you still need to work."),
+            (3, "Sleeve example with a pair of decreases on round three of 64", "Check a sleeve plan", "Going from 80 to 48 stitches takes 16 pairs of decreases. On rounds marked Work even, follow the pattern without changing the count."),
+        ],
+        "faq": [
+            ("Will my first increase always come after five stitches?", "No. That placement belongs to the example shown. Your counts, technique and edge settings determine the instructions for your row."),
+            ("Which features require a purchase?", "One purchase unlocks tracking for your own sleeves, multiple saved projects and printable PDF instructions. Single rows and sleeve previews remain free. There is no subscription."),
+            ("Where is my progress saved?", "RowLilt saves the plan and your place on this device. No account is required. Keep your pattern handy for the rows between shaping points."),
+        ],
+    },
+}
+
+
+def page(slug, product):
+    route = f"/apps/{slug}/"
+    url = SITE + route
+    p = product
+    app_id = p["id"]
+    name = esc(p["name"])
+    title = name + " | Space Sheep Studio"
+    description = esc(p["description"])
+    width, height = p["dimensions"]
+    def image(n):
+        return f"/assets/apps/{app_id}-{n}.jpg"
+    hero, *screens = p["shots"]
+    def screenshot(shot):
+        n, alt = shot[:2]
+        loading = 'fetchpriority="high"' if shot is hero else 'loading="lazy"'
+        return f'<a class="screen" href="{image(n)}"><img src="{image(n)}" alt="{esc(alt)}" width="{width}" height="{height}" {loading}></a>'
+    schema = {
+        "@context": "https://schema.org", "@type": "SoftwareApplication", "@id": url + "#app",
+        "name": p["name"], "description": p["description"], "url": url,
+        "operatingSystem": p["os"] + " or later", "applicationCategory": p["category"],
+        "softwareVersion": p["version"], "identifier": app_id, "downloadUrl": p["store"],
+        "image": SITE + image(0), "screenshot": [SITE + image(shot[0]) for shot in p["shots"]],
+        "publisher": {"@type": "Organization", "name": STUDIO},
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD",
+                   "url": p["store"], "description": p["access"]},
+    }
+    ld = json.dumps(schema, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    steps = "".join(f'<li><h3>{esc(title)}</h3><p>{esc(text)}</p></li>' for title, text in p["steps"])
+    figures = "".join(f'<figure>{screenshot(s)}<figcaption><h3>{esc(s[2])}</h3><p>{esc(s[3])}</p></figcaption></figure>' for s in screens)
+    help_items = "".join(f'<div><h3>{esc(q)}</h3><p>{esc(a)}</p></div>' for q, a in p["faq"])
+    links = ""
+    if slug == "dpi":
+        links = ('<section data-structured-article-backlink-4x6-photo-pixels-300-dpi><h2>Related practical guides</h2><ul>'
+                 '<li><a href="/guides/4x6-photo-pixels-300-dpi/">4 × 6 Photo at 300 DPI: Start with 1200 × 1800 Pixels</a></li></ul></section>')
+    analytics = '' if slug == 'rowlilt' else '<script defer src="/assets/posthog-init.js?v=20261022-3"></script>'
+    return f"""<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{description}">
+<link rel="canonical" href="{url}"><link rel="icon" href="{image(0)}">
+<meta property="og:type" content="website"><meta property="og:url" content="{url}">
+<meta property="og:title" content="{title}"><meta property="og:description" content="{description}">
+<meta property="og:image" content="{SITE + image(hero[0])}">
+<meta name="twitter:card" content="summary"><meta name="twitter:title" content="{title}">
+<meta name="twitter:description" content="{description}"><meta name="twitter:image" content="{SITE + image(hero[0])}">
+<link rel="stylesheet" href="/assets/product-help.css">
+<script type="application/ld+json">{ld}</script>{analytics}
+</head><body class="{slug}">
+<nav aria-label="Main"><a class="brand" href="/">Just Compress</a><a href="/apps/">All apps</a><a href="{p['policy']}support/">Support</a></nav>
+<main>
+<header>
+<div class="copy">
+<div class="identity"><img width="58" height="58" alt="" src="{image(0)}"><div><h1>{name}</h1>
+<p>Version {esc(p['version'])} · {esc(p['os'])} or later</p></div></div>
+<h2>{esc(p['question'])}</h2><p class="answer">{esc(p['answer'])}</p>
+<a class="store" href="{esc(p['store'])}"><img width="150" height="50" alt="Download on the App Store" src="{BADGE}"></a>
+<p class="access">{esc(p['access'])}</p>
+</div>{screenshot(hero)}
+</header>
+<section class="method"><h2>{esc(p['task'])}</h2><ol>{steps}</ol></section>
+<section class="examples" aria-label="App examples">{figures}</section>
+<section class="help"><h2>Common questions</h2>{help_items}</section>
+{links}</main>
+<footer><span>© 2026 Space Sheep Studio</span><a href="{p['policy']}support/">Support</a><a href="{p['policy']}privacy/">Privacy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a></footer>
+</body></html>
+"""
+
+
+def build():
+    for slug, product in PRODUCTS.items():
+        dest = ROOT / "apps" / slug / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(page(slug, product), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build()

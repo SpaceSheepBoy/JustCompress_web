@@ -1,0 +1,152 @@
+{
+  "dpi": {
+    "store": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782",
+    "benefit": "Check a crop and verify the saved print resolution",
+    "images": [
+      {
+        "id": "6822865782",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/ea/3f/d3ea3ffe-8ce6-1087-f3c7-0275761dbcf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/ea/3f/d3ea3ffe-8ce6-1087-f3c7-0275761dbcf5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6822865782-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 25935,
+        "sha256": "d807888707c63fb588edb412d25c3141c23d5fb33f7cdb2e3c3997c3094446a8"
+      },
+      {
+        "id": "6822865782",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/55/d4/3c55d45d-518d-5e85-b379-5a5c4cb3ff83/01-requirements.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/55/d4/3c55d45d-518d-5e85-b379-5a5c4cb3ff83/01-requirements.png/320x480bb.jpg",
+        "url": "/assets/apps/6822865782-1.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 306263,
+        "sha256": "f1a46de3f31b4d4512295b567aa41310cc7a86c714f44b89eeb592b27ac2f19c"
+      },
+      {
+        "id": "6822865782",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f8/69/62f86958-873b-56dc-a6e2-391d7931eb45/02-proof.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/f8/69/62f86958-873b-56dc-a6e2-391d7931eb45/02-proof.png/320x480bb.jpg",
+        "url": "/assets/apps/6822865782-2.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 260964,
+        "sha256": "761900f49c15e8eb4cd4fc1b0c458ee73bf73a40da693e3faa1334693f5d0005"
+      },
+      {
+        "id": "6822865782",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/51/a9/6851a94b-785a-e6fc-c1fb-b9519cf4f2f1/03-results.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/68/51/a9/6851a94b-785a-e6fc-c1fb-b9519cf4f2f1/03-results.png/320x480bb.jpg",
+        "url": "/assets/apps/6822865782-3.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 316852,
+        "sha256": "0d720b6a52b94c6e50fdb573430acca31b4d6fd2fb4894ce1685550931d9e2fd"
+      }
+    ]
+  },
+  "hop-town": {
+    "store": "https://apps.apple.com/us/app/hop-town-beer-tile-match/id6820699302",
+    "benefit": "Match tiles and organize a virtual collection",
+    "images": [
+      {
+        "id": "6820699302",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/f4/13/38f4136d-2cce-4e5b-9108-d765dd06be18/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/f4/13/38f4136d-2cce-4e5b-9108-d765dd06be18/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6820699302-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 115874,
+        "sha256": "1e7c60861fcc0ea45b8670ad3b7ffb661bef4c569e860de55c5a990e5ab35558"
+      },
+      {
+        "id": "6820699302",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/06/d6/8e06d603-8469-dc62-6f0f-6b04aca213ba/hop-town-six-v3-01-en.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8e/06/d6/8e06d603-8469-dc62-6f0f-6b04aca213ba/hop-town-six-v3-01-en.png/320x480bb.jpg",
+        "url": "/assets/apps/6820699302-1.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 540035,
+        "sha256": "88e39c82fddaba2ca289af194a598ea0c8dbf67d5d2e8b7f5a18081d310ec0aa"
+      },
+      {
+        "id": "6820699302",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/bb/f7/30bbf744-6018-1060-7ea6-9bd8d7652e2e/hop-town-six-v3-02-en.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/bb/f7/30bbf744-6018-1060-7ea6-9bd8d7652e2e/hop-town-six-v3-02-en.png/320x480bb.jpg",
+        "url": "/assets/apps/6820699302-2.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 494253,
+        "sha256": "6c53f7bca734048cd64f133fb70309ef51d8c2829697c2159964e15ae0c8f682"
+      },
+      {
+        "id": "6820699302",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/9a/03/d09a033e-1633-b7ef-d912-b5314b2cd075/hop-town-six-v3-03-en.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/9a/03/d09a033e-1633-b7ef-d912-b5314b2cd075/hop-town-six-v3-03-en.png/320x480bb.jpg",
+        "url": "/assets/apps/6820699302-3.jpg",
+        "width": 1290,
+        "height": 2796,
+        "bytes": 364999,
+        "sha256": "75579b346a0bf0630cb4faf55989d4e77b02c3f5940a29470aef1653d6a8b9b8"
+      }
+    ]
+  },
+  "rowlilt": {
+    "store": "https://apps.apple.com/us/app/knitting-calculator-rowlilt/id6848288571",
+    "benefit": "Space increases and decreases across a knitted row",
+    "images": [
+      {
+        "id": "6848288571",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/34/99/fe349918-be24-7481-97e8-91485d875050/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/34/99/fe349918-be24-7481-97e8-91485d875050/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6848288571-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 30754,
+        "sha256": "6a7bdfdf5051c4c3cde7df93996882867ce2f1516d93941eccd05fd83460dc63"
+      },
+      {
+        "id": "6848288571",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/e3/77/69e37769-ac27-6ea2-da24-c1b9797f9f75/01-Board.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/e3/77/69e37769-ac27-6ea2-da24-c1b9797f9f75/01-Board.png/320x480bb.jpg",
+        "url": "/assets/apps/6848288571-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 390916,
+        "sha256": "9b25d4b6a3dc81afc646b3179dad8c16782249747babcdeca3206dc03ddf5288"
+      },
+      {
+        "id": "6848288571",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/6c/6e/626c6ecb-a8a5-61ee-e8a0-c4dd6b498b48/02-Focus.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/62/6c/6e/626c6ecb-a8a5-61ee-e8a0-c4dd6b498b48/02-Focus.png/320x480bb.jpg",
+        "url": "/assets/apps/6848288571-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 351506,
+        "sha256": "4de607aa963b900314db1863c8e93260f5a7862feb4e05d857c74266903d3a9d"
+      },
+      {
+        "id": "6848288571",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/57/46/c05746d7-7d61-9607-10ec-4a11095f0e31/03-Reprint.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/57/46/c05746d7-7d61-9607-10ec-4a11095f0e31/03-Reprint.png/320x480bb.jpg",
+        "url": "/assets/apps/6848288571-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 510125,
+        "sha256": "20b7decd442c4e98ef2d771c4c184fa96f5e194f6a7302f304504e78478b137d"
+      }
+    ]
+  }
+}
