@@ -98,6 +98,8 @@ def apply():
     lead='# Just Compress\n\n> Just Compress offers browser tools for working with PDFs, photos, video and audio. Space Sheep Studio also publishes apps for iPhone and Mac. App features and purchase options vary by platform.\n\n'
     raw=lead+raw[raw.index('## iPhone video playback and color'):]
     raw=raw[:raw.index('## Apps\n')]+'## Apps\n\n'+'\n'.join(listings)+'\n\n## Video playback in Japanese\n\n- [iPhoneの動画がパソコンで白っぽい](https://justcompress.online/guides/hdr-to-sdr-iphone/ja/)\n- [撮影済みのHDR動画をまとめてSDRに変換](https://justcompress.online/guides/batch-convert-hdr-videos-iphone/ja/)\n\n'+raw[raw.index('## Legal, privacy, and support'):]
+    from field_guides import apply as publish_guides
+    publish_guides()
     file.write_text(re.sub(r'^- .*? legal page\].*?$\n?', '',raw,flags=re.M))
 if __name__=='__main__':
     apply()

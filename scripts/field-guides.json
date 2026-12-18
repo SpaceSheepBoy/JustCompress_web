@@ -1,0 +1,218 @@
+[
+  {
+    "slug": "videofix",
+    "question": "Why does my iPhone still save MOV files after I choose Most Compatible?",
+    "answer": "Most Compatible selects H.264 for new video recordings. An MOV file can contain H.264. If the upload form specifically requires MP4, make a separate MP4 copy.",
+    "steps": [
+      "Read the upload rules. Check whether they specify MP4, H.264 or both.",
+      "Choose Repair video color and select the original clip. Check that the output says MP4 and H.264.",
+      "Tap Convert. Save the copy separately and try it in the upload form."
+    ],
+    "check": "Check that the saved file ends in .mp4 and that its video codec is H.264. Play it once with sound.",
+    "limit": "Changing the filename does not convert the file. This export re-encodes the video and maps HDR to SDR, so keep the original."
+  },
+  {
+    "slug": "photofix",
+    "question": "How can I open my existing iPhone HEIC photos on a Windows PC that only accepts JPEG?",
+    "answer": "If you still have the photos on your iPhone, make JPEG copies of the ones you want to use. Changing camera settings only affects future shots.",
+    "steps": [
+      "Pick one HEIC photo with fine detail, such as a group portrait. Keep the original.",
+      "Choose HEIC to JPEG on your iPhone and transfer the saved copy to the PC.",
+      "Open the JPEG in the Windows app you plan to use. If it works, convert the remaining photos in small batches."
+    ],
+    "check": "Compare a face at full size and count the JPEG files in each batch before moving on.",
+    "limit": "JPEG uses compression. Each successful photo conversion counts separately toward the three free conversions."
+  },
+  {
+    "slug": "audio-compressor",
+    "question": "How do I upload an iPhone voice memo to a form that only accepts MP3?",
+    "answer": "Export a new MP3 from the recording. A smaller M4A still has the wrong format. Renaming the file leaves the audio encoding unchanged.",
+    "steps": [
+      "In Voice Memos, share the recording and choose Save to Files.",
+      "Open the saved M4A in the audio converter and select MP3 as the output format.",
+      "Save the MP3 with a distinct name, such as interview-final.mp3. Choose that copy in the form."
+    ],
+    "check": "In Files, open Get Info for the new copy. Check its format and size, then play the opening words.",
+    "limit": "Converting to MP3 can lose detail. Keep the original M4A for future edits."
+  },
+  {
+    "slug": "pdf-watermarker",
+    "question": "How do I put a different name on each copy of the same PDF?",
+    "answer": "Start each copy from the original PDF. Make a separate export for each recipient so the previous name never appears underneath the next one.",
+    "steps": [
+      "Choose the unmarked PDF in Files. Enter a short label such as Review copy for Alex.",
+      "Preview the repeated mark on a page with small text. Adjust the opacity, then save the copy as review-alex.pdf.",
+      "Open the original again. Replace the label with Review copy for Sam and save it as review-sam.pdf."
+    ],
+    "check": "Open both exports. Match each filename to the name shown on the first and last pages before attaching it.",
+    "limit": "This is a manual workflow for a few copies. A visible name cannot restrict who opens the file."
+  },
+  {
+    "slug": "pdf-compressor",
+    "question": "How can I merge several iPhone scans without mixing up the page order?",
+    "answer": "Number the scan files before merging. For example, name three batches 01-cover.pdf, 02-chapters.pdf and 03-index.pdf. Check the order in the merge preview before you export.",
+    "steps": [
+      "In Files, open each batch and note its first page, last page and page count.",
+      "Choose Merge PDFs. Add the numbered files and arrange them in reading order.",
+      "Export one PDF. Check the pages on both sides of each join before making a smaller copy."
+    ],
+    "check": "For batches of 8, 12 and 5 pages, expect 25 pages. Check pages 8 and 9, then 20 and 21.",
+    "limit": "Merging alone does not guarantee a smaller file. Further compression can affect selectable text and links."
+  },
+  {
+    "slug": "glowpop",
+    "question": "How can I compare two foundation shades with my iPhone mirror?",
+    "answer": "Try two small swatches side by side along your jaw. Use the same light for both so you can see which shade blends more evenly into your neck.",
+    "steps": [
+      "Apply one small swatch of each shade near the same side of your jaw.",
+      "Open the selfie mirror and choose white light at low brightness. Keep both swatches in view.",
+      "Put the phone down and compare the same two swatches in a mirror near a window."
+    ],
+    "check": "Look for the edge that is hardest to see in daylight. If the results disagree, check again in the light where you plan to wear the makeup.",
+    "limit": "You can preview light colors for free. A phone screen cannot reproduce daylight exactly."
+  },
+  {
+    "slug": "dying-soon",
+    "question": "How can I stop scrolling during my audiobook and still use the player?",
+    "answer": "Block the social apps you reach for while listening. Leave your audiobook player available so you can pause, rewind or change chapters.",
+    "steps": [
+      "Allow Screen Time access and select the individual social apps you want to block.",
+      "Leave your audiobook app out of the selection. Start a 30-minute Block Now session.",
+      "Open your audiobook and play a chapter. Try opening one of the selected social apps."
+    ],
+    "check": "Look for the block screen on the social app. Return to your player and check that you can pause and resume.",
+    "limit": "Block Now sessions are free. If you listen and scroll in the same app, blocking it also blocks access to the player."
+  },
+  {
+    "slug": "vidkit",
+    "question": "Why does Photos show duplicate pictures but no videos after a big import?",
+    "answer": "Photos can detect duplicate videos too. A large import can take days to process. Pick one video you know you imported twice and use it to check the results.",
+    "steps": [
+      "Leave your iPhone locked and connected to power overnight.",
+      "Open Photos and look for Duplicates under Utilities. Look for your test clip.",
+      "If it is missing, open Storage Clean and review the duplicate video results for the same clip."
+    ],
+    "check": "Play both copies of the test clip and compare their duration and sound before you remove anything.",
+    "limit": "An empty result cannot tell you that every video is unique. Keep both files if you are unsure."
+  },
+  {
+    "slug": "just-captions",
+    "question": "Should I upload an SRT file or put the captions directly on my YouTube video?",
+    "answer": "Use a separate SRT file if viewers should be able to turn captions off or if you may need to fix a typo later. Put captions in the picture when they must stay visible in every copy.",
+    "steps": [
+      "Keep a clean copy of the final video with no text on the picture.",
+      "Review the transcript against that cut. Correct names and numbers, then export SRT.",
+      "Upload the clean video and add the SRT as its caption track. Preview it before publishing."
+    ],
+    "check": "Play the first and last spoken lines with captions on. Turn captions off and check that all subtitle text disappears.",
+    "limit": "An SRT file contains timed text. Animated highlights and other styling in the video will not carry over."
+  },
+  {
+    "slug": "collage-maker",
+    "question": "How do I fix screenshots that appear in reverse order when I stitch them?",
+    "answer": "Keep the images you already selected. In the thumbnail strip, press and hold a screenshot and drag it to its correct position. The preview updates as you rearrange the sequence.",
+    "steps": [
+      "Choose a vertical layout and find the screenshot that starts the conversation.",
+      "Press and hold its thumbnail, then drag it to the first position. Move the next screenshot into second place.",
+      "Read the last line of each screenshot and the first line of the next. Save a PNG once the sequence makes sense."
+    ],
+    "check": "For three screenshots showing Monday, Tuesday and Wednesday, Monday should be at the top and Wednesday at the bottom.",
+    "limit": "Changing the order leaves any overlapping lines in place. Crop repeated lines from a copy of the screenshot before combining if needed."
+  },
+  {
+    "slug": "sober-wins",
+    "question": "How do I count alcohol-free days for a month with several short streaks?",
+    "answer": "Open the month in your calendar and count every date you marked alcohol-free. Include dates on both sides of a drinking day.",
+    "steps": [
+      "Start at the first day of the month and read across each week.",
+      "Write down one tally for each alcohol-free entry. Leave blank dates out.",
+      "Add the weekly counts. For a week with three alcohol-free days, one drinking day and three more alcohol-free days, count six."
+    ],
+    "check": "In that example the last streak is three days. The weekly total is six.",
+    "limit": "This is a manual count from your records. A blank date stays unknown."
+  },
+  {
+    "slug": "camrecorder",
+    "question": "How can I record a Mac demo with headphones on and still capture my narration and the app sound?",
+    "answer": "Turn on both computer audio and microphone capture. Headphones let you listen while the recorder captures the app sound directly.",
+    "steps": [
+      "Connect your headphones, then select the microphone you intend to use.",
+      "In Window + Camera, select the demo window. Enable computer audio and the microphone.",
+      "Record a short test. Play a sound while you stay silent, then pause playback and say a sentence."
+    ],
+    "check": "Listen to the saved test. You should hear the app first and your voice second. Adjust the two volume controls before recording the full demo.",
+    "limit": "A microphone alone may record only your voice when headphones are connected. Check that you have permission to record other people."
+  },
+  {
+    "slug": "retrophone",
+    "question": "Can I preview all four retro filters for free on a photo I already took?",
+    "answer": "Yes. Import a photo from your library and try all four looks without taking another shot. You can compare each preview with the original.",
+    "steps": [
+      "Import one photo with both a bright area and a dark area.",
+      "Compare HoneyShot 7 and DuskCam 5 with the original. Check the detail in the shadows.",
+      "Switch to Milky 55 and FlashPop 30. Look at the same bright area in each preview."
+    ],
+    "check": "Choose the look that keeps the detail you care about. You can stop at the preview.",
+    "limit": "The ten free camera shots cover new photos. Exporting an imported photo requires Monthly or Lifetime access."
+  },
+  {
+    "slug": "livephoto",
+    "question": "How can I save a different moment from a Live Photo as a separate picture?",
+    "answer": "Use Extract Source Frame to save a still from the motion in the Live Photo. You can pick the instant someone smiles without changing the original.",
+    "steps": [
+      "Open the Live Photo and let it download from iCloud if needed.",
+      "Choose Extract Source Frame. Move through the original motion until you find the expression you want.",
+      "Save the frame. Open Photos to review it if automatic saving is enabled."
+    ],
+    "check": "Zoom in on the eyes before choosing another frame. The saved picture uses the resolution of the selected video frame.",
+    "limit": "Changing trim or speed does not affect the extracted picture. Frame exports and conversions share the three free uses."
+  },
+  {
+    "slug": "cutout",
+    "question": "Why does my transparent PNG look white after I send it?",
+    "answer": "A white preview can be the background of the viewer. Place the saved cutout over a dark color in an editor that supports layers. If the dark color shows around the subject, the file still has transparency.",
+    "steps": [
+      "Remove the background and choose transparent instead of a white swatch. Save the cutout as a PNG.",
+      "Place that saved PNG over a dark layer. Check the corners and the gaps around the subject.",
+      "Send the PNG as a file attachment. Download the received copy and repeat the same test."
+    ],
+    "check": "If only the received copy shows a white rectangle, check whether the sharing service converted it to JPEG.",
+    "limit": "JPEG cannot store transparent pixels. Saving a flattened white image as PNG will keep the white background."
+  },
+  {
+    "slug": "audio-sync",
+    "question": "Why does my external mic line up with the first drum hit but miss the last one?",
+    "answer": "The recordings may be drifting apart. A single time shift moves every hit by the same amount, so it cannot fix a gap that grows over the take.",
+    "steps": [
+      "Choose the camera clip and the mic recording from the same uninterrupted take. Keep the camera sound for waveform matching.",
+      "Compare a clear drum hit near the start with the instant the stick touches the drum. Repeat near the end.",
+      "Record how early or late each hit sounds. For example, a delay that grows from 20 ms to 200 ms changes by 180 ms."
+    ],
+    "check": "If the delay stays similar, preview a single alignment. If the gap grows, check the timing again halfway through before saving.",
+    "limit": "Waveform matching needs shared sound. A changing gap may require a separate editor that can adjust audio duration."
+  },
+  {
+    "slug": "dpi",
+    "question": "Why does my 8 × 10 print cut off a photo that fits a 4 × 6 frame?",
+    "answer": "An 8 × 10 print has a different shape. If a portrait fills a 4 × 6 frame, filling an 8 × 10 frame trims the top and bottom. Prepare a separate crop for each size from the original.",
+    "steps": [
+      "Choose Fit to print size. Add 4 × 6 inches and 8 × 10 inches for the same photo.",
+      "Check each crop separately. If the larger print clips a face, move the crop or use white borders to keep the whole picture.",
+      "Confirm both versions and export them. Choose the file that matches each paper size when ordering."
+    ],
+    "check": "At 300 DPI, a full 8 × 10 inch portrait canvas measures 2400 × 3000 pixels. Check the saved dimensions and inspect the edges in the print preview.",
+    "limit": "Changing DPI alone cannot fix the shape. Borderless printing can still trim a small amount from the edges."
+  },
+  {
+    "slug": "hop-town",
+    "question": "Can I fill a display in a tile game without buying coin packs?",
+    "answer": "Yes. Try filling a three-slot fridge with virtual collectibles using only the coins you earn from matching tiles.",
+    "steps": [
+      "Match three identical food tiles at a time and finish stages to earn coins.",
+      "In a town shop, check the price of each virtual beer. Choose three you can afford as you play.",
+      "Place one in each fridge slot. Open Snapshot and save the display to Photos."
+    ],
+    "check": "Open the saved image and check that all three collectibles are visible.",
+    "limit": "The collection is virtual. Coin packs and rewarded ads are optional. Progress stays on this device."
+  }
+]
