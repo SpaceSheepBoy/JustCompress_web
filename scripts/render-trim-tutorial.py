@@ -7,15 +7,16 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 PATH = '/iphone-video-tutorials/15-how-to-trim-audio-on-iphone/'
-DATE = '2026-11-12'
+DATE = '2026-12-18'
+STORE_LINK = 'https://apps.apple.com/app/apple-store/id6769563659?pt=128501272&ct=web-audio-guides-20261218&mt=8'
 
 
 def render():
     products = json.loads((ROOT / 'scripts/tutorial-products.json').read_text())
     product = products['6769563659']
     cta = ('<aside class="guide-cta guide-download"><div><strong>' + escape(product['name'])
-           + '</strong><p>Free download · In-app purchases.</p></div>'
-           + '<a class="guide-store-badge" href="' + escape(product['url'], quote=True)
+           + '</strong><p>Open Trim and preview your cut. The app includes one free export. Further exports require Pro.</p></div>'
+           + '<a class="guide-store-badge" href="' + escape(STORE_LINK, quote=True)
            + '"><img src="/assets/brand/app-store-badges/en.svg" width="240" height="80" alt="Download on the App Store"></a></aside>')
     title = 'How to Trim Audio on iPhone'
     description = 'Keep the part of a recording you need. Set start and end, preview both cuts, save an M4A copy, and check it before sharing.'

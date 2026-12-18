@@ -5,15 +5,16 @@ import json
 
 ROOT = Path(__file__).resolve().parents[1]
 PATH = '/iphone-video-tutorials/09-how-to-convert-m4a-to-mp3-on-iphone/'
-DATE = '2026-11-06'
+DATE = '2026-12-18'
+STORE_LINK = 'https://apps.apple.com/app/apple-store/id6769563659?pt=128501272&ct=web-audio-guides-20261218&mt=8'
 
 
 def render():
     products = json.loads((ROOT / 'scripts/tutorial-products.json').read_text())
     product = products['6769563659']
     cta = ('<aside class="guide-cta guide-download"><div><strong>' + escape(product['name'])
-           + '</strong><p>Free download · In-app purchases.</p></div>'
-           + '<a class="guide-store-badge" href="' + escape(product['url'], quote=True)
+           + '</strong><p>Open Convert and choose MP3. The app includes one free export. Further exports require Pro.</p></div>'
+           + '<a class="guide-store-badge" href="' + escape(STORE_LINK, quote=True)
            + '"><img src="/assets/brand/app-store-badges/en.svg" width="240" height="80" alt="Download on the App Store"></a></aside>')
     title = 'How to Convert M4A to MP3 on iPhone'
     description = 'Create an MP3 copy of an M4A recording on iPhone. Choose MP3 in Convert, save and play the result, then check the receiving format and size limits.'
