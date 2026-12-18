@@ -43,6 +43,7 @@ def apply():
     else:
         soup.main.append(announcement)
     home.write_text(str(soup))
+    badges = json.loads((ROOT/'locales/mac-badge-sources.json').read_text())
     for lang, (benefit, details, download) in COPY.items():
         path = ROOT/'apps'/('index.html' if lang == 'en' else lang+'/index.html')
         if not path.exists():
@@ -75,7 +76,9 @@ def apply():
                 f'<div><h2>{E(app["name"])}</h2></div></a><p class="benefit">{E(benefit)}</p>'
                 f'<figure class="catalog-gallery"><div class="catalog-shots">{shots}</div></figure>'
                 f'<input id="name-6820696330" type="hidden" value="{E(app["name"])}">'
-                f'<div class="actions"><a class="portfolio-button" href="{E(app["store_url"])}">{E(download)} ↗</a></div>'
+                f'<div class="actions"><a class="catalog-store-badge" href="{E(app["store_url"])}">'
+                f'<img src="{E(badges[lang]["src"])}" width="{badges[lang]["width"]}" height="40" '
+                f'style="width:auto;height:40px" alt="{E(download)}"></a></div>'
                 f'<p><a href="/apps/camrecorder/" lang="en">{E(details)} →</a></p></article>')
         catalog.append(BeautifulSoup(card, 'html.parser'))
         # Match the visible directory in structured data without inventing offers.
