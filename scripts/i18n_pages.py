@@ -287,6 +287,8 @@ from camrecorder_catalog import apply as apply_camrecorder_catalog
 apply_camrecorder_catalog()
 
 if __name__ == '__main__':
+    from videofix_jp_links import apply as apply_videofix_jp_links
+    apply_videofix_jp_links()
     from seo_metadata import apply as apply_seo_metadata
     apply_seo_metadata((ROOT/'apps').rglob('index.html'))
     subprocess.run([sys.executable, str(ROOT/'scripts/optimize-web-images.py')], check=True)

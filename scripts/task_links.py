@@ -40,6 +40,16 @@ ROUTES = {
     ],
 }
 
+HOME_APPS = {
+    "iphone-hdr-video-too-dark-vlc-sdr-copy": ("videofix", "Check HDR and export SDR with VideoFix"),
+    "send-long-voice-memo-iphone": ("audio-compressor", "Shrink a voice memo with Audio Compressor"),
+    "compress-scanned-pdf-readable": ("pdf-compressor", "Check a scan with PDF Compressor"),
+    "put-four-photos-on-one-4x6-print-iphone": ("collage-maker", "Lay out a grid with Combine Photos"),
+    "change-72-to-300-dpi": ("dpi", "Check print size with DPI"),
+    "share-live-photo-motion-android-video": ("livephoto", "Keep sound with Live Photo to Video"),
+}
+
+
 def apply():
     for slug, links in ROUTES.items():
         page = ROOT / slug / "index.html"
@@ -48,7 +58,15 @@ def apply():
         for label, route in links:
             if not (ROOT / "guides" / route / "index.html").is_file():
                 raise FileNotFoundError(route)
-            items.append(f'<a href="/guides/{route}/">{escape(label)}<span aria-hidden="true">→</span></a>')
+            article = f'<a href="/guides/{route}/">{escape(label)}<span aria-hidden="true">→</span></a>'
+            if slug:
+                items.append(article)
+                continue
+            product, task = HOME_APPS[route]
+            if not (ROOT / 'apps' / product / 'index.html').is_file():
+                raise FileNotFoundError(product)
+            items.append(f'<div class="task-choice">{article}'
+                         f'<a href="/apps/{product}/">{escape(task)}</a></div>')
         title = "What are you trying to do?" if not slug else "Related guides"
         block = (f'<section class="task-routes" data-task-links=""><h2>{title}</h2>'
                  f'<div>{"".join(items)}</div></section>')
@@ -56,6 +74,7 @@ def apply():
         if '/assets/task-links.css' not in content:
             content = content.replace('</head>', '<link href="/assets/task-links.css" rel="stylesheet"/></head>', 1)
         if not slug:
+            content = content.replace('>Easy Background Remover</a>', '>White Background Photo Cutout</a>')
             content = content.replace('>Video guides →</a>', '>All guides →</a>')
         anchor = '<aside'
         if anchor not in content:

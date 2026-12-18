@@ -10,3 +10,5 @@
 .preset-link output{flex:1 1 175px;color:#44445b;overflow-wrap:anywhere}
 .preset-link input{display:block;width:100%;border:1px solid #777;padding:8px}
 .preset-link input[hidden]{display:none}
+.task-choice a:first-child{padding-bottom:4px}
+.task-choice a+a{display:block;border:0;padding:4px 14px 14px 0;font:500 14px/1.45 system-ui,sans-serif;color:#55408f}

@@ -17,7 +17,8 @@ def apply():
             if not store: continue
             app=next((a for a in data['apps'] if '/id'+a['id'] in store['href']),None)
             if not app: continue
-            link=soup.new_tag('a',href=app['url'])
+            url=app.get('localized_urls',{}).get(soup.html.get('lang','en'),app['url'])
+            link=soup.new_tag('a',href=url)
             link['class']='mac-download-badge catalog-store-badge'
             link['aria-label']='macOS: '+card.h2.get_text(' ',strip=True)
             link['title']=app['requirement']

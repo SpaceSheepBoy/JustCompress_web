@@ -10,7 +10,10 @@
       "released_mac_versions": [
         "1.0.1",
         "1.0.0"
-      ]
+      ],
+      "localized_urls": {
+        "ja": "https://apps.apple.com/jp/app/videofix-hdr%E5%8B%95%E7%94%BB%E5%A4%89%E6%8F%9B/id6812821310?platform=mac"
+      }
     },
     {
       "slug": "audio-compressor",
