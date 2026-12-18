@@ -8,7 +8,23 @@ for p in json.loads((ROOT/'scripts/seo-content.json').read_text()):
  text=s.get_text(' ',strip=True)
  for row in p['sections']:
   heading,body = (row['heading'],row['body']) if isinstance(row,dict) else row
-  assert heading in text and body in text,(p['slug'],'missing maintained section')
+  if p.get('taskGuide'):
+   section=next(node.parent for node in s.select('article section > h2') if node.get_text(strip=True)==heading)
+   assert [el.get_text(strip=True) for el in section.find_all('p',recursive=False)]==body.split('\n\n'),(p['slug'],'missing paragraph or wrong order')
+  else:
+   assert heading in text and body in text,(p['slug'],'missing maintained section')
+ if p.get('taskGuide'):
+  slug=p['taskGuide']['app']
+  link='/'+p['slug']+'/'
+  for src in [ROOT/'index.html',ROOT/'guides/index.html',ROOT/'apps'/slug/'index.html']:
+   assert f'href="{link}"' in src.read_text(),(src,link)
+  assert len(s.select('tbody tr'))==p['taskGuide']['rows']
+  assert [el.get_text(strip=True) for el in s.select('#steps li')]==[r['text'] for r in p['steps']]
+  assert s.select_one('.guide-store-badge')['href']==p['primaryCta']
+  assert len(s.select('img[fetchpriority=high]'))==1
+  for x in s.select('img'):
+   assert (ROOT/x['src'].lstrip('/')).is_file(),x
+  assert bool(s.select('#calculator'))==(slug in {'dpi','pdf-compressor','audio-sync'})
  assert len(s.select('h1'))==1
  assert s.select_one('img[alt]')
  for node in s.select('script[type="application/ld+json"]'):json.loads(node.string)

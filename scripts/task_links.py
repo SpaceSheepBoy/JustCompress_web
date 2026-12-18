@@ -81,6 +81,8 @@ def apply():
             raise ValueError(f"No insertion point in {slug}")
         content = content.replace(anchor, block + anchor, 1)
         page.write_text(content)
+    from task_routes import apply as add_links
+    add_links()
 
 if __name__ == "__main__":
     apply()

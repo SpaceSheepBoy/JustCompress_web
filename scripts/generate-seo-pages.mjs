@@ -1,5 +1,6 @@
 // Maintained legacy URLs. Rebuild complete articles without compacting their answers.
 import fs from 'node:fs';
+import {renderTask} from './guide-layouts/task-articles.mjs';
 import {guideDirectory, updateGuideDates} from './guide-index.mjs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -78,10 +79,15 @@ const appGuideStyle = `<style>
 }
 </style>`;
 
+const tasksOnly = process.argv.includes('--task-guides');
+const selected = pages.filter(p => !tasksOnly || p.taskGuide);
+const tools = JSON.parse(execFileSync('python3',['-B','-c',
+  'import json,field_guides as f; print(json.dumps({s:f.calculator(s) for s in f.CALCULATORS}))'
+],{cwd:path.join(root,'scripts'),encoding:'utf8'}));
 function render(page) {
   if (page.video && (!/^[A-Za-z0-9_-]{11}$/.test(page.video.id) || !/^\/assets\/guides\/[a-z0-9-]+\.jpg$/.test(page.video.poster))) throw new Error('Invalid tutorial video reference');
   const labels={jump:'In this guide',choose:'Choose the approach',steps:'Follow the checks',details:'Read the details',chooseHeading:'Choose the approach before changing the file',stepsHeading:'Three checks before you send',...page.i18n?.ui};
-  const url = `${site}/${page.slug}/`, product = products[page.appId];
+  const url = `${site}/${page.slug}/`, product = page.taskGuide ? {name:page.taskGuide.name, url:page.primaryCta} : products[page.appId];
   if (!fs.existsSync(path.join(root, 'assets/brand/app-store-badges/en.svg'))) throw new Error('Official English App Store badge is required');
   // A 240px badge cap keeps quarter-height clear space below 21px; use 24px local spacing.
   const dpiGuide = page.slug === 'guides/change-72-to-300-dpi';
@@ -91,6 +97,9 @@ function render(page) {
   const schema = ld({'@type':'Article',headline:page.title,description:page.description,...(page.published?{datePublished:page.published}:{}),dateModified:page.reviewed,mainEntityOfPage:url,author:{'@type':'Organization',name:'Space Sheep Studio'},publisher:{'@type':'Organization',name:'Space Sheep Studio'}})
     + ld({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Just Compress',item:site+'/'},{'@type':'ListItem',position:2,name:'Guides',item:site+'/guides/'},{'@type':'ListItem',position:3,name:page.title,item:url}]})
     + (page.faqs.length ? ld({'@type':'FAQPage',mainEntity:page.faqs.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}) : '');
+  if (page.taskGuide) {
+    return renderTask(page, {esc,root,site,schema,download,calculator:tools[page.taskGuide.app]});
+  }
   return `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(page.title)} | Just Compress</title><meta name="description" content="${esc(page.description)}"><link rel="canonical" href="${url}">
@@ -113,7 +122,7 @@ ${page.faqs.length?`<section class="guide-faq"><h2>Common questions</h2>${page.f
 <section><h2>Related guides</h2><ul>${page.related.map(([n,u])=>`<li><a href="${u}">${esc(n)}</a></li>`).join('')}</ul></section>
 </article></main><footer class="guide-footer"><span>© 2026 Space Sheep Studio</span><a href="/guides/">Guides</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></footer></div></body></html>\n`;
 }
-for (const page of pages) {
+for (const page of selected) {
   const dir = path.join(root, page.slug);
   fs.mkdirSync(dir, {recursive:true});
   fs.writeFileSync(path.join(dir,'index.html'),render(page));
@@ -123,17 +132,17 @@ const sitemapPath=path.join(root,'sitemap.xml');
 const llmsPath=path.join(root,'llms.txt');
 if(fs.existsSync(llmsPath)){
   let lines=fs.readFileSync(llmsPath,'utf8').split('\n');
-  for(const page of pages){const url=`${site}/${page.slug}/`;lines=lines.map(line=>line.includes(url)?`- [${page.title}](${url}): ${page.description}`:line);}
+  for(const page of selected){const url=`${site}/${page.slug}/`;lines=lines.map(line=>line.includes(url)?`- [${page.title}](${url}): ${page.description}`:line);}
   fs.writeFileSync(llmsPath,lines.join('\n'));
 }
-console.log(`Generated ${pages.length} complete guides at their existing URLs`);
-execFileSync('python3',[path.join(root,'scripts/article_i18n.py'),'build'],{stdio:'inherit'});
+console.log(`Generated ${selected.length} complete guides at their existing URLs`);
+execFileSync('python3',[path.join(root,'scripts/article_i18n.py'),'build',...(tasksOnly?['--only',...selected.map(p=>p.i18n.id)]:[])],{stdio:'inherit'});
 
 // Structured records own their discovery links, without inventing translations.
 const enrolled=pages.filter(p=>p.published);
 const directory = path.join(root, 'guides/index.html');
 fs.writeFileSync(directory, guideDirectory(fs.readFileSync(directory, 'utf8'), enrolled, esc));
-for(const [file, marker, items] of enrolled.map(p=>[p.discoveryBacklink,'structured-article-backlink-'+p.i18n.id,[p]])) {
+for(const [file, marker, items] of selected.filter(p=>p.published).map(p=>[p.discoveryBacklink,'structured-article-backlink-'+p.i18n.id,[p]])) {
  if(!file)continue;
  const filename=path.join(root,file); let html=fs.readFileSync(filename,'utf8');
  const pattern=new RegExp('<section data-'+marker+'(?:="")?>[\\s\\S]*?</section>','g');html=html.replace(pattern,'');
@@ -143,5 +152,6 @@ for(const [file, marker, items] of enrolled.map(p=>[p.discoveryBacklink,'structu
 let currentMap=fs.readFileSync(sitemapPath,'utf8');
 for(const p of enrolled){const url=site+'/'+p.slug+'/';if(!currentMap.includes('<loc>'+url+'</loc>'))currentMap=currentMap.replace('</urlset>','<url><loc>'+url+'</loc><lastmod>'+p.reviewed+'</lastmod></url>\n</urlset>');}
 fs.writeFileSync(sitemapPath, updateGuideDates(currentMap, site, pages));
-execFileSync('python3',[path.join(root,'scripts/seo_metadata.py'),...pages.map(page=>page.slug+'/index.html')],{stdio:'inherit'});
+execFileSync('python3',['-B',path.join(root,'scripts/task_routes.py')],{stdio:'inherit'});
+execFileSync('python3',[path.join(root,'scripts/seo_metadata.py'),...selected.map(page=>page.slug+'/index.html')],{stdio:'inherit'});
 execFileSync('python3',[path.join(root,'scripts/optimize-web-images.py')],{stdio:'inherit'});

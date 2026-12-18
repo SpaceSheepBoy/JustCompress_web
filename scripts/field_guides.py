@@ -127,6 +127,9 @@ def apply():
     for path, html in rendered.items():
         if path.read_text() != html:
             path.write_text(html)
+    from task_routes import apply as add_links
+
+    add_links()
 
 
 if __name__ == "__main__":

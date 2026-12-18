@@ -25934,5 +25934,2650 @@
       "source": "App screenshot"
     },
     "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
+  },
+  {
+    "slug": "guides/iphone-most-compatible-still-mov",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does my iPhone still save MOV videos with Most Compatible on?",
+    "description": "Find out why an iPhone still records MOV after you select Most Compatible. Check the codec and choose a suitable copy for an MP4 upload.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6812821310",
+    "direct": "Most Compatible selects H.264 for ordinary video recordings on your iPhone. A file ending in .mov can already contain H.264. If the receiving app accepts that combination, you can use the recording as it is.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In VideoFix, choose Repair video color and select a short HEVC original."
+      },
+      {
+        "id": "step-2",
+        "text": "Check the output for MP4 and H.264. Use this workflow for HDR only if an SDR copy is suitable."
+      },
+      {
+        "id": "step-3",
+        "text": "Tap Convert and save the copy separately. Listen to the spoken words and check the moving object."
+      },
+      {
+        "id": "step-4",
+        "text": "Try the actual form. If it still refuses the file, check its size, duration and resolution limits."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Try a five-second camera test",
+        "body": "Open Settings, choose Camera, then Formats. Select Most Compatible if available. Record a short clip in ordinary Video mode. Say a few words and move an object across the frame. Use this new clip for the test. An older recording keeps its existing format.\n\nFind the file you actually intend to send. Apple notes that some transfers can convert HEVC video to H.264. If the two devices report different formats, inspect the copy that will reach the uploader."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Read the video format inside the MOV",
+        "body": "On a Mac, open the clip in QuickTime Player. Choose Window, then Show Movie Inspector. Look for the video compression format. Write down the filename and the video format separately. AAC, if listed, describes the audio.\n\nFor example, IMG_0421.MOV with H.264 video already satisfies a request for H.264 when MOV is an accepted file type. A form that lists only .mp4 may still reject that file before it reads the video."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Choose the smallest change that meets the upload rules",
+        "body": "If the video and audio already meet the requirements, a tool that can copy compatible streams into an MP4 container may avoid another round of compression. Check that the output plays correctly. Changing the extension alone leaves the original container in place.\n\nIf the form also requires H.264 and your clip contains HEVC, you need to re-encode the video. Keep the original in case the recipient later asks for HDR or an editing master."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Will switching camera formats change everything in Photos?",
+        "body": "No. The setting affects new recordings. Existing clips stay as recorded."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will exporting to MP4 always keep HDR?",
+        "body": "MP4 can carry HDR or SDR. The compatibility conversion described here maps HDR to Rec.709 SDR."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-us/116944",
+        "label": "Apple camera format choices and transfer behavior"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/guide/quicktime-player/qtp65619118c/mac",
+        "label": "Apple QuickTime Player Movie Inspector"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/hevc-to-mp4-iphone/",
+        "label": "How to convert HEVC to H.264 MP4 on iPhone"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/hdr-vs-hevc-vs-mp4/",
+        "label": "HDR, HEVC and MP4. Three different questions."
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/hdr-to-sdr-iphone/",
+        "label": "How to convert HDR video to SDR on iPhone"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/videofix/",
+        "label": "VideoFix: HDR Video Converter"
+      }
+    ],
+    "figure": "/assets/product-pages/videofix/screen-3.webp",
+    "figureAlt": "VideoFix output settings with the Universal MP4 option",
+    "figureCaption": "Check the output format before you convert a clip. The preset shown here produces an MP4 copy.",
+    "figureWidth": 1206,
+    "figureHeight": 2622,
+    "i18n": {
+      "id": "iphone-most-compatible-still-mov",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Make a compatibility copy on iPhone when needed",
+        "chooseHeading": "Match the file to the request",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Why iPhone Most Compatible still saves MOV video",
+        "shotHint": "Check the output format before you convert a clip. The preset shown here produces an MP4 copy.",
+        "cell-0-0": "Your clip",
+        "cell-0-1": "What the recipient accepts",
+        "cell-0-2": "First action",
+        "cell-1-0": "MOV with H.264",
+        "cell-1-1": "MOV or MP4 with H.264",
+        "cell-1-2": "Try the existing file",
+        "cell-2-0": "MOV with H.264",
+        "cell-2-1": "MP4 only",
+        "cell-2-2": "Check whether both streams can be copied into MP4",
+        "cell-3-0": "MOV with HEVC",
+        "cell-3-1": "MP4 with H.264",
+        "cell-3-2": "Make a new H.264 copy"
+      },
+      "photo": {
+        "alt": "VideoFix output settings with the Universal MP4 option",
+        "caption": "Check the output format before you convert a clip. The preset shown here produces an MP4 copy."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/product-pages/videofix/screen-3.webp",
+      "width": 1206,
+      "height": 2622,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/videofix/"
+    },
+    "appScreen": {
+      "src": "/assets/product-pages/videofix/screen-3.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "VideoFix output settings with the Universal MP4 option",
+      "hint": "Check the output format before you convert a clip. The preset shown here produces an MP4 copy.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "videofix",
+      "name": "VideoFix: HDR Video Converter",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/open-iphone-heic-windows",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to open iPhone HEIC photos on Windows before ordering prints",
+    "description": "Find out why a photo opens in OneDrive but fails on a PC or print site. Preview your HEIC files and make JPEG copies only for the prints you want.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6816526877",
+    "direct": "Try opening one original in Windows Photos and then in the print service you plan to use. If Photos displays it but the service asks for JPEG, you only need copies of the pictures you want to print.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save a copy of the selected photo to Files if needed. Open the image in Preview on an iPhone that has the app."
+      },
+      {
+        "id": "step-2",
+        "text": "Tap the menu beside the filename and choose Export. Select JPEG and choose a suitable quality."
+      },
+      {
+        "id": "step-3",
+        "text": "Save under a distinct filename. Transfer that copy and open it on the PC before submitting the order."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the same picture for both tests",
+        "body": "Choose an image you can recognize easily, such as a group portrait with a red bicycle in the corner. Write down its filename. If it lives in cloud storage, download the file before testing the desktop viewer.\n\nA cloud preview can succeed even when a local app cannot read the original. Microsoft says OneDrive for iOS can upload HEIF photos in their original format. Seeing the picture on the OneDrive website does not mean you downloaded a JPEG."
+      },
+      {
+        "id": "detail-2",
+        "heading": "If the pictures are already on a Windows PC",
+        "body": "Keep the original folder intact. Open one file with Windows Photos and read the exact prompt. If it requests HEIF or HEVC support, follow the Microsoft Store links in the official help page. Check any price before installing an extension.\n\nIf you already use OneDrive for this album, try its web preview to make a shortlist. There is no need to upload a private library just to diagnose a missing viewer. If your PC can read the original, you can also use an image editor with JPEG export."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Prepare a small print order",
+        "body": "Imagine a folder of 800 photos and an order for 12 prints. Make a separate folder for those 12 JPEG copies. Start with the group portrait and upload just that one to the print service. Check the edges of the preview for the bicycle.\n\nIf the bicycle appears in the JPEG but disappears in the print preview, inspect the crop or fit setting for the selected paper size. Another format conversion will not change that crop. Once the first preview works, prepare the remaining 11 photos."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Does changing my iPhone camera setting fix old photos?",
+        "body": "No. Most Compatible changes future captures. Existing HEIC pictures need a separate export if the destination requires JPEG."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Should I delete the HEIC files afterward?",
+        "body": "Keep the originals and a backup. JPEG compression can lose detail, and a print copy may have different dimensions."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.microsoft.com/en-gb/onedrive/upload-heif-and-hevc-photos-and-videos-to-onedrive",
+        "label": "Microsoft on HEIF previews in OneDrive"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.microsoft.com/en-us/windows/apps/photos/photos-app-video-editor-error-can-t-view-this-file-type",
+        "label": "Microsoft Photos help for unsupported file types"
+      },
+      {
+        "id": "source-3",
+        "url": "https://support.apple.com/guide/iphone/iph61c20afe1/ios",
+        "label": "Apple guide to exporting images in Preview on iPhone"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/photofix-hdr-to-normal-photos/id6816526877",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/batch-convert-heic-to-jpeg-iphone/",
+        "label": "Batch Convert HEIC Photos to JPEG on iPhone"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/renamed-heic-jpg-still-wont-open/",
+        "label": "Renamed HEIC to JPG and It Still Will Not Open?"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/jpeg-or-png-for-photo-lab/",
+        "label": "JPEG or PNG for a Photo Lab Upload?"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/photofix/",
+        "label": "PhotoFix: HDR to Normal Photos"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/ec4ebafb683ec664a056.webp",
+    "figureAlt": "PhotoFix conversion menu with HEIC to JPEG below the photo",
+    "figureCaption": "Use HEIC to JPEG for compatibility. Start with one picture you can compare on the PC.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "open-iphone-heic-windows",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Make one JPEG on the iPhone if you still have the original",
+        "chooseHeading": "Where does the photo stop opening?",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Open iPhone HEIC photos on Windows for printing",
+        "shotHint": "Use HEIC to JPEG for compatibility. Start with one picture you can compare on the PC.",
+        "cell-0-0": "What works",
+        "cell-0-1": "What fails",
+        "cell-0-2": "What to check",
+        "cell-1-0": "Cloud preview",
+        "cell-1-1": "Windows Photos",
+        "cell-1-2": "Local file download and HEIF support",
+        "cell-2-0": "Windows Photos",
+        "cell-2-1": "Print upload",
+        "cell-2-2": "Accepted formats and file size limit",
+        "cell-3-0": "JPEG upload",
+        "cell-3-1": "Whole picture in preview",
+        "cell-3-2": "Paper shape and crop setting"
+      },
+      "photo": {
+        "alt": "PhotoFix conversion menu with HEIC to JPEG below the photo",
+        "caption": "Use HEIC to JPEG for compatibility. Start with one picture you can compare on the PC."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/ec4ebafb683ec664a056.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/photofix/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/ec4ebafb683ec664a056.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PhotoFix conversion menu with HEIC to JPEG below the photo",
+      "hint": "Use HEIC to JPEG for compatibility. Start with one picture you can compare on the PC.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "photofix",
+      "name": "PhotoFix: HDR to Normal Photos",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/mp3-upload-rejected-voice-memo",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does an upload form still reject my iPhone voice memo as an MP3?",
+    "description": "Check the actual format, file size and duration of an iPhone voice memo. Use a short test clip to isolate the reason an MP3 upload fails.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6769563659",
+    "direct": "Make a five-second test recording and convert it to MP3 using the same settings as your full recording. If the short MP3 works, check the full recording against the size and time limits before converting it again.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Save the original from Voice Memos to Files. Keep it in its own folder."
+      },
+      {
+        "id": "step-2",
+        "text": "Export the MP3 to a different folder and give it a recognizable name."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the exported copy. Compare the duration and listen to the last sentence."
+      },
+      {
+        "id": "step-4",
+        "text": "Choose that same file in the form. Check the displayed name before submitting."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check what the form is asking for",
+        "body": "An upload box can require MP3 audio, set a maximum number of bytes and limit the recording to a certain length. Write down all three rules. A form that accepts a three-minute answer can reject a four-minute file even if it is tiny.\n\nApple’s Rendered sharing option produces an M4A. A filename ending in .mp3 can still contain that original audio if someone just renamed it. Start with the unmodified recording and use a converter that actually exports MP3."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Work backward from the file cap",
+        "body": "For a constant bitrate, multiply seconds by kilobits per second and divide by 8000 for approximate decimal megabytes. An eight-minute recording at 128 kbps needs about 7.68 MB. At 64 kbps it needs about 3.84 MB.\n\nA form with a 5 MB cap leaves room for the second file. These estimates omit headers and artwork. Check the saved file before choosing it in the form."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Make the failure repeatable",
+        "body": "Use a separate test recording with no private information. Only attach it if you can remove it before the form submits. If choosing a file sends it immediately, test playback locally and check the form instructions instead.\n\nIf both MP3 files fail before the upload begins, note the exact error. Confirm the form accepts audio files on mobile and check whether it specifies a sample rate."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "What does audio/mpeg mean?",
+        "body": "It is the standard media type for MP3 audio. A browser or form may display it instead of the filename extension."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Could I split the recording?",
+        "body": "Only if the form accepts multiple files. For a single attachment, keep the full answer together and stay within the stated duration."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/guide/iphone/share-a-recording-iph3d6dc359/ios",
+        "label": "Apple on sharing a Voice Memos recording"
+      },
+      {
+        "id": "source-2",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/MIME_types/Common_types",
+        "label": "MDN reference for MP3 media types"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/m4a-to-mp3/",
+        "label": "Convert M4A to MP3, free & private."
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/why-same-length-mp3-files-differ-size/",
+        "label": "Why Equal-Length MP3 Files Differ in Size"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/trim-voice-memo-keep-original-iphone/",
+        "label": "Trim an iPhone Voice Memo and Keep the Original"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/audio-compressor/",
+        "label": "Audio Compressor MP3 Converter"
+      }
+    ],
+    "figure": "/assets/product-pages/audio-compressor/screen-3.webp",
+    "figureAlt": "Audio Compressor conversion screen with MP3 selected and a quality control",
+    "figureCaption": "Select MP3 as the output format. Check the estimated size before exporting the full recording.",
+    "figureWidth": 1206,
+    "figureHeight": 2622,
+    "i18n": {
+      "id": "mp3-upload-rejected-voice-memo",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Check the copy you actually attach",
+        "chooseHeading": "An eight-minute recording under a 5 MB limit",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "iPhone Voice Memo Rejected by an MP3 Upload Form?",
+        "shotHint": "Select MP3 as the output format. Check the estimated size before exporting the full recording.",
+        "cell-0-0": "Bitrate",
+        "cell-0-1": "Estimated size",
+        "cell-0-2": "Decision",
+        "cell-1-0": "64 kbps",
+        "cell-1-1": "3.84 MB",
+        "cell-1-2": "Listen for clear speech",
+        "cell-2-0": "80 kbps",
+        "cell-2-1": "4.80 MB",
+        "cell-2-2": "Check the actual bytes",
+        "cell-3-0": "96 kbps",
+        "cell-3-1": "5.76 MB",
+        "cell-3-2": "Over the limit",
+        "cell-4-0": "128 kbps",
+        "cell-4-1": "7.68 MB",
+        "cell-4-2": "Over the limit"
+      },
+      "photo": {
+        "alt": "Audio Compressor conversion screen with MP3 selected and a quality control",
+        "caption": "Select MP3 as the output format. Check the estimated size before exporting the full recording."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/product-pages/audio-compressor/screen-3.webp",
+      "width": 1206,
+      "height": 2622,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/audio-compressor/"
+    },
+    "appScreen": {
+      "src": "/assets/product-pages/audio-compressor/screen-3.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Audio Compressor conversion screen with MP3 selected and a quality control",
+      "hint": "Select MP3 as the output format. Check the estimated size before exporting the full recording.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "audio-compressor",
+      "name": "Audio Compressor MP3 Converter",
+      "rows": 4
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/pdf-watermark-two-names-on-one-copy",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why are two names on my watermarked PDF, and which copy should I send?",
+    "description": "Make separate PDF copies for two recipients. Check for an old name beneath a new watermark and match each attachment to the right person.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6769761016",
+    "direct": "If Alex and Sam both appear on one PDF, set it aside. You may have stamped Sam’s name over a copy already marked for Alex. Return to the unmarked original and make one fresh export per person.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open handout-original.pdf from Files and confirm there is no previous mark."
+      },
+      {
+        "id": "step-2",
+        "text": "Enter Review copy for Sam. Preview the text on both a light page and a dense one."
+      },
+      {
+        "id": "step-3",
+        "text": "Export course-002.pdf. Close the editor and reopen the saved PDF."
+      },
+      {
+        "id": "step-4",
+        "text": "Attach it to Sam’s draft. Check the visible label again before sending."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check whether the old name is already in the file",
+        "body": "Close the editor and open the file you used as the starting point. Check the cover, a page with a large white margin and the final page. If Alex is visible there, changing the watermark text in the editor cannot remove the first mark.\n\nCheck for an older footer as well as a diagonal stamp. A large new name can hide a smaller one in the preview. If you have lost the clean copy, ask for a fresh original before preparing the second file."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep two names and two attachments apart",
+        "body": "Suppose you need to send the same 21-page handout to two reviewers. Keep handout-original.pdf in one folder and save the two marked copies in a separate delivery folder.\n\nUse a different code in each filename. Keep the matching list beside you while preparing the messages. You should finish with two PDFs of 21 pages each. Verify the count in each file before attaching it."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Catch a correct file sent to the wrong person",
+        "body": "Even if both PDFs are perfect, the most recent file in the picker may belong to the previous recipient. Start one draft at a time. Open the attachment from the draft and compare the visible label with the recipient.\n\nIf the label matches but you can still see another person’s details in the original document, stop. A watermark does not remove existing text."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I cover the first name with a darker stamp?",
+        "body": "No. The old name can remain in the document even when hidden. Start with a clean source."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if I need 300 personalized copies?",
+        "body": "This manual workflow is for a few recipients. A batch watermark can repeat one label across files. For 300 different labels, use a workflow that reads one record per person and verify it creates separate PDFs."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://helpx.adobe.com/acrobat/using/add-watermarks-pdfs.html",
+        "label": "Adobe on applying a watermark to multiple PDFs"
+      },
+      {
+        "id": "source-2",
+        "url": "https://helpx.adobe.com/indesign/using/data-merge.html",
+        "label": "Adobe on fields and records in a data merge"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-watermark-stamp/id6769761016",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/pdf-watermark-client-review-copy/",
+        "label": "Watermark a PDF Review Copy for Each Client"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/pdf-watermark-not-redaction/",
+        "label": "Mark a PDF CONFIDENTIAL: A Watermark Is Not Redaction"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/pdf-watermark-mixed-light-dark-page-backgrounds/",
+        "label": "Check a PDF Watermark on Light and Dark Pages"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/pdf-watermarker/",
+        "label": "PDF Watermark & Stamp"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/f454c959e6cb4d46ce78.webp",
+    "figureAlt": "PDF Watermark preview with a diagonal stamp and watermark controls",
+    "figureCaption": "Preview the stamp position. Check each label against its intended recipient before sharing.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "pdf-watermark-two-names-on-one-copy",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Rebuild the second copy without overprinting",
+        "chooseHeading": "A two-recipient check before delivery",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Fix Two Names on a Watermarked PDF Before Sending",
+        "shotHint": "Preview the stamp position. Check each label against its intended recipient before sharing.",
+        "cell-0-0": "File",
+        "cell-0-1": "Expected mark",
+        "cell-0-2": "Where it belongs",
+        "cell-1-0": "handout-original.pdf",
+        "cell-1-1": "No recipient label",
+        "cell-1-2": "Originals folder",
+        "cell-2-0": "course-001.pdf",
+        "cell-2-1": "Review copy for Alex",
+        "cell-2-2": "Alex’s draft only",
+        "cell-3-0": "course-002.pdf",
+        "cell-3-1": "Review copy for Sam",
+        "cell-3-2": "Sam’s draft only"
+      },
+      "photo": {
+        "alt": "PDF Watermark preview with a diagonal stamp and watermark controls",
+        "caption": "Preview the stamp position. Check each label against its intended recipient before sharing."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/f454c959e6cb4d46ce78.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/pdf-watermarker/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/f454c959e6cb4d46ce78.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PDF Watermark preview with a diagonal stamp and watermark controls",
+      "hint": "Preview the stamp position. Check each label against its intended recipient before sharing.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "pdf-watermarker",
+      "name": "PDF Watermark & Stamp",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/pdf-scan-files-sort-1-10-2",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why do my PDF scans merge in the order 1, 10, 2?",
+    "description": "Put numbered scans in order before merging them on iPhone. Use a three-file test and a simple page log to catch missing or repeated batches.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6769762323",
+    "direct": "A tool that compares filenames as text can put scan-10 before scan-2. Give every batch the same number of digits, then check the order inside the merger. If the files still move, the app may be sorting by date or using selection order.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original scans in a separate folder. Give the working copies numbered filenames."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the merge tool and add the copies. Confirm all four starting pages in the preview if it shows thumbnails."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a new file and check the four positions in the page log."
+      },
+      {
+        "id": "step-4",
+        "text": "Only after the order is correct, check whether you need a smaller copy for upload."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test with only three files",
+        "body": "Make a temporary folder with copies of scans 1, 2 and 10. Identify the first page of each by something visible, such as a chapter heading or a diagram. You can usually spot the cause without exporting anything.\n\nSort the folder by name and compare it with the list in the merge preview. If the folder looks right but the preview starts with the most recent scan, rearrange the files there. Numbering has no effect on a date sort."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Put the number before the subject",
+        "body": "Use a consistent prefix such as 001-cover.pdf, 002-introduction.pdf and 010-index.pdf. If you put the section name first, an alphabetical sort can put the index before the introduction.\n\nTwo digits cover 01 through 99. Use three if you might have 100 batches. Keep the final merged file outside the source folder so selecting everything next time cannot include it twice."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Check for a missing batch even when the total looks right",
+        "body": "Imagine four scans of six pages each. The combined document should have 24 pages. Accidentally including batch 002 twice and leaving out 003 also produces 24 pages.\n\nKeep a short list of the expected starting pages. In this example, page 13 of the PDF must show the start of batch 003. Use the viewer’s page position even if the printed manual starts numbering after the cover."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "What if a scan is backward inside one file?",
+        "body": "Open that source PDF by itself. Correct its internal page order before merging. Renaming a file moves the whole batch together."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will renaming the merged PDF fix it?",
+        "body": "No. That changes the label on a single file. It cannot change the order of the pages inside."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/guide/iphone/organize-files-and-folders-iphc61044c11/ios",
+        "label": "Apple on organizing files and choosing a sort order"
+      },
+      {
+        "id": "source-2",
+        "url": "https://helpx.adobe.com/acrobat/using/merging-files-single-pdf.html",
+        "label": "Adobe on combining files into one PDF"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/pdf-compressor-sign-merge/id6769762323",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/merge-pdf-section-order/",
+        "label": "Merged PDF Sections in the Wrong Order? Check the Boundaries"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/scan-several-paper-pages-one-pdf-iphone/",
+        "label": "Scan Several Paper Pages Into One PDF on iPhone"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/merge-pdfs-different-page-sizes-iphone/",
+        "label": "Why Are My Merged PDF Pages Different Sizes?"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/pdf-compressor/",
+        "label": "PDF Compressor: Sign & Merge"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/03931a8565ac02a30ea6-web-03931a8565ac.webp",
+    "figureAlt": "PDF Compressor scanning a page with the iPhone camera",
+    "figureCaption": "Keep each scan in order as you work. Check the last page before starting a new file.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "pdf-scan-files-sort-1-10-2",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Rebuild the file once",
+        "chooseHeading": "A page log for four six-page scans",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Fix PDF Scans That Merge in the Order 1, 10, 2",
+        "shotHint": "Keep each scan in order as you work. Check the last page before starting a new file.",
+        "cell-0-0": "Filename",
+        "cell-0-1": "Expected PDF pages",
+        "cell-0-2": "First visible item",
+        "cell-1-0": "001-cover.pdf",
+        "cell-1-1": "1 to 6",
+        "cell-1-2": "Title page",
+        "cell-2-0": "002-controls.pdf",
+        "cell-2-1": "7 to 12",
+        "cell-2-2": "Control diagram",
+        "cell-3-0": "003-service.pdf",
+        "cell-3-1": "13 to 18",
+        "cell-3-2": "Service schedule",
+        "cell-4-0": "004-parts.pdf",
+        "cell-4-1": "19 to 24",
+        "cell-4-2": "Parts list"
+      },
+      "photo": {
+        "alt": "PDF Compressor scanning a page with the iPhone camera",
+        "caption": "Keep each scan in order as you work. Check the last page before starting a new file."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/03931a8565ac02a30ea6-web-03931a8565ac.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/pdf-compressor/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/03931a8565ac02a30ea6-web-03931a8565ac.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PDF Compressor scanning a page with the iPhone camera",
+      "hint": "Keep each scan in order as you work. Check the last page before starting a new file.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "pdf-compressor",
+      "name": "PDF Compressor: Sign & Merge",
+      "rows": 4
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/compare-foundation-shades-iphone-mirror",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to compare two foundation shades with an iPhone mirror",
+    "description": "Test two foundation shades along the same jawline. Use a simple left-right swap and a daylight check to spot a shade that only looks right on screen.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6778131414",
+    "direct": "Place two small swatches side by side on the same stretch of jaw. Look at both in one frame, then compare them in a mirror by a window. If the result is close, swap their positions and repeat.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Label the shades A and B on paper. Put equal amounts along the same jawline."
+      },
+      {
+        "id": "step-2",
+        "text": "Look at both together and write down which edge is harder to see."
+      },
+      {
+        "id": "step-3",
+        "text": "Switch their positions and repeat the comparison in daylight."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep both shades on the same side",
+        "body": "If a lamp sits to your left, one cheek may get much more light than the other. Putting one shade on each cheek makes it hard to tell whether you prefer the shade or the lighting.\n\nWrite down which shade sits closer to your ear and which sits closer to your chin. These landmarks work even when your camera preview looks reversed. Leave a strip of bare skin between the samples."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Use the phone for framing",
+        "body": "Open the front camera and include your cheek, jaw and the top of your neck. Keep your distance steady so you can compare both edges at once. If you use GlowPop, its free mirror preview lets you add a little white screen light without taking a photo.\n\nChoose a brightness that lets you see the edges of both swatches. If a bright reflection hides an edge, lower the light. Apple explains that True Tone can change how the display looks as the room light changes."
+      },
+      {
+        "id": "detail-3",
+        "heading": "See whether the result follows the shade",
+        "body": "Suppose shade A looks smoother near your ear. Remove both samples, then put A near your chin and B near your ear. Keep the sample sizes and blending similar. If B now looks smoother, the same spot has won twice.\n\nTry the pair again facing soft window light. Use a regular mirror for the final look. Check where each shade meets bare skin, especially along the edge nearest your neck."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Do I need to save a selfie?",
+        "body": "No. The live preview lets you see both samples together. A regular mirror gives you a second view without a screen."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if neither shade blends in?",
+        "body": "Keep the sample names and note whether each looks too light, dark or different in color. Use that comparison when choosing another sample."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://www.lorealparisusa.com/beauty-magazine/makeup/face-makeup/how-to-find-your-foundation-color-match",
+        "label": "L’Oréal Paris on comparing shades along the jaw"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/en-lamr/guide/iphone/iph60ba71065/27/ios/27",
+        "label": "Apple on how True Tone adjusts the display"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/glowpop-selfie-glow-camera/id6778131414",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/check-makeup-two-light-settings/",
+        "label": "Makeup Looks Different Outside? Check More Than One Light"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/use-iphone-as-lit-mirror-without-photo/",
+        "label": "Use Your iPhone as a Lit Mirror Without a Photo"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/glowpop/",
+        "label": "GlowPop: Selfie Glow Camera"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/a97265832c442faf5239.webp",
+    "figureAlt": "GlowPop screen light with the color and brightness controls",
+    "figureCaption": "Keep brightness constant while comparing shades. Repeat the check in daylight.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "compare-foundation-shades-iphone-mirror",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Run the test with two samples",
+        "chooseHeading": "How to read the second comparison",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Compare Two Foundation Shades With an iPhone Mirror",
+        "shotHint": "Keep brightness constant while comparing shades. Repeat the check in daylight.",
+        "cell-0-0": "First pass",
+        "cell-0-1": "After swapping",
+        "cell-0-2": "What to try",
+        "cell-1-0": "A blends in",
+        "cell-1-1": "A still blends in",
+        "cell-1-2": "Check A in the light you expect to wear it in",
+        "cell-2-0": "A blends in",
+        "cell-2-1": "B blends in at the same spot",
+        "cell-2-2": "Face the light and repeat",
+        "cell-3-0": "Both look close",
+        "cell-3-1": "One has a visible line in daylight",
+        "cell-3-2": "Check the other shade on a slightly wider area"
+      },
+      "photo": {
+        "alt": "GlowPop screen light with the color and brightness controls",
+        "caption": "Keep brightness constant while comparing shades. Repeat the check in daylight."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/a97265832c442faf5239.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/glowpop/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/a97265832c442faf5239.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "GlowPop screen light with the color and brightness controls",
+      "hint": "Keep brightness constant while comparing shades. Repeat the check in daylight.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "glowpop",
+      "name": "GlowPop: Selfie Glow Camera",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/stop-scrolling-during-audiobooks",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to stop scrolling while listening to an audiobook on iPhone",
+    "description": "Keep pause and rewind within reach while you listen. Try a chapter with the screen locked, then block individual social apps if you still open them.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6758529772",
+    "direct": "Start your audiobook, lock the iPhone and try the playback controls before you unlock it again. If you still find yourself opening a feed, block just those social apps and leave the audiobook player available.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Play a chapter and pause it from the Lock Screen."
+      },
+      {
+        "id": "step-2",
+        "text": "Resume and try one rewind. Notice whether you need to unlock the phone."
+      },
+      {
+        "id": "step-3",
+        "text": "If you set a block, try a selected social app. Return to your player and test the controls once more."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Find the moment you leave the book",
+        "body": "You miss a sentence, unlock the phone to rewind and see a message. By the time you return, the narrator has moved on. Try replaying the sentence from the Lock Screen. Apple supports media controls there, though the buttons you see depend on your player.\n\nIf your player only shows pause and play, pause before unlocking. In Libby, tap the backward button once to replay the previous 15 seconds. Return to the book and lock the phone again."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Give a short chapter a clear end",
+        "body": "Try a 20-minute listen. In Libby, open the sleep timer at the top right of the player. Choose a preset or move the Fine-tune slider to 20 minutes. Let the audio stop on its own so you can leave the phone face down.\n\nIf you need to hear the end of a scene, choose the end of the chapter instead. A sleep timer stops playback. It leaves every other app accessible."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Keep the player out of the block",
+        "body": "For a stronger boundary, choose individual apps in the Screen Time picker in Dying Soon. A whole category could include your audio player. Check the selection, then start a free 30-minute Block Now session.\n\nWith the 20-minute timer above, a block that starts at the same time will continue for another ten minutes after playback stops. Pick a different setup if you need immediate access then."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "What if the feed and audiobook are in the same app?",
+        "body": "An app block covers the whole app. Leave it available and try the Lock Screen controls or the player’s timer."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Do I need a blocker to try this?",
+        "body": "No. Start with one chapter using your current player and the Lock Screen. Add a block only if you keep leaving the player for another app."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/guide/iphone/access-features-from-the-lock-screen-iphcd5c65ccf/27/ios/27",
+        "label": "Apple on Lock Screen playback controls"
+      },
+      {
+        "id": "source-2",
+        "url": "https://help.libbyapp.com/en-us/6114.htm",
+        "label": "Libby on rewinding an audiobook"
+      },
+      {
+        "id": "source-3",
+        "url": "https://help.libbyapp.com/en-us/6049.htm",
+        "label": "Libby sleep timer settings"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/focus-mode-vs-app-blocking/",
+        "label": "Focus Is On but Apps Still Open? Add an App Block"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/app-blocker-short-break/",
+        "label": "Take a Short App Break Without Ending Your Blocking Routine"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/dying-soon/",
+        "label": "Dying Soon: Screen Time Limit"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/1bc5e85e43a4db3924ce.webp",
+    "figureAlt": "Dying Soon showing selected applications and their remaining screen time",
+    "figureCaption": "Review the selected apps before starting a block. Keep your player available.",
+    "figureWidth": 1284,
+    "figureHeight": 2778,
+    "i18n": {
+      "id": "stop-scrolling-during-audiobooks",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Test the setup before a long listen",
+        "chooseHeading": "Match the interruption to a control",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Stop Scrolling During Audiobooks on iPhone",
+        "shotHint": "Review the selected apps before starting a block. Keep your player available.",
+        "cell-0-0": "What happens",
+        "cell-0-1": "First thing to try",
+        "cell-0-2": "Check that it works",
+        "cell-1-0": "You miss one line",
+        "cell-1-1": "Use the backward control",
+        "cell-1-2": "The sentence plays again",
+        "cell-2-0": "You keep checking the time",
+        "cell-2-1": "Set a sleep timer",
+        "cell-2-2": "Playback ends at the chosen point",
+        "cell-3-0": "You open a feed out of habit",
+        "cell-3-1": "Block the feed app alone",
+        "cell-3-2": "The player still opens"
+      },
+      "photo": {
+        "alt": "Dying Soon showing selected applications and their remaining screen time",
+        "caption": "Review the selected apps before starting a block. Keep your player available."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/1bc5e85e43a4db3924ce.webp",
+      "width": 1284,
+      "height": 2778,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/dying-soon/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/1bc5e85e43a4db3924ce.webp",
+      "width": 1284,
+      "height": 2778,
+      "alt": "Dying Soon showing selected applications and their remaining screen time",
+      "hint": "Review the selected apps before starting a block. Keep your player available.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "dying-soon",
+      "name": "Dying Soon: Screen Time Limit",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/iphone-duplicates-missing-videos",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why iPhone Photos shows duplicate pictures but no videos",
+    "description": "Check whether Photos has finished indexing, find one video you imported twice and compare the copies before you merge or delete anything.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6769563339",
+    "direct": "Photos can find duplicate videos as well as pictures. After a large import, check whether both copies reached your library. Then give your locked iPhone time on power to scan them. A list of duplicate photos tells you little about a specific clip.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Note the recording date and clip length before opening another tool."
+      },
+      {
+        "id": "step-2",
+        "text": "If you use Phone Cleaner, open Storage Clean and check the duplicate videos for that pair."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare the beginning, ending and audio. Stop if either copy contains something you want to keep."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Find one clip you recognize",
+        "body": "Suppose you saved a 12-second birthday clip last year and imported an archive from a messaging app today. The library may put the new copy next to the original recording date. In Photos, go to Library, open Sort and Filter and choose Sort by Recently Added to check the latest import.\n\nFind a memorable frame, such as the moment the candles go out. Check that you can play it from two separate items in the library. One video visible in the library and again inside an album can be the same item."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check what Photos is still doing",
+        "body": "Apple describes two jobs. Photos indexes the library and then looks for duplicates. In Library, scroll to the bottom and look for an indexing message. Leave the phone locked and connected to power overnight. A large library can take a few days.\n\nIf you see Duplicates under Utilities, open it and look for the test clip. If the collection is missing, the scan could still be running or Photos may have found no matches."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Decide whether you have two versions",
+        "body": "Play the last second of each clip with sound on. A 12-second original with cheering and a silent 10-second edit are different versions, even if they start on the same frame. Keep the edit if you still need it.\n\nIf you use iCloud Photos, a deletion can reach your other synced devices. Make a separate backup of anything you need before removing a copy."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I import the archive again to restart the scan?",
+        "body": "Check the original import first. Another import can add more copies and make the test harder to interpret."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Does an empty scan mean every video is unique?",
+        "body": "No. It tells you only that the tool found no matches among the items it examined."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-us/102260",
+        "label": "Apple on indexing and duplicate detection"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/guide/iphone/find-recently-saved-photos-and-videos-iph120bd1b3b/27/ios/27",
+        "label": "Apple on finding recently added items"
+      },
+      {
+        "id": "source-3",
+        "url": "https://support.apple.com/en-us/104967",
+        "label": "Apple on deleting media with iCloud Photos"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/phone-cleaner-photo-video/id6769563339?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/review-duplicate-videos/",
+        "label": "Duplicate Videos on iPhone? Check Which Copy to Keep"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/video-compression-storage-copy/",
+        "label": "Compressed a Video but Storage Didn’t Shrink? Check Both Copies"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/vidkit/",
+        "label": "Phone Cleaner: Photo & Video"
+      }
+    ],
+    "figure": "/assets/guides/video-duplicate-groups-app.png",
+    "figureAlt": "Two identical test videos in a duplicate group with neither file selected",
+    "figureCaption": "Both clips in this example are 8 MB. Check the actual content before deciding what to keep.",
+    "figureWidth": 1206,
+    "figureHeight": 2622,
+    "i18n": {
+      "id": "iphone-duplicates-missing-videos",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Run a second check on the same pair",
+        "chooseHeading": "What the test clip tells you",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "iPhone Duplicates Missing Videos After an Import?",
+        "shotHint": "Both clips in this example are 8 MB. Check the actual content before deciding what to keep.",
+        "cell-0-0": "What you found",
+        "cell-0-1": "What it means",
+        "cell-0-2": "Next check",
+        "cell-1-0": "One library item",
+        "cell-1-1": "The second copy is unconfirmed",
+        "cell-1-2": "Check the import source",
+        "cell-2-0": "Two items and an indexing message",
+        "cell-2-1": "Photos is still working",
+        "cell-2-2": "Check again after charging",
+        "cell-3-0": "Two clips with different endings",
+        "cell-3-1": "The edits differ",
+        "cell-3-2": "Keep both for review",
+        "cell-4-0": "Two matching clips outside Duplicates",
+        "cell-4-1": "Photos has not grouped this pair",
+        "cell-4-2": "Compare the files manually"
+      },
+      "photo": {
+        "alt": "Two identical test videos in a duplicate group with neither file selected",
+        "caption": "Both clips in this example are 8 MB. Check the actual content before deciding what to keep."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/guides/video-duplicate-groups-app.png",
+      "width": 1206,
+      "height": 2622,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Video Cleanup test build with two sample clips, 2026-10-28"
+    },
+    "appScreen": {
+      "src": "/assets/guides/video-duplicate-groups-app.png",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Two identical test videos in a duplicate group with neither file selected",
+      "hint": "Both clips in this example are 8 MB. Check the actual content before deciding what to keep.",
+      "source": "Test build with sample files"
+    },
+    "taskGuide": {
+      "app": "vidkit",
+      "name": "Phone Cleaner: Photo & Video",
+      "rows": 4
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/youtube-double-captions-srt",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does YouTube show two sets of subtitles on my video?",
+    "description": "Toggle CC to find a second layer of subtitles. Learn when to upload a clean video with an SRT file and how to check the timing before release.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6770354079",
+    "direct": "Turn off CC in the YouTube player. If one set of words disappears and the other stays, open your original upload in a separate player with subtitles off. Words still visible there are probably part of the picture.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the final video locally with subtitles disabled. Confirm the test sentence is absent."
+      },
+      {
+        "id": "step-2",
+        "text": "In YouTube Studio, open Subtitles and choose the matching video and language."
+      },
+      {
+        "id": "step-3",
+        "text": "Upload the SRT with timing. Check a name, a number and the last spoken sentence."
+      },
+      {
+        "id": "step-4",
+        "text": "Preview the video with CC on and off on a phone. Make sure the text appears once when enabled."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use one sentence to identify each layer",
+        "body": "Pick a line with a distinctive name. Pause in the middle of it and toggle CC twice. Watch the words themselves. The position and font alone cannot tell you where a caption came from.\n\nSuppose your presenter says “Choose the blue brush.” A yellow line stays at the bottom with CC off. A second white line appears with CC on. If the yellow line also appears in the source picture, editing the uploaded caption track can only change the white line."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep one clean video for YouTube",
+        "body": "A separate subtitle track lets viewers hide the text or choose another available language. Export the final cut without visible captions. Keep a second copy with permanent text for places where you need the words to appear without a player control.\n\nIf the only copy you have contains permanent text, look for the editing project before deleting any subtitle tracks. Removing a track can take away a useful accessibility option while leaving the visible typo untouched."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Match the caption file to the final edit",
+        "body": "Imagine the first line starts at 12 seconds in the original cut. You remove a five-second introduction. That line should now begin near seven seconds. Export the timings again from the shorter cut. If only later lines arrive late, look for a cut between the last good line and the first bad one.\n\nYouTube accepts basic SubRip files in plain UTF-8. Treat the SRT as timed text. Keep a separate video export for animated highlights."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I fix a typo without exporting the video again?",
+        "body": "Yes, if the error is in the separate track. Correct that cue. Text already drawn into the picture requires a new video export."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Do I need an app to create an SRT?",
+        "body": "You can also type captions directly in YouTube Studio. Choose this route for a short clip if you have no caption file."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.google.com/youtube/answer/2734698?hl=en",
+        "label": "YouTube supported subtitle formats"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.google.com/youtube/answer/2734796?hl=en",
+        "label": "YouTube Studio caption upload instructions"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/subtitle-maker-just-captions/id6770354079",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/export-srt-subtitles-iphone/",
+        "label": "Export SRT Subtitles on iPhone for an Editable Caption Track"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/burn-captions-into-video-iphone/",
+        "label": "Burn Captions into an iPhone Video for Reliable Sharing"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/proof-srt-text-without-shifting-timing/",
+        "label": "Correct SRT Text Without Moving the Caption Timing"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/just-captions/",
+        "label": "Subtitle Maker: Just Captions"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/a1b367de2b6361ff4989-web-a1b367de2b63.webp",
+    "figureAlt": "Just Captions preview with words placed over the picture",
+    "figureCaption": "Words exported into the picture stay visible when the viewer turns closed captions off.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "youtube-double-captions-srt",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Test a clean upload before publishing",
+        "chooseHeading": "What changes when you turn CC off?",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Double captions on YouTube? Check the video and SRT",
+        "shotHint": "Words exported into the picture stay visible when the viewer turns closed captions off.",
+        "cell-0-0": "What disappears",
+        "cell-0-1": "Likely explanation",
+        "cell-0-2": "Next check",
+        "cell-1-0": "Both lines",
+        "cell-1-1": "One cue may contain repeated text",
+        "cell-1-2": "Open that cue in the subtitle editor",
+        "cell-2-0": "Only one line",
+        "cell-2-1": "A second layer is still visible",
+        "cell-2-2": "Inspect the clean source file",
+        "cell-3-0": "Neither line",
+        "cell-3-1": "Both may be in the picture",
+        "cell-3-2": "Check the source and any device caption overlay"
+      },
+      "photo": {
+        "alt": "Just Captions preview with words placed over the picture",
+        "caption": "Words exported into the picture stay visible when the viewer turns closed captions off."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/a1b367de2b6361ff4989-web-a1b367de2b63.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/just-captions/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/a1b367de2b6361ff4989-web-a1b367de2b63.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Just Captions preview with words placed over the picture",
+      "hint": "Words exported into the picture stay visible when the viewer turns closed captions off.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "just-captions",
+      "name": "Subtitle Maker: Just Captions",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/stitched-screenshots-reversed-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why are my stitched screenshots in reverse order on iPhone?",
+    "description": "Find out whether the photo picker or the layout reversed your screenshots. Test three images, then fix the order before saving a long image.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6810266264",
+    "direct": "Find the screenshot that starts the conversation. If it is last in the thumbnail strip, move it to the first position. If the strip is correct but the finished picture reads backward, check how the chosen layout places each image.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Choose a single vertical column so the preview has one reading direction."
+      },
+      {
+        "id": "step-2",
+        "text": "Look for the opening question at the top and the confirmation at the bottom."
+      },
+      {
+        "id": "step-3",
+        "text": "Inspect the joins at normal reading size. Crop duplicated lines from working copies if needed."
+      },
+      {
+        "id": "step-4",
+        "text": "Save the image and open the saved copy before sharing it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use a short sequence you can recognize",
+        "body": "Pick three screenshots from a single conversation. Find one distinct phrase near the top of each image. For example, the first asks about a time, the second suggests noon and the third confirms the place.\n\nRead the three clues in the editor’s thumbnail strip before checking the large preview. This separates a selection problem from a layout problem without using an export."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check which date Photos is using",
+        "body": "On iPhone, Photos can sort by the date an image was added or the date it was captured. A screenshot saved from another device this morning might show the earliest message in a conversation from last week.\n\nUse the conversation itself to establish the order. The newest item in your library may need to appear first. If you select one item at a time, watch for the selection numbers when the picker shows them."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Move thumbnails instead of shifting the crop",
+        "body": "In Combine Photos, press and hold a thumbnail, then drag it to the position you want. Moving a picture inside its frame changes which part is visible. Reordering the thumbnails changes where the screenshot belongs.\n\nFor a sequence that runs from bottom to top, start by moving the opening screenshot to the front. Then place the second one immediately after it. With three images the last one is now in place."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Should I select the newest screenshot first?",
+        "body": "Only if it contains the beginning of the sequence. Use the messages as your guide when capture dates and reading order disagree."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Can I fix an image I already exported?",
+        "body": "The saved JPEG or PNG contains one flat picture. Reopen the original screenshots for the easiest way to move individual frames."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-us/guide/iphone/iph2e66e2f2c/ios",
+        "label": "Apple on sorting photos by capture date or date added"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/combine-photos-stitch-grid/id6810266264",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/remove-repeated-seams-screenshot-stitch/",
+        "label": "Crop Repeated Headers Before Stitching Screenshots"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/share-long-text-thread-as-one-image/",
+        "label": "Share a Long Text Thread as One Image on iPhone"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/collage-maker/guides/combine-screenshots/",
+        "label": "How to combine screenshots into one image on iPhone"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/collage-maker/",
+        "label": "Combine Photos: Stitch & Grid"
+      }
+    ],
+    "figure": "/assets/product-pages/collage-maker/screen-1-web-86af4b13d79d.webp",
+    "figureAlt": "Combine Photos with a vertical preview and a strip of thumbnails underneath",
+    "figureCaption": "Compare the thumbnail order with the start of the thread. Move the first screenshot into place before saving.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "stitched-screenshots-reversed-iphone",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Check the final image from top to bottom",
+        "chooseHeading": "Identify where the sequence changed",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Fix Reversed Screenshots in an iPhone Stitch",
+        "shotHint": "Compare the thumbnail order with the start of the thread. Move the first screenshot into place before saving.",
+        "cell-0-0": "Thumbnail strip",
+        "cell-0-1": "Large preview",
+        "cell-0-2": "Next action",
+        "cell-1-0": "Place, noon, time",
+        "cell-1-1": "Place, noon, time",
+        "cell-1-2": "Reorder the thumbnails",
+        "cell-2-0": "Time, noon, place",
+        "cell-2-1": "Place above time",
+        "cell-2-2": "Choose a vertical layout and check the preview",
+        "cell-3-0": "Time, noon, place",
+        "cell-3-1": "Noon appears twice",
+        "cell-3-2": "Check the overlap between captures"
+      },
+      "photo": {
+        "alt": "Combine Photos with a vertical preview and a strip of thumbnails underneath",
+        "caption": "Compare the thumbnail order with the start of the thread. Move the first screenshot into place before saving."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/product-pages/collage-maker/screen-1-web-86af4b13d79d.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/collage-maker/"
+    },
+    "appScreen": {
+      "src": "/assets/product-pages/collage-maker/screen-1-web-86af4b13d79d.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Combine Photos with a vertical preview and a strip of thumbnails underneath",
+      "hint": "Compare the thumbnail order with the start of the thread. Move the first screenshot into place before saving.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "collage-maker",
+      "name": "Combine Photos: Stitch & Grid",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/count-alcohol-free-days-by-month",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to count alcohol-free days across several short streaks",
+    "description": "Add up alcohol-free days across a month, keep missing dates separate and check your total with a worked example from a 30-day calendar.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6811067941",
+    "direct": "Count each date you marked alcohol-free once, even if you recorded a drinking day in between. In a 30-day month with six drinking days and two blank dates, you can confirm 22 alcohol-free days.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Mark the first and last dates you want to include."
+      },
+      {
+        "id": "step-2",
+        "text": "Count the recorded alcohol-free dates in each row. Tally drinking days and blanks separately."
+      },
+      {
+        "id": "step-3",
+        "text": "Add the three totals and compare the result with the number of dates you included. If they differ, check the first and last rows for overlap."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Start with dates, then look at runs",
+        "body": "Imagine three alcohol-free days, a drinking day and another three alcohol-free days. At the end of that week your current streak is three. You recorded six alcohol-free days in total. Both numbers describe the same week.\n\nUse a paper calendar or the history in a tracker such as Sober Wins. The calculation works by hand. You only need the date and what you recorded for it."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep the edges of the month straight",
+        "body": "A calendar row can include dates from two months. Cover the dates outside the month you want to count. For an easier check, group the dates into blocks of seven starting on the first, regardless of the weekday.\n\nFor a month in progress, stop at the last complete day you want to review. If you are reviewing the first 12 days, your three counts should add up to 12. Leave future dates out."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Check the arithmetic before filling any gaps",
+        "body": "In the example below, add the middle column to get 22. The other column accounts for six drinking days and two unknown dates. The three counts add up to 30. Subtracting only the six drinking days would give 24 and silently count both blanks.\n\nIf you later confirm that one blank date was alcohol-free, change the total to 23 and reduce the unknown count to one. The number of dates stays the same."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I count a streak that began last month?",
+        "body": "Count only its dates inside this month. A run from March 29 through April 3 contributes three days to April."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if I started tracking in the middle of the month?",
+        "body": "Label your total with the dates you covered. You can report ten recorded alcohol-free days from June 15 through June 30 without making a claim about the first two weeks."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://www.nova.edu/guided-self-change/documents/TLFBAlcoholinstructions.pdf",
+        "label": "Nova Southeastern University guide to recording each calendar date"
+      },
+      {
+        "id": "source-2",
+        "url": "https://alcoholchange.org.uk/help-and-support/managing-your-drinking/dry-january/support/user-guide",
+        "label": "Alcohol Change UK on monthly and cumulative totals"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/sober-wins-sobriety-tracker/id6811067941?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/apps/sober-wins/guides/review-your-history/",
+        "label": "How to review your daily history in Sober Wins"
+      },
+      {
+        "id": "link-2",
+        "url": "/apps/sober-wins/guides/track-alcohol-free-days/",
+        "label": "How to track alcohol-free days on iPhone"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/sober-wins/",
+        "label": "Sober Wins: Sobriety Tracker"
+      }
+    ],
+    "figure": "/assets/sober-wins/screen-home.png",
+    "figureAlt": "Sober Wins daily check-in showing separate options for a drink or no alcohol",
+    "figureCaption": "Use the dated entries when you count. The current streak measures a different interval.",
+    "figureWidth": 1206,
+    "figureHeight": 2622,
+    "i18n": {
+      "id": "count-alcohol-free-days-by-month",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Make a monthly tally in three passes",
+        "chooseHeading": "A 30-day calendar with two missing entries",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Count Alcohol-Free Days in a Month Across Streaks",
+        "shotHint": "Use the dated entries when you count. The current streak measures a different interval.",
+        "cell-0-0": "Dates",
+        "cell-0-1": "Alcohol-free days",
+        "cell-0-2": "Other dates",
+        "cell-1-0": "1 to 7",
+        "cell-1-1": "5",
+        "cell-1-2": "1 drinking day and 1 blank",
+        "cell-2-0": "8 to 14",
+        "cell-2-1": "6",
+        "cell-2-2": "1 drinking day",
+        "cell-3-0": "15 to 21",
+        "cell-3-1": "4",
+        "cell-3-2": "2 drinking days and 1 blank",
+        "cell-4-0": "22 to 28",
+        "cell-4-1": "5",
+        "cell-4-2": "2 drinking days",
+        "cell-5-0": "29 and 30",
+        "cell-5-1": "2",
+        "cell-5-2": "None",
+        "cell-6-0": "Whole month",
+        "cell-6-1": "22",
+        "cell-6-2": "6 drinking days and 2 blanks"
+      },
+      "photo": {
+        "alt": "Sober Wins daily check-in showing separate options for a drink or no alcohol",
+        "caption": "Use the dated entries when you count. The current streak measures a different interval."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/sober-wins/screen-home.png",
+      "width": 1206,
+      "height": 2622,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/sober-wins/"
+    },
+    "appScreen": {
+      "src": "/assets/sober-wins/screen-home.png",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Sober Wins daily check-in showing separate options for a drink or no alcohol",
+      "hint": "Use the dated entries when you count. The current streak measures a different interval.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "sober-wins",
+      "name": "Sober Wins: Sobriety Tracker",
+      "rows": 6
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/mac-screen-recording-headphones-audio",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does my Mac screen recording lose the app sound when I plug in headphones?",
+    "description": "Run a short recording test to separate missing computer sound from a muted microphone on Mac. Check permissions and confirm the saved mix.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6820696330",
+    "direct": "If your voice is audible but the app goes silent when you use headphones, the microphone may have been picking up your speakers. Choose a recorder that can capture computer audio directly and select the microphone separately.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Connect the intended headset before choosing inputs."
+      },
+      {
+        "id": "step-2",
+        "text": "Use a window you can share and silence notifications. Get permission before recording other people."
+      },
+      {
+        "id": "step-3",
+        "text": "Play back all three segments from the saved file. Repeat the test after switching devices."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Find out which sound went missing",
+        "body": "Put on the headphones you will use during the demo. Play a local clip you made yourself and confirm that you can hear it. Now record a short sample without changing the audio devices.\n\nUse three distinct sounds. For the first five seconds, play the clip without speaking. Pause it and count aloud for five seconds. Finally, resume the clip and speak over it for five more seconds. Stop recording before you listen."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check the recorder and macOS separately",
+        "body": "Open the recorder’s audio settings. Check the selected input by name. A headset microphone and the microphone built into your Mac are different inputs. Turn on computer audio if the recorder offers it.\n\nIn System Settings, open Privacy & Security. Check Microphone for the recorder. Then check Screen & System Audio Recording or the equivalent screen recording setting on your version of macOS. Grant access only to the recorder you intend to use.\n\nA permission allows capture. You still need to choose the right source in the app. If your recording controls offer only a microphone, check whether another available recorder supports computer audio on your Mac."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Use the third segment to set the balance",
+        "body": "Listen to the saved file at a comfortable, fixed playback volume. If the spoken count is clear alone but disappears under the clip, lower the computer audio level in the recorder and repeat the sample. Changing headphone volume alone does not tell you how loud the saved mix will be.\n\nFor a camera demo in CamRecorder, pick Window + Camera and check that your camera image leaves the controls visible. Use the separate microphone and computer volume controls to adjust the mix."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I recover a missing voice from a silent recording?",
+        "body": "Check for a separate audio file or another recorded track. If the microphone was never captured, raising the volume cannot restore it."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Do I need to turn on echo cancellation?",
+        "body": "Try the headphone test first. Echo cancellation may help in some rooms, but it cannot supply a missing audio source."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-us/102618",
+        "label": "Apple screen recording options on Mac"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/guide/mac-help/mchld6aa7d23/mac",
+        "label": "Apple screen and system audio permissions"
+      },
+      {
+        "id": "source-3",
+        "url": "https://support.apple.com/guide/mac-help/control-access-to-the-microphone-on-mac-mchla1b1e1fe/mac",
+        "label": "Apple microphone permissions"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/camrecorder-camera-recorder/id6820696330?platform=mac",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/tutorials/record-screen-and-camera-mac/",
+        "label": "Record your screen. Keep yourself in the picture."
+      },
+      {
+        "id": "link-2",
+        "url": "/apps/camrecorder/",
+        "label": "CamRecorder: Camera Recorder"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/0a703636cda891f06179-web-0a703636cda8.webp",
+    "figureAlt": "CamRecorder on Mac showing the recording panel beside the desktop",
+    "figureCaption": "Check the chosen window and audio sources in a short recording before you start the full demo.",
+    "figureWidth": 2560,
+    "figureHeight": 1600,
+    "i18n": {
+      "id": "mac-screen-recording-headphones-audio",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Run a last check before the full demo",
+        "chooseHeading": "Read the 15-second test",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Mac screen recording has no audio with headphones",
+        "shotHint": "Check the chosen window and audio sources in a short recording before you start the full demo.",
+        "cell-0-0": "What you hear",
+        "cell-0-1": "Check first",
+        "cell-0-2": "Retest",
+        "cell-1-0": "Only your count",
+        "cell-1-1": "Computer audio capture",
+        "cell-1-2": "Play the clip without speaking",
+        "cell-2-0": "Only the clip",
+        "cell-2-1": "Selected microphone and permission",
+        "cell-2-2": "Pause the clip and count",
+        "cell-3-0": "Both, with an echo",
+        "cell-3-1": "Speaker pickup or duplicate monitoring",
+        "cell-3-2": "Keep headphones connected and disable one extra audio path"
+      },
+      "photo": {
+        "alt": "CamRecorder on Mac showing the recording panel beside the desktop",
+        "caption": "Check the chosen window and audio sources in a short recording before you start the full demo."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/0a703636cda891f06179-web-0a703636cda8.webp",
+      "width": 2560,
+      "height": 1600,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/camrecorder/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/0a703636cda891f06179-web-0a703636cda8.webp",
+      "width": 2560,
+      "height": 1600,
+      "alt": "CamRecorder on Mac showing the recording panel beside the desktop",
+      "hint": "Check the chosen window and audio sources in a short recording before you start the full demo.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "camrecorder",
+      "name": "CamRecorder: Camera Recorder",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/preview-retro-filters-before-paying",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to compare four retro filters on one iPhone photo for free",
+    "description": "Try four retro looks on one photo without paying. Compare a bright sign, a dark shadow and a familiar color before deciding whether to export.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6779689980",
+    "direct": "You can preview all four Y2K Cam filters on an existing photo for free. Before choosing one, pick three details in the original and check those same details in every preview. Saving a filtered import requires paid access.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Write the four filter names down and circle the detail that matters most."
+      },
+      {
+        "id": "step-2",
+        "text": "Check the same original against every look before moving to the next detail."
+      },
+      {
+        "id": "step-3",
+        "text": "Revisit your two favorites in reverse order. Pick the one you still prefer, or keep the original."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose a photo that can settle the question",
+        "body": "Try a street photo with a bright shop sign, a dark coat and a red bicycle. The sign gives you letters to read. The coat gives you a seam to follow. The bicycle gives you a color you remember.\n\nLook at the original first. If you already struggle to read the sign, choose a larger detail. A good test starts with something you can clearly see."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Compare one detail at a time",
+        "body": "Import the photo and try HoneyShot 7, DuskCam 5, Milky 55 and FlashPop 30. On the first pass, look only at the sign. Count how many letters you can read. Return to the original before you switch to the next look.\n\nOn a second pass, follow the coat seam from the shoulder to the sleeve. On a third, decide whether you like what happened to the red paint. Keep screen brightness and viewing distance steady."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Let the subject break a tie",
+        "body": "Imagine one preview keeps all six letters but loses the coat seam. Another keeps the seam but leaves four letters clear. For a memory of the shop, choose the readable sign. For a portrait of the person in the coat, the seam might matter more.\n\nIf neither preview improves the photo for you, stop there. For another free comparison, open the original in Apple Photos, tap Edit and try the built-in filters. Tap Cancel to leave the photo as it was."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I use a free camera shot to save an imported photo?",
+        "body": "The ten free captures apply to new photos. Exporting an edited import requires Monthly or Lifetime access."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will every filter give me the same result on a second picture?",
+        "body": "Try another preview. A dim indoor photo can lose different details from the sunny street scene you tested."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://apps.apple.com/us/app/y2k-cam-ccd-digital-camera/id6779689980",
+        "label": "Y2K Cam preview and export options on the App Store"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/en-gb/102443",
+        "label": "Apple on trying and cancelling a photo edit"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/y2k-cam-ccd-digital-camera/id6779689980",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/add-ccd-look-to-existing-iphone-photo/",
+        "label": "Apply a CCD Digicam Look to an Existing iPhone Photo"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/shoot-orange-date-stamp-iphone-photos/",
+        "label": "Take iPhone Photos With an Orange Digicam Date Stamp"
+      },
+      {
+        "id": "link-3",
+        "url": "/apps/retrophone/",
+        "label": "Y2K Cam: CCD Digital Camera"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/f8e75537890a2cbe8f.webp",
+    "figureAlt": "Y2K Cam preview with camera styles below a sunset photograph",
+    "figureCaption": "Use one photo for the entire comparison. Check the same patch of sky and the darkest shadow.",
+    "figureWidth": 1320,
+    "figureHeight": 2868,
+    "i18n": {
+      "id": "preview-retro-filters-before-paying",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Make a shortlist without exporting",
+        "chooseHeading": "A quick scorecard for one photo",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Preview Four Retro Filters on One iPhone Photo for Free",
+        "shotHint": "Use one photo for the entire comparison. Check the same patch of sky and the darkest shadow.",
+        "cell-0-0": "Detail",
+        "cell-0-1": "Example in the original",
+        "cell-0-2": "What to write down for each filter",
+        "cell-1-0": "Shop sign",
+        "cell-1-1": "Six clear letters",
+        "cell-1-2": "Number still readable",
+        "cell-2-0": "Coat sleeve",
+        "cell-2-1": "One continuous seam",
+        "cell-2-2": "Clear, faint or lost",
+        "cell-3-0": "Bicycle",
+        "cell-3-1": "Familiar red paint",
+        "cell-3-2": "Keep or change the color"
+      },
+      "photo": {
+        "alt": "Y2K Cam preview with camera styles below a sunset photograph",
+        "caption": "Use one photo for the entire comparison. Check the same patch of sky and the darkest shadow."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/f8e75537890a2cbe8f.webp",
+      "width": 1320,
+      "height": 2868,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/retrophone/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/f8e75537890a2cbe8f.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Y2K Cam preview with camera styles below a sunset photograph",
+      "hint": "Use one photo for the entire comparison. Check the same patch of sky and the darkest shadow.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "retrophone",
+      "name": "Y2K Cam: CCD Digital Camera",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/live-photo-blink-sharp-frame",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Someone blinked in my iPhone Live Photo. How do I save a sharper frame?",
+    "description": "Compare nearby frames to find open eyes without motion blur. Choose a new key photo or save a separate still while keeping the original.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6823122882",
+    "direct": "Look just before the eyelids start to close and just after they open again. Check both eyes and the outline of the face. The first frame with open eyes can still be blurry if the person was turning.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Let the Live Photo download from iCloud if needed. Open Extract Source Frame in Live Photo to Video."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose the original and use Previous frame or Next frame to compare the moments around the blink."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the selected frame. If automatic saving is enabled, find the still in Photos and compare it with the original."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Start in Photos before saving anything",
+        "body": "Open the Live Photo in Photos on your iPhone. Tap Edit, then the Live Photo control. Drag the white frame along the strip. Look for a moment when the person has stopped moving and everyone else still looks natural.\n\nIf you only want that moment to appear when you browse your library, choose Make Key Photo and finish the edit. To leave the original cover alone, cancel the edit after locating the moment and use a separate frame export."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Compare three nearby expressions",
+        "body": "Imagine a child turning toward the camera. Just before the blink, both eyes are open but the glasses have a double edge. When the eyes reopen, the glasses are sharp but another person is looking down. A few frames later, both faces are still and looking forward. That last frame is the stronger candidate.\n\nUse a stationary detail such as a door frame to judge the blur. If it stays sharp while the face smears, look for a pause in the subject’s movement. If the entire scene smears, search for a point where the camera settled."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Check the actual picture you will share",
+        "body": "An extracted still uses the resolution of the selected motion frame. Its dimensions can differ from the original key photo. Compare both pictures at the same display size, then zoom in on the eyes and hair.\n\nIf the new picture looks soft only after a tight crop, try a wider portrait. Keep the uncropped frame until you see how the final copy looks at the size you plan to use."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Will slowing down the clip create a sharper frame?",
+        "body": "No. Trim and speed settings do not change the source frame saved by the extraction tool."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if no frame has everyone looking at the camera?",
+        "body": "A frame export saves one instant. It cannot combine expressions from different moments or recreate missing detail."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-us/104966",
+        "label": "Apple instructions for changing a Live Photo key photo"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/guide/iphone/iphd8dbb3291/ios",
+        "label": "Apple guide to editing Live Photos on iPhone"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/save-two-frames-from-one-live-photo-iphone/",
+        "label": "Save Two Frames From One Live Photo on iPhone"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/live-photo-to-still-jpeg-iphone/",
+        "label": "Save an iPhone Live Photo as a Still JPEG"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/live-photo-to-video-keep-sound-iphone/",
+        "label": "Turn a Live Photo Into a Video With Sound"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/livephoto/",
+        "label": "Live Photo to Video: 4K"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/5d1ca9d1ec171979ee.webp",
+    "figureAlt": "Live Photo frame selection with a preview and a strip of motion frames",
+    "figureCaption": "Move one frame at a time around the expression you want. Check the eyes at full size.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "live-photo-blink-sharp-frame",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Save a separate still without changing the cover",
+        "chooseHeading": "Choose the result you need",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Fix a blink in a Live Photo and save a sharper frame",
+        "shotHint": "Move one frame at a time around the expression you want. Check the eyes at full size.",
+        "cell-0-0": "Goal",
+        "cell-0-1": "Action",
+        "cell-0-2": "What to verify",
+        "cell-1-0": "Change the library cover",
+        "cell-1-1": "Make Key Photo in Photos",
+        "cell-1-2": "The preferred expression appears before playback",
+        "cell-2-0": "Send a different still",
+        "cell-2-1": "Extract one source frame",
+        "cell-2-2": "The original Live Photo still plays",
+        "cell-3-0": "Keep the whole expression",
+        "cell-3-1": "Share a video copy",
+        "cell-3-2": "The blink and movement remain in the clip"
+      },
+      "photo": {
+        "alt": "Live Photo frame selection with a preview and a strip of motion frames",
+        "caption": "Move one frame at a time around the expression you want. Check the eyes at full size."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/5d1ca9d1ec171979ee.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/livephoto/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/5d1ca9d1ec171979ee.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Live Photo frame selection with a preview and a strip of motion frames",
+      "hint": "Move one frame at a time around the expression you want. Check the eyes at full size.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "livephoto",
+      "name": "Live Photo to Video: 4K",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/transparent-png-white-after-sharing",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does my transparent PNG turn white after I send it?",
+    "description": "Compare the saved PNG with the received file on two colored backgrounds. Learn when a white preview is harmless and when to export again.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6839203184",
+    "direct": "Place the saved PNG over a bright color, then repeat with the file you received. If both show the color outside the subject, the white area came from the viewer. If only the received copy shows a white rectangle, check what happened during sharing.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original photo and remove its background. Inspect small gaps and handles."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a transparent background and export a PNG. Keep the white listing image in a separate file."
+      },
+      {
+        "id": "step-3",
+        "text": "Run the two-color test on the saved copy."
+      },
+      {
+        "id": "step-4",
+        "text": "Send it as a file attachment and check the downloaded copy on the receiving device."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test a corner and an opening in the subject",
+        "body": "Use any slide or image editor that lets you place a photo over a colored rectangle. A picture of a mug works well. Check the outside corners of the picture and the space inside the handle.\n\nChange the rectangle from dark blue to bright yellow. Both colors should show through the empty areas. A fixed white patch inside the handle means the cutout still includes part of the old background."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Separate a solid background from a white fringe",
+        "body": "PNG supports transparency, but a PNG can also contain a completely opaque white background. Choosing a white swatch before saving makes the white area part of the image.\n\nIf the corners change color correctly but a thin pale outline remains around the mug, inspect the cutout edge. Use a small erase brush to remove stray background pixels. Restore any part of the handle you accidentally removed."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Trace the copy that changed",
+        "body": "Send the original PNG to yourself using the same route as before. Download the attachment into a separate folder. Test that file rather than taking a screenshot of the message preview.\n\nCompare the file types. JPEG cannot retain transparency. If the received file is still a PNG but contains a white rectangle, the image may have been placed on white before it was saved again."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I rename a JPG to PNG to bring the transparency back?",
+        "body": "No. The JPEG contains no transparency information. Return to the cutout or remove the background again."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if a shopping site always shows white?",
+        "body": "Check its image requirements. If it displays every listing on white, keep a separate transparent master for other uses."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Image_types",
+        "label": "MDN guide to image formats and transparency"
+      },
+      {
+        "id": "source-2",
+        "url": "https://www.w3.org/TR/png-3/",
+        "label": "W3C PNG specification on alpha channels"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/easy-background-remover/id6839203184",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/photograph-white-product-on-white-background-iphone/",
+        "label": "Photograph a White Product on a White Background With iPhone"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/batch-white-background-product-photos-iphone/",
+        "label": "Batch White Background Product Photos on iPhone"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/square-ebay-listing-photos-without-cropping-iphone/",
+        "label": "Make Square eBay Listing Photos Without Cropping"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/cutout/",
+        "label": "White Background Photo Cutout"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/227d8fd84913cd2ace4b.webp",
+    "figureAlt": "Cutout editor showing the background color control beneath a mug",
+    "figureCaption": "Use a contrasting background to check the outline. Return to transparency before saving the PNG.",
+    "figureWidth": 1320,
+    "figureHeight": 2868,
+    "i18n": {
+      "id": "transparent-png-white-after-sharing",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Make a fresh transparent copy",
+        "chooseHeading": "What the two copies reveal",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Transparent PNG Looks White After Sharing? Test It",
+        "shotHint": "Use a contrasting background to check the outline. Return to transparency before saving the PNG.",
+        "cell-0-0": "Saved copy",
+        "cell-0-1": "Received copy",
+        "cell-0-2": "Where to look",
+        "cell-1-0": "Colors show through",
+        "cell-1-1": "Colors show through",
+        "cell-1-2": "The viewer uses a white canvas",
+        "cell-2-0": "Corners stay white",
+        "cell-2-1": "Corners stay white",
+        "cell-2-2": "Check the background before export",
+        "cell-3-0": "Colors show through",
+        "cell-3-1": "Solid white rectangle",
+        "cell-3-2": "Check the sharing or upload step",
+        "cell-4-0": "Thin white outline",
+        "cell-4-1": "Same outline",
+        "cell-4-2": "Refine the subject edge"
+      },
+      "photo": {
+        "alt": "Cutout editor showing the background color control beneath a mug",
+        "caption": "Use a contrasting background to check the outline. Return to transparency before saving the PNG."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/227d8fd84913cd2ace4b.webp",
+      "width": 1320,
+      "height": 2868,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/cutout/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/227d8fd84913cd2ace4b.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Cutout editor showing the background color control beneath a mug",
+      "hint": "Use a contrasting background to check the outline. Return to transparency before saving the PNG.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "cutout",
+      "name": "White Background Photo Cutout",
+      "rows": 4
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/external-mic-drum-audio-drift",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why does my external mic match the first drum hit but miss the last one?",
+    "description": "Compare three drum hits across one take. Use the timing differences to tell a fixed audio delay from gradual drift or a sudden edit.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6840921653",
+    "direct": "Measure the difference between the stick touching the drum and the sound of that hit near both ends of the take. If the delay grows, sliding the entire recording earlier will fix one point and leave another out of time.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Match the same take using shared camera and microphone sound."
+      },
+      {
+        "id": "step-2",
+        "text": "Listen to the external microphone alone so a doubled hit cannot hide the timing."
+      },
+      {
+        "id": "step-3",
+        "text": "Repeat the same three checks on the saved copy. Keep both originals."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose hits you can identify twice",
+        "body": "Start with the uncut camera video and the separate microphone recording. Keep the camera sound available. It gives you a reference when two snare hits look almost identical in a waveform.\n\nChoose a distinctive hit after a pause. Find where the stick makes contact, then locate the beginning of that sound on the external recording. Avoid the tallest peak if it comes after the attack. For each later test, use the same drum and the same way of identifying contact."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Subtract the first delay from the last",
+        "body": "Write a positive number when the sound comes late and a negative number when it comes early. Imagine the first hit sounds 20 milliseconds late and a hit five minutes later sounds 200 milliseconds late. The delay has grown by 180 milliseconds.\n\nMove the entire track 20 milliseconds earlier and that last hit is still 180 milliseconds late. At 30 frames per second, each frame lasts about 33 milliseconds. That remaining gap is a little over five frames. Treat a difference smaller than your measurement precision with caution."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Use the middle hit to choose a repair",
+        "body": "At the halfway point, steady drift in this example would put the sound roughly 110 milliseconds late. If the middle hit is still near 20 milliseconds, sample a few more hits after it. A sudden change near a cut calls for checking that edit first.\n\nIf you confirm steady drift, work on a copy. An audio editor that can change duration while preserving pitch may help. Measure the interval between matching hits. Leading silence can make the total file lengths misleading. Listen for softened drum attacks after stretching."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can matching waveforms fix every timing problem?",
+        "body": "Matching can locate common sounds. It cannot establish that two devices ran at the same speed throughout the take."
+      },
+      {
+        "id": "faq-2",
+        "heading": "What if the camera never recorded sound?",
+        "body": "Use a visible clap or drum strike for manual alignment in an editor. Automatic waveform matching needs sound in both recordings."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/guide/final-cut-pro/verc1fabc30/mac",
+        "label": "Apple guide to synchronizing clips with audio waveforms"
+      },
+      {
+        "id": "source-2",
+        "url": "https://manual.audacityteam.org/man/change_tempo.html",
+        "label": "Audacity guide to changing audio length while preserving pitch"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-sync-for-video/id6840921653",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/apps/audio-sync/",
+        "label": "Audio Sync for Video"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/iphone-video-audio-drifts-out-of-sync/",
+        "label": "iPhone Video Audio Drifts Out of Sync After Import?"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/video-speed-vs-frame-rate/",
+        "label": "Want a Faster Video? Playback Speed and FPS Do Different Jobs"
+      }
+    ],
+    "figure": "/assets/apps/screenshots/audio-sync-01.webp",
+    "figureAlt": "Audio Sync showing microphone input options and the saved video control",
+    "figureCaption": "Compare the saved copy with the original at several points in the same take.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "external-mic-drum-audio-drift",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Check a new alignment before saving",
+        "chooseHeading": "Three timing patterns in milliseconds",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "External mic drifting out of sync? Test three drum hits",
+        "shotHint": "Compare the saved copy with the original at several points in the same take.",
+        "cell-0-0": "First, middle and last delays",
+        "cell-0-1": "What the pattern suggests",
+        "cell-0-2": "Next test",
+        "cell-1-0": "80, 80, 80",
+        "cell-1-1": "Constant delay",
+        "cell-1-2": "Move sound earlier by 80 ms and replay",
+        "cell-2-0": "20, 110, 200",
+        "cell-2-1": "Growing delay",
+        "cell-2-2": "Compare the intervals between hits",
+        "cell-3-0": "20, 20, 200",
+        "cell-3-1": "Possible sudden jump",
+        "cell-3-2": "Find the first hit where the delay changes"
+      },
+      "photo": {
+        "alt": "Audio Sync showing microphone input options and the saved video control",
+        "caption": "Compare the saved copy with the original at several points in the same take."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/screenshots/audio-sync-01.webp",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/audio-sync/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/screenshots/audio-sync-01.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Audio Sync showing microphone input options and the saved video control",
+      "hint": "Compare the saved copy with the original at several points in the same take.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "audio-sync",
+      "name": "Audio Sync for Video",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/4x6-to-8x10-crop-loss",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How much of a 4 × 6 photo gets cut off in an 8 × 10 print?",
+    "description": "See exactly how much of a 4 × 6 photo an 8 × 10 print trims. Compare the crop with the border width needed to keep every face in the frame.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6822865782",
+    "direct": "A portrait that fits a 4 × 6 print loses one sixth of its height when it fills an 8 × 10 print. A centered crop takes half that loss from each end. To keep the entire photo, allow about two thirds of an inch of white space on each side.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check that the starting photo really has the same shape as a 4 × 6 print. A phone original may be wider."
+      },
+      {
+        "id": "step-2",
+        "text": "Preview a crop that is four units wide and five tall. Move the frame to protect faces and feet."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare it with a version fitted inside the sheet with borders. Check the final print preview before ordering."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "See the missing strip before ordering",
+        "body": "Imagine an 8-inch-wide enlargement of your 4 × 6 portrait. To keep its original shape, the enlargement would be 12 inches tall. An 8 × 10 sheet has room for only 10 of those inches.\n\nA centered crop takes one inch from each end. Move the crop up to save a person’s hair at the expense of the bottom edge. A landscape print loses width instead."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Check a real file in pixels",
+        "body": "Start with a portrait that measures 3000 × 4500 pixels. Keep its full width and multiply 3000 by 10, then divide by 8. The new height is 3750 pixels.\n\nThe difference is 750 pixels. A centered crop removes 375 pixels from each end. If a face begins just 200 pixels below the top edge, that crop will cut into it. Shift the crop or keep the whole frame with borders."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Calculate the border instead",
+        "body": "Fit the picture to the 10-inch height. Its width becomes 10 × 4 ÷ 6, or about 6.67 inches. Split the remaining 1.33 inches between the two sides.\n\nAt 300 pixels per inch, the image occupies 2000 × 3000 pixels on a 2400 × 3000 canvas. Each side gets a 200-pixel border."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Can I keep the full picture without borders?",
+        "body": "An 8 × 12 print has the same shape as a 4 × 6. It is an option if you can change the paper and frame."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Does selecting 300 DPI solve this?",
+        "body": "No. The paper proportions determine the crop. A printer may also enlarge the file slightly for borderless printing."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://support.apple.com/en-ca/guide/iphone/iph0f3ebb1dd/ios",
+        "label": "Apple on cropping photos to a preset ratio"
+      },
+      {
+        "id": "source-2",
+        "url": "https://superutils.com/guides/4x6-photo-size/",
+        "label": "Illustrated comparison of filling the paper and fitting with borders"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/dpi-photo-print-prep/id6822865782",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/guides/8x10-print-crop-effective-ppi/",
+        "label": "Check Photo Resolution After an 8 × 10 Crop"
+      },
+      {
+        "id": "link-2",
+        "url": "/guides/same-photo-multiple-print-sizes/",
+        "label": "Prepare One Photo for Several Print Sizes on iPhone"
+      },
+      {
+        "id": "link-3",
+        "url": "/guides/photo-white-border-mm/",
+        "label": "Adding a White Photo Border? Count It Inside the Paper Size"
+      },
+      {
+        "id": "link-4",
+        "url": "/apps/dpi/",
+        "label": "DPI: Photo Print Prep"
+      }
+    ],
+    "figure": "/assets/apps/6822865782-3.jpg",
+    "figureAlt": "DPI export verification with separate saved file dimensions",
+    "figureCaption": "Check the pixel dimensions of each saved copy before selecting a paper size at checkout.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "4x6-to-8x10-crop-loss",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Compare both versions before you commit",
+        "chooseHeading": "Three ways to print the same portrait",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "4×6 to 8×10 Crop Loss and Border Width Explained",
+        "shotHint": "Check the pixel dimensions of each saved copy before selecting a paper size at checkout.",
+        "cell-0-0": "Paper and fit",
+        "cell-0-1": "Visible picture area",
+        "cell-0-2": "Trade-off",
+        "cell-1-0": "4 × 6 full sheet",
+        "cell-1-1": "4 × 6 inches",
+        "cell-1-2": "Original shape",
+        "cell-2-0": "8 × 10 filled",
+        "cell-2-1": "8 × 10 inches",
+        "cell-2-2": "One sixth of the original height is lost",
+        "cell-3-0": "8 × 10 with borders",
+        "cell-3-1": "About 6.67 × 10 inches",
+        "cell-3-2": "About 0.67 inch per side"
+      },
+      "photo": {
+        "alt": "DPI export verification with separate saved file dimensions",
+        "caption": "Check the pixel dimensions of each saved copy before selecting a paper size at checkout."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/6822865782-3.jpg",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/dpi/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/6822865782-3.jpg",
+      "width": 1290,
+      "height": 2796,
+      "alt": "DPI export verification with separate saved file dimensions",
+      "hint": "Check the pixel dimensions of each saved copy before selecting a paper size at checkout.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "dpi",
+      "name": "DPI: Photo Print Prep",
+      "rows": 3
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
+  },
+  {
+    "slug": "guides/hop-town-fill-fridge-with-earned-coins",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to fill a Hop Town fridge without buying coins",
+    "description": "Plan a three-item fridge display using coins earned from tile matches. Check shop prices, work out what you still need and save a snapshot.",
+    "published": "2026-12-18",
+    "reviewed": "2026-12-18",
+    "appId": "6820699302",
+    "direct": "Choose a three-slot fridge and count the empty spaces. Place any virtual beers you already own first. For the remaining spaces, add the shop prices and subtract your coin balance. You can earn the difference by playing.",
+    "cards": [],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Place the two new collectibles in the empty slots and check all three labels."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Snapshot and choose a format. Save the image to Photos or choose a destination with Share."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the saved image and check that all three items fit inside the frame."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose the display before spending coins",
+        "body": "Hop Town is an iPhone puzzle game for adults. All 313 beers are virtual collectibles. A small fridge displays three at a time, so you can finish a display long before completing a town or the full collection.\n\nStart with a theme you can assemble from the stock you see. Try three labels in different colors or three items from the same town. If one favorite is already in your collection, put it in the center and shop for the two outside spaces."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Work out how many coins are missing",
+        "body": "Suppose you have 60 coins and two empty slots. The items you want cost 40 and 55 coins. Together they cost 95, so you need 35 more. These are sample numbers. Use the prices in your own shop.\n\nBuy the 40-coin item first and you have 20 left. The other item costs 55, which leaves the same gap of 35. Recheck the price and availability when you return to the shop."
+      },
+      {
+        "id": "detail-3",
+        "heading": "Keep the next few runs simple",
+        "body": "Match three identical food tiles and finish stages to earn coins. A run has 18 stages. Starting again at stage one leaves your collection and balance on the device. Check the balance after each run instead of assuming you will earn a fixed amount.\n\nIf an item sells out, you can wait for stock to refresh. Spending coins to speed up an eligible restock reduces the balance available for the item itself."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "heading": "Do I have to watch ads to earn coins?",
+        "body": "No. You can earn coins from play. Rewarded ads offer optional bonuses."
+      },
+      {
+        "id": "faq-2",
+        "heading": "Will the snapshot restore my collection on another phone?",
+        "body": "No. A snapshot saves an image. Game progress stays on the device. Keep the original app and device while checking any move to another phone."
+      }
+    ],
+    "sources": [
+      {
+        "id": "source-1",
+        "url": "https://apps.apple.com/us/app/hop-town-beer-tile-match/id6820699302",
+        "label": "Hop Town gameplay and purchase options on the App Store"
+      },
+      {
+        "id": "source-2",
+        "url": "https://support.apple.com/en-us/108096",
+        "label": "Apple on consumable game currency and purchase recovery"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/hop-town-beer-tile-match/id6820699302",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "link-1",
+        "url": "/apps/hop-town/",
+        "label": "Hop Town: Beer & Tile Match"
+      },
+      {
+        "id": "link-2",
+        "url": "/beer-fridge/support/",
+        "label": "Hop Town support"
+      }
+    ],
+    "figure": "/assets/apps/6820699302-2.jpg",
+    "figureAlt": "Hop Town fridge with three virtual bottles on display",
+    "figureCaption": "Use the three visible slots as a small collection goal.",
+    "figureWidth": 1290,
+    "figureHeight": 2796,
+    "i18n": {
+      "id": "hop-town-fill-fridge-with-earned-coins",
+      "diagram": {},
+      "ui": {
+        "stepsHeading": "Save a picture of the finished fridge",
+        "chooseHeading": "A sample budget for two empty slots",
+        "choose": "Compare",
+        "steps": "Instructions",
+        "details": "Troubleshooting",
+        "searchTitle": "Fill a Hop Town Fridge With Earned Coins",
+        "shotHint": "Use the three visible slots as a small collection goal.",
+        "cell-0-0": "Point in the game",
+        "cell-0-1": "Coin balance",
+        "cell-0-2": "Still needed",
+        "cell-1-0": "Before spending",
+        "cell-1-1": "60",
+        "cell-1-2": "35 for both items",
+        "cell-2-0": "After buying the first item",
+        "cell-2-1": "20",
+        "cell-2-2": "35 for the second item",
+        "cell-3-0": "After earning 35 more coins",
+        "cell-3-1": "55",
+        "cell-3-2": "Enough for the second item",
+        "cell-4-0": "After buying the second item",
+        "cell-4-1": "0",
+        "cell-4-2": "Both slots can be filled"
+      },
+      "photo": {
+        "alt": "Hop Town fridge with three virtual bottles on display",
+        "caption": "Use the three visible slots as a small collection goal."
+      }
+    },
+    "photoExample": {
+      "src": "/assets/apps/6820699302-2.jpg",
+      "width": 1290,
+      "height": 2796,
+      "kind": "app-instruction",
+      "provenance": "Space Sheep Studio. Screenshot from the published product gallery at /apps/hop-town/"
+    },
+    "appScreen": {
+      "src": "/assets/apps/6820699302-2.jpg",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Hop Town fridge with three virtual bottles on display",
+      "hint": "Use the three visible slots as a small collection goal.",
+      "source": "App screenshot"
+    },
+    "taskGuide": {
+      "app": "hop-town",
+      "name": "Hop Town: Beer & Tile Match",
+      "rows": 4
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true
   }
 ]

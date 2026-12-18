@@ -2024,6 +2024,150 @@
       "locales": [],
       "translation_date": "2026-12-18",
       "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "iphone-most-compatible-still-mov",
+      "slug": "guides/iphone-most-compatible-still-mov",
+      "component": "article-iphone-most-compatible-still-mov",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "open-iphone-heic-windows",
+      "slug": "guides/open-iphone-heic-windows",
+      "component": "article-open-iphone-heic-windows",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "mp3-upload-rejected-voice-memo",
+      "slug": "guides/mp3-upload-rejected-voice-memo",
+      "component": "article-mp3-upload-rejected-voice-memo",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "pdf-watermark-two-names-on-one-copy",
+      "slug": "guides/pdf-watermark-two-names-on-one-copy",
+      "component": "article-pdf-watermark-two-names-on-one-copy",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "pdf-scan-files-sort-1-10-2",
+      "slug": "guides/pdf-scan-files-sort-1-10-2",
+      "component": "article-pdf-scan-files-sort-1-10-2",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "compare-foundation-shades-iphone-mirror",
+      "slug": "guides/compare-foundation-shades-iphone-mirror",
+      "component": "article-compare-foundation-shades-iphone-mirror",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "stop-scrolling-during-audiobooks",
+      "slug": "guides/stop-scrolling-during-audiobooks",
+      "component": "article-stop-scrolling-during-audiobooks",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "iphone-duplicates-missing-videos",
+      "slug": "guides/iphone-duplicates-missing-videos",
+      "component": "article-iphone-duplicates-missing-videos",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "youtube-double-captions-srt",
+      "slug": "guides/youtube-double-captions-srt",
+      "component": "article-youtube-double-captions-srt",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "stitched-screenshots-reversed-iphone",
+      "slug": "guides/stitched-screenshots-reversed-iphone",
+      "component": "article-stitched-screenshots-reversed-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "count-alcohol-free-days-by-month",
+      "slug": "guides/count-alcohol-free-days-by-month",
+      "component": "article-count-alcohol-free-days-by-month",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "mac-screen-recording-headphones-audio",
+      "slug": "guides/mac-screen-recording-headphones-audio",
+      "component": "article-mac-screen-recording-headphones-audio",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "preview-retro-filters-before-paying",
+      "slug": "guides/preview-retro-filters-before-paying",
+      "component": "article-preview-retro-filters-before-paying",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "live-photo-blink-sharp-frame",
+      "slug": "guides/live-photo-blink-sharp-frame",
+      "component": "article-live-photo-blink-sharp-frame",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "transparent-png-white-after-sharing",
+      "slug": "guides/transparent-png-white-after-sharing",
+      "component": "article-transparent-png-white-after-sharing",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "external-mic-drum-audio-drift",
+      "slug": "guides/external-mic-drum-audio-drift",
+      "component": "article-external-mic-drum-audio-drift",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "4x6-to-8x10-crop-loss",
+      "slug": "guides/4x6-to-8x10-crop-loss",
+      "component": "article-4x6-to-8x10-crop-loss",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
+    },
+    {
+      "id": "hop-town-fill-fridge-with-earned-coins",
+      "slug": "guides/hop-town-fill-fridge-with-earned-coins",
+      "component": "article-hop-town-fill-fridge-with-earned-coins",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "One-time request for standalone English answers to the 18 user questions on 2026-12-18."
     }
   ]
 }
