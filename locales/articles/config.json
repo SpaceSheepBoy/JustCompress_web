@@ -1912,6 +1912,118 @@
       ],
       "translation_date": "2026-12-18",
       "publication_authorization": "User authorized these two Japanese VideoFix guides in addition to the daily editorial schedule."
+    },
+    {
+      "id": "watermark-pdf-before-digital-signing",
+      "slug": "guides/watermark-pdf-before-digital-signing",
+      "component": "article-watermark-pdf-before-digital-signing",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "recover-motion-from-long-exposure-live-photo-iphone",
+      "slug": "guides/recover-motion-from-long-exposure-live-photo-iphone",
+      "component": "article-recover-motion-from-long-exposure-live-photo-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "why-borderless-4x6-print-clips-edges",
+      "slug": "guides/why-borderless-4x6-print-clips-edges",
+      "component": "article-why-borderless-4x6-print-clips-edges",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "add-white-outline-to-photo-cutout-iphone",
+      "slug": "guides/add-white-outline-to-photo-cutout-iphone",
+      "component": "article-add-white-outline-to-photo-cutout-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "compress-searchable-pdf-iphone",
+      "slug": "guides/compress-searchable-pdf-iphone",
+      "component": "article-compress-searchable-pdf-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "instagram-reels-captions-covered-by-buttons",
+      "slug": "guides/instagram-reels-captions-covered-by-buttons",
+      "component": "article-instagram-reels-captions-covered-by-buttons",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "split-long-voice-memo-for-transcription-iphone",
+      "slug": "guides/split-long-voice-memo-for-transcription-iphone",
+      "component": "article-split-long-voice-memo-for-transcription-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "iphone-app-block-works-on-iphone-not-ipad",
+      "slug": "guides/iphone-app-block-works-on-iphone-not-ipad",
+      "component": "article-iphone-app-block-works-on-iphone-not-ipad",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "retro-camera-offline-iphone",
+      "slug": "guides/retro-camera-offline-iphone",
+      "component": "article-retro-camera-offline-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "prepare-iphone-proraw-for-etsy-listing",
+      "slug": "guides/prepare-iphone-proraw-for-etsy-listing",
+      "component": "article-prepare-iphone-proraw-for-etsy-listing",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "slow-down-dance-video-for-practice-iphone",
+      "slug": "guides/slow-down-dance-video-for-practice-iphone",
+      "component": "article-slow-down-dance-video-for-practice-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "makeup-looks-white-in-flash-photos-iphone",
+      "slug": "guides/makeup-looks-white-in-flash-photos-iphone",
+      "component": "article-makeup-looks-white-in-flash-photos-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "print-two-photo-booth-strips-on-one-4x6-iphone",
+      "slug": "guides/print-two-photo-booth-strips-on-one-4x6-iphone",
+      "component": "article-print-two-photo-booth-strips-on-one-4x6-iphone",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
+    },
+    {
+      "id": "iphone-hdr-before-capcut-sdr-edit",
+      "slug": "guides/iphone-hdr-before-capcut-sdr-edit",
+      "component": "article-iphone-hdr-before-capcut-sdr-edit",
+      "locales": [],
+      "translation_date": "2026-12-18",
+      "publication_authorization": "Daily English original for a verified paying public app."
     }
   ]
 }

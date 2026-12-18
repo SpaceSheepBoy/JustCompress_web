@@ -24529,5 +24529,1410 @@
       "hint": "Select RAW to JPEG, then tap Choose from Files to open a compatible Sony ARW you downloaded to your iPhone.",
       "source": "App screenshot"
     }
+  },
+  {
+    "slug": "guides/watermark-pdf-before-digital-signing",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Should You Watermark a PDF Before Digital Signing?",
+    "description": "Watermark the unsigned PDF before certificate signing. Learn how to keep a signed original intact and prepare a marked copy on iPhone.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6769761016",
+    "direct": "Add the watermark to the unsigned PDF before you sign it with a digital certificate. If the PDF is already digitally signed, keep that file as issued.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Check which file you have",
+        "body": "A signature that appears on the page can be an image or a drawn mark. A certificate-based signature has a validation record in a compatible PDF reader. Look for an entry in the reader’s Signatures panel before you edit the file."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the unsigned PDF from Files in PDF Watermark & Stamp. Choose a centered or repeated text mark. Use the label the sender or recipient expects."
+      },
+      {
+        "id": "step-2",
+        "text": "Preview the mark on pages with small text. Adjust the opacity if it makes the text hard to read. Export a separate PDF and open it to check the page count and the watermark."
+      },
+      {
+        "id": "step-3",
+        "text": "Send the marked copy through your existing certificate-signing workflow. When it comes back, check the signature in a compatible reader and keep the signed file as issued."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "When you only have the signed PDF",
+        "body": "Ask the issuer for an unsigned source or a new watermarked copy that the issuer can sign again. A new export can remove signature data or make the reader report that the document changed. Even a signature image that remains visible on the page tells you little about validation."
+      },
+      {
+        "id": "detail-2",
+        "heading": "Keep both versions easy to identify",
+        "body": "Use a separate filename for the unsigned marked copy. Save the verified signed original alongside it. If someone asks for a signed document, send the file that still passes their signature check."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://helpx.adobe.com/uk/acrobat/desktop/e-sign-documents/learn-about-signatures/signed-pdf-limitations.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://community.adobe.com/questions-9/adding-watermark-to-signed-pdfs-1238840"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769761016"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769761016",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/mark-paid-invoice-pdf-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/watermark-pdf-before-digital-signing.webp",
+    "figureAlt": "Two separate paper stacks on a desk, one marked DRAFT and one filed in a folder.",
+    "figureCaption": "Illustration. Prepare the marked copy first, then keep the signed file separate.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "watermark-pdf-before-digital-signing",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two separate paper stacks on a desk, one marked DRAFT and one filed in a folder.",
+        "caption": "Illustration. Prepare the marked copy first, then keep the signed file separate."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/watermark-pdf-before-digital-signing.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/watermark-pdf-before-digital-signing-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Store preview of Watermark Text, Single Centered, Opacity and Export.",
+      "hint": "Open the unsigned file. Enter your label under Watermark Text, choose Single Centered, then preview and tap Export.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/mark-paid-invoice-pdf-iphone/index.html"
+  },
+  {
+    "slug": "guides/recover-motion-from-long-exposure-live-photo-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Save a Live Photo Video After Using Long Exposure",
+    "description": "Switch an editable Long Exposure photo back to Live, then export its original motion as an MP4 on iPhone.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6823122882",
+    "direct": "In Apple Photos, switch the original Long Exposure photo back to Live before you export its motion as a video.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "When only the still image remains",
+        "body": "Look for the original in your Photos library or ask the sender to share the original Live Photo. A standalone JPEG has no motion frames to export. The water streaks in a still image do not contain the separate frames that made them."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in Photos. Tap the Long Exposure label, then choose Live. Touch and hold the image to check that the moment you want still moves."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Live Photo to Video: 4K. Choose Live Photo to Video and select the item that you just checked."
+      },
+      {
+        "id": "step-3",
+        "text": "Review the clip on Configure, choose MP4 and tap Export Video. Play the saved clip and look for the specific moment you wanted."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the Long Exposure look too",
+        "body": "Save a separate still for the long-exposure look before changing the effect if you want both versions. The video comes from the source motion. It looks like the moving scene, while the still keeps the blended appearance."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/en-us/guide/iphone/iphd8dbb3291/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ios/comments/trucwp"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6823122882"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6823122882",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/live-photo-to-video-keep-sound-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/recover-motion-from-long-exposure-live-photo-iphone.webp",
+    "figureAlt": "A woodland stream with soft moving water and stationary rocks.",
+    "figureCaption": "Illustration of the kind of scene you might photograph with Long Exposure.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "recover-motion-from-long-exposure-live-photo-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A woodland stream with soft moving water and stationary rocks.",
+        "caption": "Illustration of the kind of scene you might photograph with Long Exposure."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/recover-motion-from-long-exposure-live-photo-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/recover-motion-from-long-exposure-live-photo-iphone-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Configure screen showing a Live Photo preview, MP4 format and Export Video.",
+      "hint": "Select the original Live Photo. On Configure, choose MP4 in Format and tap Export Video.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/live-photo-to-video-keep-sound-iphone/index.html"
+  },
+  {
+    "slug": "guides/why-borderless-4x6-print-clips-edges",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Does a Borderless 4 × 6 Print Clip the Edges?",
+    "description": "A borderless printer can crop a correctly sized 4 × 6 file. Compare the saved preview with a proof and check print expansion.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6822865782",
+    "direct": "If your 4 × 6 file shows the whole frame but a borderless print clips the edges, check the printer or lab’s borderless enlargement.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Why the printer crops a matching file",
+        "body": "Some borderless modes enlarge the image beyond the paper edge to prevent white slivers. The selected aspect ratio can match perfectly and still lose part of the outer image. Printer controls vary."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check that you selected 4 × 6 paper and that your export is 3:2, or 2:3 for a portrait. Pick something near an edge, such as a boat’s bow, that you can find in both the file and the print."
+      },
+      {
+        "id": "step-2",
+        "text": "In DPI: Photo Print Prep, use Fit to print size and review the frame. Use Add borders if the subject needs breathing room and your lab accepts a border. Save a separate copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Make one proof. If the file retains the landmark but the print cuts it off, try less enlargement on a printer that offers it. For a lab, ask how it handles borderless enlargement."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the physical proof",
+        "body": "Compare all four edges against the saved file. A bordered print gives you a different result from an edge-to-edge one. Pick the option that keeps the part of the image you care about."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://files.support.epson.com/htmldocs/sc68__/sc68__ug/print5.htm"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Printing/comments/10eya9z"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6822865782"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6822865782",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/photo-white-border-mm/"
+      }
+    ],
+    "figure": "/assets/guides/why-borderless-4x6-print-clips-edges.webp",
+    "figureAlt": "A photo of boats on a desk with the edge and white border visible.",
+    "figureCaption": "Illustration. Pick an object near the edge to compare the file with a proof.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "why-borderless-4x6-print-clips-edges",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A photo of boats on a desk with the edge and white border visible.",
+        "caption": "Illustration. Pick an object near the edge to compare the file with a proof."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/why-borderless-4x6-print-clips-edges.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/why-borderless-4x6-print-clips-edges-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "The Print requirements screen with Add borders next to Crop to fill.",
+      "hint": "Open Fit to print size and select 4 × 6 inches. The screen shows Add borders beside Crop to fill, with a different example paper size.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/photo-white-border-mm/index.html"
+  },
+  {
+    "slug": "guides/add-white-outline-to-photo-cutout-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Add a White Outline to a Photo Cutout on iPhone",
+    "description": "Add a white outline around a photo subject and save it on a transparent PNG canvas for a sticker or layout.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6839203184",
+    "direct": "Remove the background, add a white outline around the subject, and export a PNG with a transparent canvas.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Choose the right kind of sticker",
+        "body": "Apple Photos can create a sticker for use in supported apps. A transparent PNG is useful when your design app or editor asks for a file. Some sharing services flatten transparency, so test the file in the final destination."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import the photo in White Background Photo Cutout and check the isolated subject. Zoom into the edges to look for missing fur or corners."
+      },
+      {
+        "id": "step-2",
+        "text": "In Edit photo, open Outline. Turn on Color outline, tap the white swatch and adjust Thickness. Keep some room between the outline and the edge of the canvas."
+      },
+      {
+        "id": "step-3",
+        "text": "Choose a transparent Canvas and save the PNG. Open the copy in the app where you plan to use it. Place it over a dark background to see the white edge and check the empty corners."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "If you want to print the sticker",
+        "body": "Check the print service’s cut-line requirements. The white outline is part of the pixels. A service may also require a separate path that tells its cutter where to cut."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/en-au/guide/iphone/iph9b4106303/27/ios/27"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Pedro_Pascal/comments/1gmrwco"
+      },
+      {
+        "id": "store",
+        "label": "White Background Photo Cutout 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6839203184"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6839203184",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/apps/cutout/"
+      }
+    ],
+    "figure": "/assets/guides/add-white-outline-to-photo-cutout-iphone.webp",
+    "figureAlt": "A printed dog cutout with a white outline on a dark notebook.",
+    "figureCaption": "Illustration of a visible white edge around a photo cutout.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "add-white-outline-to-photo-cutout-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A printed dog cutout with a white outline on a dark notebook.",
+        "caption": "Illustration of a visible white edge around a photo cutout."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/add-white-outline-to-photo-cutout-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/add-white-outline-to-photo-cutout-iphone-app.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Edit photo with the Outline tab, Color outline switch and Thickness slider.",
+      "hint": "Open Outline, turn on Color outline, and choose the white swatch. The store preview shows the same controls with green selected.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "apps/cutout/index.html"
+  },
+  {
+    "slug": "guides/compress-searchable-pdf-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Compress a PDF and Keep Its Text Searchable on iPhone",
+    "description": "Use a PDF compression preset that keeps selectable text. Compare the new file size and verify that search still works before you send it.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6769762323",
+    "direct": "Choose a compression preset that keeps selectable text, then search and copy a known phrase from the new PDF before you send it.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Why a clear page can fail search",
+        "body": "A PDF can show letters as pixels. OCR can add an invisible text layer to an image-based page. Flattening the page into an image can leave the letters looking clear while removing the text layer."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check the original in a PDF reader. Search for an unusual phrase, select it, and copy it. Repeat on a page near the end if the PDF mixes scans and text pages."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the PDF in PDF Compressor: Sign & Merge. In Compress, choose Sharp. Save the export with a different filename and compare file sizes."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the export in a reader that searches embedded PDF text. Search and copy the same phrases. Check visible detail and page count before uploading."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the destination’s rules",
+        "body": "On-screen text recognition can detect letters in a picture. Use a reader that checks the embedded layer when the recipient needs selectable text. If Sharp does not meet the upload cap, keep the searchable original and ask about another way to submit it."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://forum.pdf-xchange.com/viewtopic.php?t=47719"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://app-wiki.org/t/any-free-pdf-compressor-that-preserves-searchable-text/6472"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769762323"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769762323",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/compress-scanned-pdf-readable/"
+      }
+    ],
+    "figure": "/assets/guides/compress-searchable-pdf-iphone.webp",
+    "figureAlt": "A magnifying glass over printed text on a desk.",
+    "figureCaption": "Illustration. A clear page can still lack searchable PDF text.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "compress-searchable-pdf-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A magnifying glass over printed text on a desk.",
+        "caption": "Illustration. A clear page can still lack searchable PDF text."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-searchable-pdf-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/compress-searchable-pdf-iphone-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Compress screen with preset choices and a warning that Smallest flattens pages.",
+      "hint": "In Compress, choose Sharp under Preset when selectable text matters. Save a new copy and reopen it in a PDF reader.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/instagram-reels-captions-covered-by-buttons",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Captions Hidden by Instagram Reels Controls",
+    "description": "Move burned-in captions away from the lower controls, then check the longest line in the Instagram Reels preview.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6770354079",
+    "direct": "Move the captions higher in your video before export, then check the draft in Instagram to see where the Reels controls actually sit.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Check the whole line",
+        "body": "Watch the lower left for descriptions and the right side for buttons. Caption size and line breaks change how wide the text becomes. Leave room beside the longest line and check it on the phone you will use to post."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open your vertical clip in Subtitle Maker: Just Captions. Generate captions and stop on the longest two-line passage."
+      },
+      {
+        "id": "step-2",
+        "text": "Drag the caption up in the preview. Keep it clear of the speaker’s face or any text that the viewer needs. Check where it lands as the shot changes."
+      },
+      {
+        "id": "step-3",
+        "text": "Export a separate captioned video. Start a Reels draft and play that passage in the destination preview. If a button or description overlaps it, adjust the position in the editor and export again."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose which captions you want viewers to see",
+        "body": "Burned-in words stay in the picture. If the destination also shows an automatic caption track, preview with the track on so you can spot any overlap before posting."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://apps.apple.com/ie/app/subtitle-maker-just-captions/id6770354079"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Instagram/comments/s70e9e"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6770354079"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6770354079",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/caption-square-and-vertical-video-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/instagram-reels-captions-covered-by-buttons.webp",
+    "figureAlt": "A creator filming a kitchen demo with a phone on a tripod.",
+    "figureCaption": "Illustration. Keep the speaker and the demonstration clear when you raise the captions.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "instagram-reels-captions-covered-by-buttons",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A creator filming a kitchen demo with a phone on a tripod.",
+        "caption": "Illustration. Keep the speaker and the demonstration clear when you raise the captions."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/instagram-reels-captions-covered-by-buttons.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/instagram-reels-captions-covered-by-buttons-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "App Store preview of centered captions above the Caption Style controls.",
+      "hint": "In Subtitle Maker: Just Captions, drag the caption up or down directly in the video preview.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/caption-square-and-vertical-video-iphone/index.html"
+  },
+  {
+    "slug": "guides/split-long-voice-memo-for-transcription-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Split a Long Voice Memo for Transcription on iPhone",
+    "description": "Save a long iPhone voice memo as several shorter files. Check each segment against your transcription tool’s upload limit.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6769563659",
+    "direct": "Split the recording into shorter files and check each file against the transcription service’s current duration and size limits.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Allow room for a service limit",
+        "body": "If a 24-minute interview needs parts under five minutes, six equal pieces are about four minutes each. Duration does not guarantee a particular file size. Check the actual exports against both limits."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Voice Memos, share the recording and choose Save to Files. Keep the source and note its total duration."
+      },
+      {
+        "id": "step-2",
+        "text": "In Audio Compressor MP3 Converter, open the memo in Auto Split. Pick a part count that leaves headroom under the service’s duration limit. Save the resulting files and check each size in Files."
+      },
+      {
+        "id": "step-3",
+        "text": "Keep the parts numbered in order. Listen to the end of one part and the start of the next. Upload them in sequence to the service you chose, then check the transcript joins."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep context at each split",
+        "body": "An equal split can fall in the middle of a sentence. Compare the transcript with the original at each join. Check whether you have permission to send the recording to the service before uploading."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/en-ca/guide/iphone/iph831c37815/27/ios/27"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ChatGPTcomplaints/comments/1x5vcdu/chatgpt_wont_transcribe_audios_longer_than_5/"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769563659"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769563659",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/trim-interview-audio-before-transcription/"
+      }
+    ],
+    "figure": "/assets/guides/split-long-voice-memo-for-transcription-iphone.webp",
+    "figureAlt": "A handheld audio recorder beside three separate paper cards.",
+    "figureCaption": "Illustration. Keep shorter parts in their original order.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "split-long-voice-memo-for-transcription-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A handheld audio recorder beside three separate paper cards.",
+        "caption": "Illustration. Keep shorter parts in their original order."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/split-long-voice-memo-for-transcription-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/split-long-voice-memo-for-transcription-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Auto Split screen showing equal part presets and a Split into 6 parts button.",
+      "hint": "Open Auto Split, select the number of parts, and tap the Split into parts button. The example shows six parts.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/trim-interview-audio-before-transcription/index.html"
+  },
+  {
+    "slug": "guides/iphone-app-block-works-on-iphone-not-ipad",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Does an App Block Work on iPhone but Not iPad?",
+    "description": "Check Screen Time access and the active rule on both devices. Test the same selected app while each local block is active.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6758529772",
+    "direct": "Check app access and the enabled rule on your iPad separately, then test the same app while the rule is active on both devices.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Separate the two sets of controls",
+        "body": "Apple Screen Time has a Share Across Devices option for its own settings. Dying Soon’s listing says Screen Time selections stay on device. Check the app’s actual rule on the iPad before using the iPhone result to judge its setup."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Dying Soon: Screen Time Limit on your iPad. Follow the Screen Time access prompt if it appears. In Reclaim, check Your rules."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose the target app, test window and days on the iPad. Turn the rule on. Compare those choices with the rule that works on your iPhone."
+      },
+      {
+        "id": "step-3",
+        "text": "During the rule’s active window, open the same selected app on each device. If just one device opens the app, check authorization and the selected app on that device first."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use one simple test",
+        "body": "Choose a short test window and an app installed on both devices. Check the same behavior on each and restore your normal schedule after the test."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/en-gb/guide/iphone/iphbfa595995/27/ios/27"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/iPadOS/comments/1xaqljl/screen_time_restrictions_work_on_iphone_but_not/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6758529772"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6758529772",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/iphone-app-block-check-screen-time-access/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-app-block-works-on-iphone-not-ipad.webp",
+    "figureAlt": "A phone and tablet next to a notebook on a wooden desk.",
+    "figureCaption": "Illustration. Check the local rule on both devices.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "iphone-app-block-works-on-iphone-not-ipad",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone and tablet next to a notebook on a wooden desk.",
+        "caption": "Illustration. Check the local rule on both devices."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-app-block-works-on-iphone-not-ipad.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/iphone-app-block-works-on-iphone-not-ipad-app.webp",
+      "width": 1284,
+      "height": 2778,
+      "alt": "Reclaim with Your rules, on and off switches, and Add a rule.",
+      "hint": "On each device, open Reclaim and check Your rules. Tap Add a rule if the device has no rule for the app.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/iphone-app-block-check-screen-time-access/index.html"
+  },
+  {
+    "slug": "guides/retro-camera-offline-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Use Retro Camera Filters Offline on iPhone",
+    "description": "Test a retro camera preset with Wi-Fi off before a trip. Check that you can take, save and reopen one filtered photo on your iPhone.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6779689980",
+    "direct": "Try one new filtered shot in Airplane Mode with Wi-Fi off before your trip, then reopen the saved photo to check the full workflow.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Why use a new photo for the test?",
+        "body": "Y2K Cam processes filtered photos on the device. A new shot also lets you test local access independently of an original that Photos might need to fetch from iCloud."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Install and open Y2K Cam: CCD Digital Camera before you leave. Set up any paid access you want to test while you still have a connection."
+      },
+      {
+        "id": "step-2",
+        "text": "Turn on Airplane Mode, then check that Wi-Fi is off. Open the camera, choose a preset already available to you, and take a new photo."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the saved image and check that the look appears. If you also plan to export it to Photos, try that step during the same offline test. Restore your network settings when you finish."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test the trip you actually plan",
+        "body": "A successful filtered shot shows what works with the preset and access already on your phone. Store purchases, restoring access, and opening cloud-only originals have separate connection needs."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/guide/iphone/iphb771143ee/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/IPhoneApps/comments/1yj80vi/nonai_digicam_effect_apps/"
+      },
+      {
+        "id": "store",
+        "label": "Y2K Cam: CCD Digital Camera 1.5 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6779689980"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6779689980",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/retro-flash-party-photos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/retro-camera-offline-iphone.webp",
+    "figureAlt": "A traveler holds a phone near a quiet wooded train platform.",
+    "figureCaption": "Illustration of a travel photo stop.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "retro-camera-offline-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A traveler holds a phone near a quiet wooded train platform.",
+        "caption": "Illustration of a travel photo stop."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/retro-camera-offline-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/retro-camera-offline-iphone-app.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Camera viewfinder with a row of retro presets below the preview.",
+      "hint": "In Y2K Cam: CCD Digital Camera, use the preset row in the viewfinder. Pick a look and take one test photo.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/retro-flash-party-photos-iphone/index.html"
+  },
+  {
+    "slug": "guides/prepare-iphone-proraw-for-etsy-listing",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Prepare iPhone ProRAW Photos for an Etsy Listing",
+    "description": "Export an iPhone ProRAW photo as JPEG. Check the size, details and draft thumbnail before publishing your Etsy listing.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6816526877",
+    "direct": "Export the ProRAW original as a separate JPEG, then check product detail and the thumbnail crop in your Etsy draft.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Use the actual item",
+        "body": "Follow Etsy’s photo rules for your listing type. Where Etsy calls for a photo of the actual item, keep the real setting and preserve details that show its condition. A format change can prepare the file for upload."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original DNG. In PhotoFix: HDR to Normal Photos, open RAW to JPEG and select the ProRAW photo from Photos or Files. Export a separate JPEG."
+      },
+      {
+        "id": "step-2",
+        "text": "Open the JPEG. Zoom into a useful detail such as an engraving and check how the material and color look. Check the pixel dimensions in Photos. Etsy recommends at least 2,000 pixels on each side for listing images."
+      },
+      {
+        "id": "step-3",
+        "text": "Upload the JPEG to a draft listing. Check the thumbnail and the full image, including product edges and condition details. Reframe the photo if the thumbnail crops an important feature."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Compare before you publish",
+        "body": "RAW and JPEG previews may render the same capture differently. Keep the DNG and compare the export to the product in steady light. Inspect the final draft before making it public."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://help.etsy.com/hc/en-us/articles/115015663347-Requirements-and-Best-Practices-for-Images-in-Your-Etsy-Shop"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/iPhoneography/comments/1ipif6r/converting_raw_photos_losing_quality_details/"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6816526877"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6816526877",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/convert-sony-arw-to-jpeg-from-files-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/prepare-iphone-proraw-for-etsy-listing.webp",
+    "figureAlt": "A silver ring with an engraved pattern on a neutral display card.",
+    "figureCaption": "Illustration of a product detail to check before uploading.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "prepare-iphone-proraw-for-etsy-listing",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A silver ring with an engraved pattern on a neutral display card.",
+        "caption": "Illustration of a product detail to check before uploading."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/prepare-iphone-proraw-for-etsy-listing.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/prepare-iphone-proraw-for-etsy-listing-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "PhotoFix picker with Choose from Files available for an original RAW file.",
+      "hint": "Open RAW to JPEG in PhotoFix. Use Choose from Files if you saved the DNG there, as shown in the picker.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/convert-sony-arw-to-jpeg-from-files-iphone/index.html"
+  },
+  {
+    "slug": "guides/slow-down-dance-video-for-practice-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Slow Down a Dance Video for Practice on iPhone",
+    "description": "Make a slower copy of a dance clip you can save. Preview the footwork, export the clip and keep the original for full-speed practice.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6769563339",
+    "direct": "Use a slower copy of the dance clip to study the footwork. Keep the original so you can practice at full speed later.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Start with a short passage",
+        "body": "At 0.5×, an eight-second section takes about sixteen seconds to play. Practice the same section at a higher speed when you can follow it. Keep the original for the final full-speed pass."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Choose a clip that you recorded or have permission to save. Open Video Speed in Phone Cleaner: Photo & Video and select the clip."
+      },
+      {
+        "id": "step-2",
+        "text": "Set Speed near 0.5×. Play the preview and pick a short combination you can recognize. Check when the dancer plants the foot or changes direction."
+      },
+      {
+        "id": "step-3",
+        "text": "Tap Export to save a separate copy. The speed tool requires Pro. Play the export and check that the move is easier to follow before using the clip to practice."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the source first",
+        "body": "A slower copy gives you more time to see the captured steps. If feet are out of frame or blurred in the original, record another take from an angle that shows them."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/guide/iphone/trim-video-length-adjust-speed-and-edit-audio-iph1d1344a2d/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Dance/comments/1dk6wmm"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769563339"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769563339",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/video-speed-vs-frame-rate/"
+      }
+    ],
+    "figure": "/assets/guides/slow-down-dance-video-for-practice-iphone.webp",
+    "figureAlt": "A dancer rehearses a step in front of a phone on a tripod.",
+    "figureCaption": "Illustration of a recording setup that keeps the footwork in frame.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "slow-down-dance-video-for-practice-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A dancer rehearses a step in front of a phone on a tripod.",
+        "caption": "Illustration of a recording setup that keeps the footwork in frame."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/slow-down-dance-video-for-practice-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/slow-down-dance-video-for-practice-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Change Speed screen with the Speed slider and Export button.",
+      "hint": "Open Video Speed, move the Speed slider below 1× and use the preview to check one move.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/video-speed-vs-frame-rate/index.html"
+  },
+  {
+    "slug": "guides/makeup-looks-white-in-flash-photos-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Does Makeup Look White in Flash Photos?",
+    "description": "Compare the same makeup under flash and soft fill. Check whether a pale patch appears only with direct flash before changing your setup.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6778131414",
+    "direct": "Take a second selfie in soft light with the same makeup. If the pale patch appears only in the flash photo, lighting may be causing the effect.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Change one thing at a time",
+        "body": "Direct flash can make certain makeup particles look brighter in a photo. Other causes include overexposure and an uneven match. Compare with soft light before you decide which change to try."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Pick one existing flash photo where you notice the pale patch. Look at where it appears, such as under your eyes or across your forehead."
+      },
+      {
+        "id": "step-2",
+        "text": "With the same makeup, face soft room or window light. In GlowPop: Selfie Glow Camera, choose a white screen fill at low brightness and take a selfie from a similar distance and angle."
+      },
+      {
+        "id": "step-3",
+        "text": "Open both photos on the same display. Compare the same area of skin. If the patch is visible only in the flash shot, the light and makeup combination is a plausible cause."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test with the camera you will use",
+        "body": "A softer selfie can help you compare your own setup. It cannot predict how a different camera or venue flash will render your makeup. Take a quick test under the actual event light if you can."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://labmuffin.com/why-make-up-flashback-happens-and-how-to-avoid-it/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Makeup/comments/1ccu25c"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6778131414"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6778131414",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/selfie-without-front-flash-burst/"
+      }
+    ],
+    "figure": "/assets/guides/makeup-looks-white-in-flash-photos-iphone.webp",
+    "figureAlt": "A person checks their makeup at a vanity near a window.",
+    "figureCaption": "Illustration of a soft-light check. It does not show measured flashback.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "makeup-looks-white-in-flash-photos-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A person checks their makeup at a vanity near a window.",
+        "caption": "Illustration of a soft-light check. It does not show measured flashback."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/makeup-looks-white-in-flash-photos-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/makeup-looks-white-in-flash-photos-iphone-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "GlowPop App Store preview with the white light swatch and brightness slider.",
+      "hint": "In GlowPop: Selfie Glow Camera, select the white light swatch and lower the brightness with the slider for a soft fill.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/selfie-without-front-flash-burst/index.html"
+  },
+  {
+    "slug": "guides/print-two-photo-booth-strips-on-one-4x6-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Place Two Photo Booth Strips on One 4 × 6 Print",
+    "description": "Place two digital 2 × 6 photo booth strips side by side for a 4 × 6 print. Check the center seam and paper scale before cutting.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6810266264",
+    "direct": "Join two 2 × 6 photo booth strips side by side on one portrait 4 × 6 image, then cut the printed sheet down the center.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Check the pixel dimensions",
+        "body": "At 300 pixels per inch, a 4 × 6 photo corresponds to 1,200 × 1,800 pixels. Keep your original strips so you can make a new layout if the lab needs different margins."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Start with two portrait 2 × 6 strips of the same size. If you have one file and want two copies, duplicate it in Photos first."
+      },
+      {
+        "id": "step-2",
+        "text": "In Combine Photos: Stitch & Grid, select both strips. Choose Side by side under Stitch photos and remove any spacing between the strips. Preview the center seam and save a JPEG."
+      },
+      {
+        "id": "step-3",
+        "text": "Check that the result has a 2:3 portrait ratio. Order a 4 × 6 proof at the intended scale, inspect the preview for clipping, and cut down the center seam once you have the print."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Confirm the cut on paper",
+        "body": "Measure the proof if exact size matters. Some borderless print modes enlarge the image slightly and clip the outside edges. A proof lets you check both the outer edge and the center seam before a larger order."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://customercare.primera.com/portal/en/kb/articles/how-do-i-print-and-cut-2x6-strips-from-my-photo-booth-software-ip60"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/weddingplanning/comments/1ur20zo/printing_photobooth_photostrips/"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6810266264"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6810266264",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/put-four-photos-on-one-4x6-print-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/print-two-photo-booth-strips-on-one-4x6-iphone.webp",
+    "figureAlt": "A sheet with two photo booth strips set side by side next to scissors.",
+    "figureCaption": "Illustration of two columns and a single center cut.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "print-two-photo-booth-strips-on-one-4x6-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A sheet with two photo booth strips set side by side next to scissors.",
+        "caption": "Illustration of two columns and a single center cut."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/print-two-photo-booth-strips-on-one-4x6-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/print-two-photo-booth-strips-on-one-4x6-iphone-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Choose a layout screen with Stitch photos and Side by side.",
+      "hint": "Open Choose a layout, find Stitch photos and tap Side by side to put the two strips in columns.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/put-four-photos-on-one-4x6-print-iphone/index.html"
+  },
+  {
+    "slug": "guides/iphone-hdr-before-capcut-sdr-edit",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix Washed-Out iPhone HDR Before a CapCut SDR Edit",
+    "description": "Check one iPhone HDR clip before editing in CapCut. Compare a tone-mapped SDR copy in an SDR project and keep the original.",
+    "reviewed": "2026-12-18",
+    "published": "2026-12-18",
+    "appId": "6812821310",
+    "direct": "If an iPhone HDR clip looks washed out as soon as you import it into a CapCut project meant for SDR, test a tone-mapped SDR copy before you add effects.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Compare before editing the whole project",
+        "body": "Look at a bright textured area and a midtone, such as a curtain and someone’s shirt. When a clip looks normal until you add a filter, export, or post it, test that stage separately before converting every source clip."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check the original in Photos. In CapCut, open a short test project and import the same clip without filters. Check whether it changes before you export or post it."
+      },
+      {
+        "id": "step-2",
+        "text": "If you need an SDR deliverable, open the original in VideoFix: HDR Video Converter. Choose Repair video color, then save an SDR copy. Keep the HDR original."
+      },
+      {
+        "id": "step-3",
+        "text": "Add the new copy to the same CapCut test project. Where your build offers a color-space control, use SDR Rec.709. Compare the same frame and a short export, then open the export on your intended display."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose the delivery format first",
+        "body": "Use the SDR copy for an SDR project. If you need a genuine HDR master, keep the original and check that your CapCut version, display, and delivery destination support that workflow."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://www.capcut.com/resource/best-export-settings-for-tiktok-reels-and-shorts-in-capcut"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/CapCut/comments/1rb25hz/rec2020_hdr_footage_looks_washed_out_in_capcut/"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6812821310"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6812821310",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/iphone-hdr-clips-in-sdr-timeline/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-hdr-before-capcut-sdr-edit.webp",
+    "figureAlt": "A filmmaker at a desk beside a sunlit textured curtain.",
+    "figureCaption": "Illustration of the bright and midtone detail you can compare in a test.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "iphone-hdr-before-capcut-sdr-edit",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A filmmaker at a desk beside a sunlit textured curtain.",
+        "caption": "Illustration of the bright and midtone detail you can compare in a test."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-hdr-before-capcut-sdr-edit.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/iphone-hdr-before-capcut-sdr-edit-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "VideoFix home screen with Repair video color.",
+      "hint": "In VideoFix: HDR Video Converter, choose Repair video color and select the iPhone HDR clip.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/iphone-hdr-clips-in-sdr-timeline/index.html"
   }
 ]
