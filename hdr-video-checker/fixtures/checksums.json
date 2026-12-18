@@ -1,0 +1,33 @@
+{
+  "author": "Space Sheep Studio",
+  "date": "2026-12-18",
+  "source": "https://justcompress.online/hdr-video-checker/#tag-test",
+  "method": "FFmpeg 7.1.1. Synthetic color bars. Only the color tags change. No tone mapping.",
+  "verify": "ffmpeg -v error -i FILE.mp4 -map 0:v:0 -f hash -hash sha256 -",
+  "files": [
+    {
+      "url": "https://justcompress.online/hdr-video-checker/fixtures/bars-hlg.mp4",
+      "sha256": "e0393b61abd1d0f356079f6377c263ce6a388f4d30ed488eb9a654d28a2cd557",
+      "decoded_sha256": "f0193c6511b5b71c5cfbf3fa62207f535a74f814a23973556d62143895748da6",
+      "width": 320,
+      "height": 180,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt2020nc",
+      "color_transfer": "arib-std-b67",
+      "color_primaries": "bt2020",
+      "nb_frames": "24"
+    },
+    {
+      "url": "https://justcompress.online/hdr-video-checker/fixtures/bars-709.mp4",
+      "sha256": "b67169123d5e785b08527236915266dde9361272edc997c486d2e44d186a5eef",
+      "decoded_sha256": "f0193c6511b5b71c5cfbf3fa62207f535a74f814a23973556d62143895748da6",
+      "width": 320,
+      "height": 180,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "nb_frames": "24"
+    }
+  ]
+}
