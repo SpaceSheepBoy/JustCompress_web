@@ -28579,5 +28579,1405 @@
     },
     "workflowHtml": true,
     "omitWorkflow": true
+  },
+  {
+    "slug": "guides/compress-iphone-video-for-notion-free-plan",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fit an iPhone Video Under Notion’s 5 MB Limit",
+    "description": "Export a smaller iPhone MP4 for a Notion Free page. Check its file size and play it in a Video block.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6769563339",
+    "direct": "For a Notion Free upload, save an MP4 under 5 MB and check it plays inside the page. A copy with some room below the limit is easier to test.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "If a small copy still fails",
+        "body": "Check the plan and the upload message. Notion Free has a 5 MB limit for each file and a separate 512 MB limit shared by the workspace. A smaller video does not fix a full workspace or a page you cannot edit."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Phone Cleaner: Photo & Video and choose Convert Video. Select the original and set Format to MP4 and Encoding to H.264."
+      },
+      {
+        "id": "step-2",
+        "text": "Choose a smaller quality setting and export a copy. In Files, check the actual size. If it is too large, return to the original and try a lower setting. Trim dead time if you can leave it out."
+      },
+      {
+        "id": "step-3",
+        "text": "Add a Video block to the Notion page and upload the new file. Play it from the block and check that any words or details you need are still clear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Decide what detail to keep",
+        "body": "Start with the shortest useful version. A screen recording with small type may become unreadable at a lower setting. Keep the original and check that type before sharing."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://www.notion.com/en-gb/help/images-files-and-media"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Notion/comments/1ey1omd"
+      },
+      {
+        "id": "store",
+        "label": "Phone Cleaner: Photo & Video 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769563339"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769563339",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/estimate-10mb-video-budget-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/compress-iphone-video-for-notion-free-plan.webp",
+    "figureAlt": "A laptop and iPhone on a desk beside handwritten storyboard notes.",
+    "figureCaption": "Illustration of a short clip prepared for a shared project page.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "compress-iphone-video-for-notion-free-plan",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A laptop and iPhone on a desk beside handwritten storyboard notes.",
+        "caption": "Illustration of a short clip prepared for a shared project page."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-iphone-video-for-notion-free-plan.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/compress-iphone-video-for-notion-free-plan-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Phone Cleaner Convert Video settings with format, encoding and output options.",
+      "hint": "In Convert Video, choose MP4 and H.264 before adjusting the output size.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/estimate-10mb-video-budget-iphone/index.html"
+  },
+  {
+    "slug": "guides/captions-for-bleeped-words-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to Caption a Bleeped Word on iPhone",
+    "description": "Show an audible censor tone in your captions. Edit the affected words in Just Captions and replay the saved clip with sound.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6770354079",
+    "direct": "If your audio already contains a censor tone, replace the covered words in the caption with [bleep]. Keep clear speech on either side.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Caption the sound in the export",
+        "body": "If the sound goes silent, check your publisher’s caption style for a mute or a brief silence. Use [bleep] for an audible tone. An auto-generated guess at the word can give viewers information they cannot hear."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Import the version of the video with the finished audio into Subtitle Maker: Just Captions. Generate captions and find the line that contains the tone."
+      },
+      {
+        "id": "step-2",
+        "text": "Play that line with headphones. Open Edit Text and replace only the covered words with [bleep]. Leave the words you can hear on either side of the tone."
+      },
+      {
+        "id": "step-3",
+        "text": "Save a copy. Play through the edit with sound and then watch again with the sound off. Check that the label appears at the right moment and the rest of the line still makes sense."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Edit the audio first if it needs a tone",
+        "body": "Changing subtitle text leaves the sound alone. If you also need to cover a spoken word in the audio, edit it in a video editor first. Then use that version when you check your captions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://producersuite.aenetworks.com/docs/ClosedCaptioningStyleGuide.pdf#page=3"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/CapCut/comments/15o52go/"
+      },
+      {
+        "id": "store",
+        "label": "Subtitle Maker: Just Captions 2.9 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6770354079"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6770354079",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/fix-caption-names-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/captions-for-bleeped-words-iphone.webp",
+    "figureAlt": "Headphones across a paper waveform with a tape mark.",
+    "figureCaption": "Illustration. Mark the moment when you hear the tone.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "captions-for-bleeped-words-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Headphones across a paper waveform with a tape mark.",
+        "caption": "Illustration. Mark the moment when you hear the tone."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/captions-for-bleeped-words-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/captions-for-bleeped-words-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Just Captions Edit Text list of caption segments.",
+      "hint": "Open Edit Text and select the affected caption line.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/fix-caption-names-iphone/index.html"
+  },
+  {
+    "slug": "guides/why-live-photo-video-resolution-is-lower",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Why Is My Live Photo Video a Lower Resolution?",
+    "description": "A Live Photo contains a separate still and motion clip. Check the exported MP4 dimensions before you crop or share the video.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6823122882",
+    "direct": "A Live Photo stores a still image and a short motion clip. The exported video uses the motion clip, which can have fewer pixels than the still.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Compare the same orientation",
+        "body": "A 720 × 960 video and a 1440 × 1920 still share the same shape. The video has half the pixels along each edge. A bigger export can fill a larger frame, but it cannot recover fine detail missing from the source motion."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Photos, open the original Live Photo and swipe up to see its dimensions. This is your reference for the still. Keep the original in your library."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Live Photo to Video: 4K. In Live Photo to Video, choose the original and set Format to MP4 on Configure. Tap Export Video to save a separate clip."
+      },
+      {
+        "id": "step-3",
+        "text": "Open the new video in Photos and swipe up. Check the pixel dimensions on that clip. Play it at the size you plan to use and see whether the important detail is still clear."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Choose the file for the task",
+        "body": "Use the still for a print or an image crop when it contains the detail you need. Use the paired motion for the action. If you need higher resolution motion from the start, record a separate video next time."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://developer.apple.com/documentation/avfoundation/capturing-and-saving-live-photos"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ios/comments/17gns2c"
+      },
+      {
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6823122882"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6823122882",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/export-live-photos-as-separate-videos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/why-live-photo-video-resolution-is-lower.webp",
+    "figureAlt": "A large still print beside small images of the same bubble-blowing scene.",
+    "figureCaption": "Illustration of the still and the separate motion sequence.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "why-live-photo-video-resolution-is-lower",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A large still print beside small images of the same bubble-blowing scene.",
+        "caption": "Illustration of the still and the separate motion sequence."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/why-live-photo-video-resolution-is-lower.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/why-live-photo-video-resolution-is-lower-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "Live Photo to Video configuration screen.",
+      "hint": "Open Configure and choose MP4 for a test export.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/export-live-photos-as-separate-videos-iphone/index.html"
+  },
+  {
+    "slug": "guides/can-10-bit-video-be-sdr",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Can a 10-Bit Video Be SDR?",
+    "description": "Ten-bit video can be SDR. Check the transfer function before converting and make a separate Rec.709 copy only when your workflow needs it.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6812821310",
+    "direct": "Yes. Ten-bit video can be SDR. Bit depth tells you how many values a sample can hold. The transfer function tells you how to interpret those values.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Read more than the codec name",
+        "body": "HEVC and a 10-bit label do not settle the question. If the transfer metadata is missing or conflicts with what your editor expects, check the source settings before applying a conversion."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Check the source in a media inspector or your editor. Read the transfer function as well as the bit depth. A 10-bit clip with a Rec.709 transfer can be SDR. PQ or HLG signals a different transfer function."
+      },
+      {
+        "id": "step-2",
+        "text": "If you confirmed the iPhone clip is HDR and need an SDR copy, select Repair video color in VideoFix: HDR Video Converter. Save a separate copy and keep the original."
+      },
+      {
+        "id": "step-3",
+        "text": "Import the copy into your SDR project. Check the same moment in a bright area and on a face. If the original is already SDR, keep it unless the delivery specification requires a change."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Keep the delivery requirements separate",
+        "body": "An editing app may accept 10-bit SDR while an older player needs another format. Treat playback compatibility and HDR-to-SDR conversion as separate decisions."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1120-9-201712-I%21%21PDF-E.pdf#page=7"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/colorists/comments/1kxdc1b"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.13 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6812821310"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6812821310",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/rec-709-vs-rec-2020/"
+      }
+    ],
+    "figure": "/assets/guides/can-10-bit-video-be-sdr.webp",
+    "figureAlt": "Physical grayscale sample cards with a different number of steps.",
+    "figureCaption": "Concept illustration of sample levels. Both cards span the same endpoints.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "can-10-bit-video-be-sdr",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Physical grayscale sample cards with a different number of steps.",
+        "caption": "Concept illustration of sample levels. Both cards span the same endpoints."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/can-10-bit-video-be-sdr.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/can-10-bit-video-be-sdr-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "VideoFix home screen with Repair video color.",
+      "hint": "Use Repair video color for a confirmed HDR clip that needs an SDR copy.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/rec-709-vs-rec-2020/index.html"
+  },
+  {
+    "slug": "guides/block-shopping-apps-at-night-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Block Shopping Apps and Keep Order Tracking",
+    "description": "Schedule a block for selected shopping and delivery apps on iPhone. Check the start and end times while keeping other apps available.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6758529772",
+    "direct": "Save your tracking link before you schedule a block for the shopping app. Test that the link still opens in your browser while the app is blocked.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Keep order information within reach",
+        "body": "If you use one app for both ordering and delivery updates, a block may also cover the updates you need inside that app. Keep an order email or tracking link handy first."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open a tracking link from your order email in Safari and save it. If the link always opens the shop app, save the carrier’s direct tracking page and your tracking number before you start the block."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Dying Soon: Screen Time Limit. Under Your rules, tap Add a rule. Allow Screen Time access if asked. Select the shopping or delivery app and set the hours after your last planned order."
+      },
+      {
+        "id": "step-3",
+        "text": "Try a short test block. Check that the selected app is blocked and the saved tracking page still opens in Safari. Then check your regular start and end times, including the selected days if the block crosses midnight."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the route you actually use",
+        "body": "This schedule changes access to selected apps. Check separately if you shop through a website. To control App Store installs, look at the separate purchase and download controls in Screen Time."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/iphone/comments/xsrfhv/can_block_apps_from_being_downloaded/"
+      },
+      {
+        "id": "store",
+        "label": "Dying Soon: Screen Time Limit 2.3.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6758529772"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6758529772",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/block-apps-at-bedtime-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/block-shopping-apps-at-night-iphone.webp",
+    "figureAlt": "A phone, parcel and clock on a table under an evening lamp.",
+    "figureCaption": "Illustration of a shopping cutoff at the end of the day.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
+    "i18n": {
+      "id": "block-shopping-apps-at-night-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone, parcel and clock on a table under an evening lamp.",
+        "caption": "Illustration of a shopping cutoff at the end of the day."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/block-shopping-apps-at-night-iphone.webp",
+      "width": 1400,
+      "height": 788,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/block-shopping-apps-at-night-iphone-app.webp",
+      "width": 1284,
+      "height": 2778,
+      "alt": "Dying Soon showing two scheduled rules and Add a rule.",
+      "hint": "Tap Add a rule under Your rules to start your schedule.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/block-apps-at-bedtime-iphone/index.html"
+  },
+  {
+    "slug": "guides/pdf-watermark-vs-comment-stamp",
+    "tag": "PRACTICAL GUIDE",
+    "title": "PDF Watermark or Comment Stamp?",
+    "description": "Choose between a local review stamp and a fixed PDF watermark. Verify that every page of your exported review copy has the intended label.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6769761016",
+    "direct": "Use a comment stamp to flag a spot for review. Use a page watermark when the label should travel with every page of the saved PDF.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Pick the behavior you want",
+        "body": "Review annotations are useful when a reader needs to select the comment or reply. A fixed page label is useful when someone might separate or forward one page. Check the copy before sending it."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original PDF. If your mark is feedback for one sentence or drawing, use a PDF reader’s comment stamp and tell the recipient to open its comment list."
+      },
+      {
+        "id": "step-2",
+        "text": "To mark the pages of a separate copy, open the PDF in PDF Watermark & Stamp. Enter text such as REVIEW COPY. Choose Single for one mark per page or Repeated for a pattern."
+      },
+      {
+        "id": "step-3",
+        "text": "Check the first, middle and last page. Tap Export and open the copy in the reader your recipient is likely to use. Check print preview if they will print it."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use plain text in the app",
+        "body": "The workflow here adds a text label. If your reviewer needs a comment stamp or a logo, use a tool that offers the required annotation or image option."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://helpx.adobe.com/acrobat/desktop/edit-documents/add-backgrounds-and-watermarks/add-watermarks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/pdf/comments/1x78stw/how_to_add_overlay_watermark_to_every_page_foss/"
+      },
+      {
+        "id": "store",
+        "label": "PDF Watermark & Stamp 1.4.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769761016"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769761016",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/check-pdf-annotations-after-watermarking/"
+      }
+    ],
+    "figure": "/assets/guides/pdf-watermark-vs-comment-stamp.webp",
+    "figureAlt": "Two paper review sheets with a local mark and a repeated diagonal pattern.",
+    "figureCaption": "Concept illustration of a local review mark and a page label.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "pdf-watermark-vs-comment-stamp",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two paper review sheets with a local mark and a repeated diagonal pattern.",
+        "caption": "Concept illustration of a local review mark and a page label."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/pdf-watermark-vs-comment-stamp.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/pdf-watermark-vs-comment-stamp-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PDF Watermark and Stamp preview with Single, Repeated and Watermark Text.",
+      "hint": "Use Watermark Text and choose a single or repeated mark on each page.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/check-pdf-annotations-after-watermarking/index.html"
+  },
+  {
+    "slug": "guides/acx-mp3-sample-rate-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Check an Audiobook MP3’s Sample Rate on iPhone",
+    "description": "Check the exported chapter for 44.1 kHz and the required MP3 settings before you convert the rest of an audiobook.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6769563659",
+    "direct": "Check the MP3 you plan to submit. ACX calls for a 44.1 kHz sample rate and a constant MP3 bitrate of at least 192 kb/s. The settings describe different properties.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Read the units",
+        "body": "44.1 kHz describes how often the sound was sampled. 192 kb/s describes how many bits the encoded stream uses each second. Raising the bitrate by itself does not change the sample rate."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original master. Open one chapter in Audio Compressor MP3 Converter and choose MP3. Try Large for this copy, then check the finished file against the ACX requirements."
+      },
+      {
+        "id": "step-2",
+        "text": "Save the copy to Files. Use ACX Audio Lab or an audio inspector to read the exported sample rate and check that the bitrate is constant. Treat the result from the exported file as the test."
+      },
+      {
+        "id": "step-3",
+        "text": "Listen to the start, the middle and the end. Use the ACX checks for levels, noise and the silence around the chapter. If the MP3 misses a required setting, go back to the master before exporting the rest."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Test before you batch",
+        "body": "A good check on one chapter can catch a wrong export preset. The next chapters can still differ in level or noise. Keep a clean master for each chapter."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://www.acx.com/mp/blog/check-your-production-before-you-wreck-your-production"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ACX/comments/16fww4o"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769563659"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769563659",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/mp3-upload-rejected-voice-memo/"
+      }
+    ],
+    "figure": "/assets/guides/acx-mp3-sample-rate-iphone.webp",
+    "figureAlt": "A microphone, headphones and chapter pages on a desk.",
+    "figureCaption": "Illustration of the recording files to keep before making delivery copies.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "acx-mp3-sample-rate-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A microphone, headphones and chapter pages on a desk.",
+        "caption": "Illustration of the recording files to keep before making delivery copies."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/acx-mp3-sample-rate-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/acx-mp3-sample-rate-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Audio Compressor conversion options.",
+      "hint": "Choose MP3. The screenshot shows 128 kb/s as an example. Check the finished chapter against the higher ACX requirement.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/mp3-upload-rejected-voice-memo/index.html"
+  },
+  {
+    "slug": "guides/compress-pdf-for-send-to-kindle-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Send a Large PDF to Kindle From iPhone",
+    "description": "Check the Send to Kindle web limit before you compress a PDF. Compare file size and page detail on the copy you intend to send.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6769762323",
+    "direct": "Use the Send to Kindle web uploader for PDFs within its 200 MB per-file limit. If your PDF is larger, make a smaller copy and check the smallest text before you send it.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Leave room below the limit",
+        "body": "A 220 MB PDF needs a reduction of more than 20 MB to get below 200 MB. How much you save depends on what the PDF contains and how it was saved before."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Files, check the PDF size. An 85 MB PDF fits the web limit with room to spare. Try the original if it already fits, especially when it contains fine diagrams or small lettering."
+      },
+      {
+        "id": "step-2",
+        "text": "If it is too large, open it in PDF Compressor: Sign & Merge. Use Compress with Balanced first and save a separate copy. Check its size and page count. Try Smallest only if you still need a smaller copy."
+      },
+      {
+        "id": "step-3",
+        "text": "Zoom in on a dense page of the saved file. Check a small caption, fine line and grayscale area. Upload the copy through Send to Kindle, then open it in your Kindle library and check the same page."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the destination as the last check",
+        "body": "A PDF that reads well on an iPhone may look different on an e-reader. If the new copy is hard to read, keep the original and choose a delivery route that allows it."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://digprjsurvey.amazon.com/csad/help/node/TCUBEdEkbIhK07ysFu"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/kindle/comments/1sanw64/any_way_to_send_large_pdfs_to_the_amazon_kindle/"
+      },
+      {
+        "id": "store",
+        "label": "PDF Compressor: Sign & Merge 1.3.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6769762323"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6769762323",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/compress-scanned-pdf-readable/"
+      }
+    ],
+    "figure": "/assets/guides/compress-pdf-for-send-to-kindle-iphone.webp",
+    "figureAlt": "An e-reader beside paper comic panels.",
+    "figureCaption": "Illustration. Check fine lines and small lettering in the actual file.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "compress-pdf-for-send-to-kindle-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "An e-reader beside paper comic panels.",
+        "caption": "Illustration. Check fine lines and small lettering in the actual file."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/compress-pdf-for-send-to-kindle-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/compress-pdf-for-send-to-kindle-iphone-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PDF Compressor preview with Balanced and Smallest presets.",
+      "hint": "Start with Balanced and compare the saved file.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/compress-scanned-pdf-readable/index.html"
+  },
+  {
+    "slug": "guides/leave-room-for-photo-mat-opening",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Leave Room for a Photo Mat Opening",
+    "description": "Measure the mat opening and plan for the strip of photo it covers. Check your print crop on iPhone before placing an order.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6822865782",
+    "direct": "Measure the opening in the mat and the full print behind it. The mat covers a strip at the edges, so keep important faces and details inside the opening.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Keep a little extra room",
+        "body": "At 300 pixels per inch, a quarter inch is 75 pixels. Leave more space when possible. The mat may sit off center and a print shop may trim a small amount."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Measure the opening edge to edge. If the mat is centered over an 8 × 10 inch print and its opening is 7.5 × 9.5 inches, it covers 0.25 inch on each edge."
+      },
+      {
+        "id": "step-2",
+        "text": "Open DPI: Photo Print Prep and choose Fit to print size. Set the full paper size and use Check every photo to see the crop. Reposition the photo in the crop preview so the subject has enough room inside the mat opening."
+      },
+      {
+        "id": "step-3",
+        "text": "Save a copy. Place the actual mat over a cheap proof or cut a paper window to size. Look for an eyebrow, caption or signature close to an edge. Move the crop or use a wider source photo before you order."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check the full print as well",
+        "body": "The app prepares the photo for the paper size you choose. Your physical test shows how much the mat covers. Use both measurements when you place the order."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://framing4yourself.com/basic-measuring-picture-framing/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/photography/comments/1mnjam3"
+      },
+      {
+        "id": "store",
+        "label": "DPI: Photo Print Prep 1.0.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6822865782"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6822865782",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/fit-11x14-photo-print-without-cropping-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/leave-room-for-photo-mat-opening.webp",
+    "figureAlt": "A white window mat overlapping the edge of a landscape print.",
+    "figureCaption": "Illustration of the part of a print that sits behind the mat.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "leave-room-for-photo-mat-opening",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A white window mat overlapping the edge of a landscape print.",
+        "caption": "Illustration of the part of a print that sits behind the mat."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/leave-room-for-photo-mat-opening.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/leave-room-for-photo-mat-opening-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "DPI print size and crop controls with an example paper size.",
+      "hint": "Choose the full print size in Fit to print size. The example uses a different print size.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/fit-11x14-photo-print-without-cropping-iphone/index.html"
+  },
+  {
+    "slug": "guides/iphone-photo-sideways-after-sharing",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Fix an iPhone Photo That Turns Sideways After Sharing",
+    "description": "Export one upright HEIC photo as a JPEG copy on iPhone. Check the result in the receiving app that showed it sideways.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6816526877",
+    "direct": "If a photo looks upright on your iPhone but sideways after sharing, export one upright JPEG copy and test it in the receiving app.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Why two viewers can disagree",
+        "body": "Some cameras store an orientation value along with the image. A viewer can use that value to turn the pixels the right way for display. If the other viewer handles that value differently, the same photo may appear sideways."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open the original in Photos. If it is sideways there too, rotate it in Photos first. Keep an original you can go back to."
+      },
+      {
+        "id": "step-2",
+        "text": "In PhotoFix: HDR to Normal Photos, choose HEIC to JPEG. Export one sample and check that the new copy looks upright in Photos or Files."
+      },
+      {
+        "id": "step-3",
+        "text": "Send that JPEG through the same route as before. On the receiving side, open the saved copy in the app that showed the problem. Check that the top of the frame is at the top."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Check where it goes wrong",
+        "body": "If the saved JPEG is upright before sending but turns sideways again, try opening the received file with another viewer. Check whether the sending service created a new copy."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://developer.apple.com/documentation/imageio/image-properties"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ios/comments/1nsxd5r"
+      },
+      {
+        "id": "store",
+        "label": "PhotoFix: HDR to Normal Photos 1.6 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6816526877"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6816526877",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/convert-raw-to-jpeg-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/iphone-photo-sideways-after-sharing.webp",
+    "figureAlt": "Two copies of the same bicycle photo, one physically turned sideways.",
+    "figureCaption": "Illustration. Compare orientation in the two apps using the actual copy you sent.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "iphone-photo-sideways-after-sharing",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two copies of the same bicycle photo, one physically turned sideways.",
+        "caption": "Illustration. Compare orientation in the two apps using the actual copy you sent."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/iphone-photo-sideways-after-sharing.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/iphone-photo-sideways-after-sharing-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "PhotoFix App Store preview of HEIC to JPEG.",
+      "hint": "Choose HEIC to JPEG for one sample from your library.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/convert-raw-to-jpeg-iphone/index.html"
+  },
+  {
+    "slug": "guides/grainy-low-light-iphone-selfie",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to Take a Less Grainy iPhone Selfie in Low Light",
+    "description": "Add soft light before you take the selfie. Compare two photos at the same crop and keep the one with cleaner shadows.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6778131414",
+    "direct": "Add soft light before you take the selfie. More light on your face can help the camera capture cleaner shadows and finer detail.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "When the screen is too far away",
+        "body": "Screen fill works best at selfie distance. If it barely changes the light on your face, move a soft lamp closer or face a window during the day."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Choose one position and hold your iPhone at the same distance. Take a reference selfie in the room light. Keep your hands still and look for grain in a shadow, such as the area under your cheek."
+      },
+      {
+        "id": "step-2",
+        "text": "Open GlowPop: Selfie Glow Camera. Choose a neutral white color for the screen fill and raise the brightness until the face is easier to see. Take a second photo from the same position."
+      },
+      {
+        "id": "step-3",
+        "text": "Open both saved photos in Photos. Zoom to the same part of the face at the same crop. Look for grain in shadows and check that bright skin still has detail."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Tell grain from motion blur",
+        "body": "Grain looks speckled. Camera or subject motion can soften a whole edge. Compare a static edge in each photo. This workflow changes the light at capture, so use the next shot for your test."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://support.apple.com/guide/iphone/take-night-mode-photos-iph1a3c5b4c3/ios"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/ios26/comments/1t1qz7t/selfie_camera_grainy_photo/"
+      },
+      {
+        "id": "store",
+        "label": "GlowPop: Selfie Glow Camera 1.0.7 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6778131414"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6778131414",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/dark-selfie-window-behind-you/"
+      }
+    ],
+    "figure": "/assets/guides/grainy-low-light-iphone-selfie.webp",
+    "figureAlt": "A person taking a selfie next to a soft desk lamp.",
+    "figureCaption": "Illustration of lighting the face before capture.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "grainy-low-light-iphone-selfie",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A person taking a selfie next to a soft desk lamp.",
+        "caption": "Illustration of lighting the face before capture."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/grainy-low-light-iphone-selfie.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/grainy-low-light-iphone-selfie-app.webp",
+      "width": 1290,
+      "height": 2796,
+      "alt": "GlowPop preview with a fill-light color row and brightness slider.",
+      "hint": "Choose a white fill and raise the brightness a little at a time.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/dark-selfie-window-behind-you/index.html"
+  },
+  {
+    "slug": "guides/ccd-sensor-vs-retro-filter",
+    "tag": "PRACTICAL GUIDE",
+    "title": "What’s the Difference Between a CCD Sensor and a Retro Filter?",
+    "description": "Compare the job of a CCD sensor with a retro preset. Try one scene in ordinary light to see which look fits your photo.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6779689980",
+    "direct": "A CCD sensor records light inside a camera. A retro filter changes the look of an image. A phone preset can suggest an older camera style without using its sensor.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "What else shaped old compact photos",
+        "body": "The lens, flash, exposure and in-camera JPEG processing all mattered. Two compact cameras with CCD sensors could produce different color and noise."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Pick one subject in steady light. Take a plain photo with the iPhone camera. Keep the position and framing so the next shot is easy to compare."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Y2K Cam: CCD Digital Camera and select a retro preset. Take the same scene without changing the light. Save the shot and open both copies in Photos."
+      },
+      {
+        "id": "step-3",
+        "text": "Compare the same areas for color, contrast and grain. Pick the version you prefer for the scene. The preset does not tell you how an older camera would have exposed that scene."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Decide what you want to reproduce",
+        "body": "Use a preset if your goal is a particular palette or contrast. If you want to test the output of one old camera model, compare against real photos from that camera."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://www.dpreview.com/reviews/1652527371/canong2/"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/VintageDigitalCameras/comments/12mbsf6"
+      },
+      {
+        "id": "store",
+        "label": "Y2K Cam: CCD Digital Camera 1.5 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6779689980"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6779689980",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/retro-flash-party-photos-iphone/"
+      }
+    ],
+    "figure": "/assets/guides/ccd-sensor-vs-retro-filter.webp",
+    "figureAlt": "A compact digital camera beside the back of a smartphone on a desk.",
+    "figureCaption": "Concept illustration of two camera types.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "ccd-sensor-vs-retro-filter",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A compact digital camera beside the back of a smartphone on a desk.",
+        "caption": "Concept illustration of two camera types."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/ccd-sensor-vs-retro-filter.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/ccd-sensor-vs-retro-filter-app.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "Y2K Cam with retro preset previews in the camera.",
+      "hint": "Choose a preset in the camera preview before you take your comparison photo.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/retro-flash-party-photos-iphone/index.html"
+  },
+  {
+    "slug": "guides/stack-photos-one-instagram-story-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "Stack Two Photos in One Instagram Story on iPhone",
+    "description": "Make one vertical image from two wide photos. Preview the saved 9:16 image in a Story draft before you post it.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6810266264",
+    "direct": "Put the two photos into one vertical 9:16 image, then load that image into a single Instagram Story draft.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Keep a copy outside the Story",
+        "body": "The saved image lets you check the full layout in Photos and reuse it elsewhere. Publishing the Story is a separate step."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open Combine Photos: Stitch & Grid and select two wide photos for Grid. Decide which photo you want above the other."
+      },
+      {
+        "id": "step-2",
+        "text": "Open Photo size, then More options, and choose 9:16. Adjust the crops so the main subject fits in each row. Leave some room above and below anything you need viewers to see."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the result to Photos. In Instagram, start one Story and select the new image. Check whether the app’s controls cover important details at the top or bottom. Adjust the image before posting if needed."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Use the draft to check safe space",
+        "body": "A 9:16 file sets the shape. It cannot predict every label or sticker you might add. Inspect the actual draft with those items in place."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://business-auth.facebook.com/business/ads-guide/update/image/instagram-story"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/Instagram/comments/1cu50ql"
+      },
+      {
+        "id": "store",
+        "label": "Combine Photos: Stitch & Grid 1.8.1 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6810266264"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6810266264",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/collage-vs-carousel/"
+      }
+    ],
+    "figure": "/assets/guides/stack-photos-one-instagram-story-iphone.webp",
+    "figureAlt": "Two wide landscape photos stacked on a portrait sheet.",
+    "figureCaption": "Illustration of two photos sharing one vertical canvas.",
+    "figureWidth": 933,
+    "figureHeight": 1400,
+    "i18n": {
+      "id": "stack-photos-one-instagram-story-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "Two wide landscape photos stacked on a portrait sheet.",
+        "caption": "Illustration of two photos sharing one vertical canvas."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/stack-photos-one-instagram-story-iphone.webp",
+      "width": 933,
+      "height": 1400,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/stack-photos-one-instagram-story-iphone-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "Combine Photos Grid controls with a four-photo example.",
+      "hint": "Open Grid with two photos. The example shows the same Grid tool with four photos.",
+      "source": "App screenshot"
+    },
+    "discoveryBacklink": "guides/collage-vs-carousel/index.html"
+  },
+  {
+    "slug": "guides/clear-glass-cutout-iphone",
+    "tag": "PRACTICAL GUIDE",
+    "title": "How to Check a Clear Glass Cutout on iPhone",
+    "description": "Test a clear glass cutout against light and dark backgrounds. Inspect the rim and see whether the saved image holds up.",
+    "reviewed": "2026-12-20",
+    "published": "2026-12-20",
+    "appId": "6839203184",
+    "direct": "Try the cutout on a light and a dark background. Check the glass rim and the area you can see through before you choose a file to use.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Glass can show two backgrounds at once",
+        "body": "The camera saw the old backdrop through the bottle. Removing pixels around the bottle does not reconstruct what a new backdrop would look like through the glass."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Open one photo in White Background Photo Cutout. Start with a clear bottle that has a visible outline and a plain source background. Keep that original."
+      },
+      {
+        "id": "step-2",
+        "text": "Remove the background and preview the result with a light background color. Change to a dark color and zoom in on the rim, label and area visible through the glass."
+      },
+      {
+        "id": "step-3",
+        "text": "If the rim or label has a small hard-edge error, touch up that area. If the middle carries the old background or looks solid, keep a simple source background and take a new photo for that use."
+      }
+    ],
+    "sections": [
+      {
+        "id": "detail-1",
+        "heading": "Save the version that passes",
+        "body": "Use a solid-background image if it looks right in its final setting. If you want to reuse a transparent PNG, open it against both backgrounds in the destination first."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "reference",
+        "label": "Technical reference",
+        "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/edit-and-refine-layer-masks.html"
+      },
+      {
+        "id": "reader-question",
+        "label": "Reader question",
+        "url": "https://www.reddit.com/r/photoshop/comments/1kfi2be"
+      },
+      {
+        "id": "store",
+        "label": "White Background Photo Cutout 1.0.3 on the App Store",
+        "url": "https://apps.apple.com/us/app/id6839203184"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/id6839203184",
+    "primaryCtaLabel": "Download on the App Store",
+    "related": [
+      {
+        "id": "related",
+        "label": "Related guide or app help",
+        "url": "/guides/transparent-png-white-after-sharing/"
+      }
+    ],
+    "figure": "/assets/guides/clear-glass-cutout-iphone.webp",
+    "figureAlt": "A clear glass bottle in front of light and dark backdrops.",
+    "figureCaption": "Illustration of how the backdrop can show through real glass.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "i18n": {
+      "id": "clear-glass-cutout-iphone",
+      "ui": {
+        "chooseHeading": "Quick check",
+        "stepsHeading": "Try it on iPhone"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A clear glass bottle in front of light and dark backdrops.",
+        "caption": "Illustration of how the backdrop can show through real glass."
+      }
+    },
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "photoExample": {
+      "src": "/assets/guides/clear-glass-cutout-iphone.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt in daily research records."
+    },
+    "appScreen": {
+      "src": "/assets/guides/clear-glass-cutout-iphone-app.webp",
+      "width": 1320,
+      "height": 2868,
+      "alt": "White Background Photo Cutout preview with background color swatches.",
+      "hint": "Compare the same cutout on a light and a dark swatch.",
+      "source": "App Store preview"
+    },
+    "discoveryBacklink": "guides/transparent-png-white-after-sharing/index.html"
   }
 ]
