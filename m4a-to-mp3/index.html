@@ -50,7 +50,16 @@
 <meta name="twitter:title" content="M4A to MP3 Converter Online Free - No Upload"/>
 <meta name="twitter:description" content="Convert M4A, AAC, and voice memos to MP3 privately in your browser."/>
 <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg"/>
-</head>
+<style>
+.memo-help{margin:2rem auto;line-height:1.55;max-width:48rem;overflow-wrap:anywhere}
+.memo-help h2,.memo-help h3{line-height:1.18;margin:.6em 0}
+.memo-help ol{padding-left:1.35rem}
+.memo-help li{margin:.65em 0}
+.memo-help a{text-decoration:underline;text-underline-offset:.15em}
+.memo-test{padding:1rem clamp(.8rem,4vw,1.6rem);border:1px solid #83889466;border-radius:1rem}
+.memo-test dl{display:grid;grid-template-columns:1fr auto;gap:.45rem 1rem}
+.memo-test dd{font-weight:650;font-variant-numeric:tabular-nums;margin:0;text-align:right}
+</style></head>
 <body class="t-audio seo-visual tool-first compact-page site-public">
 <div class="topline"></div>
 <div class="shell">
@@ -86,7 +95,21 @@
 <div class="progress" id="bar"><i id="barfill"></i></div>
 <div class="result" id="result"></div>
 </div>
-</section><aside class="visual-app"><img alt="" height="48" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/eb/0f/f2eb0f80-d939-c326-96aa-325fda9b5b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="48"/><div><b>Prefer an iPhone app?</b><p>Audio Compressor MP3 Converter</p></div><a href="/apps/#audio-compressor">See the app ↗</a></aside>
+</section><aside class="visual-app"><img alt="" height="48" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/eb/0f/f2eb0f80-d939-c326-96aa-325fda9b5b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="48"/><div><b>Prefer an iPhone app?</b><p>Audio Compressor MP3 Converter</p></div><a href="/apps/audio-compressor/">See the app ↗</a></aside>
+<section id="voice-memo" class="memo-help">
+<span class="eyebrow">iPhone Voice Memos</span>
+<h2>My class only accepts MP3. How do I submit a Voice Memo?</h2>
+<p>Save the recording to Files, convert it to MP3, then attach the downloaded copy. Changing the file name from .m4a to .mp3 leaves the audio format unchanged.</p>
+<ol>
+<li>In Voice Memos, select the recording. Tap More, then Share. If you see Options, choose Rendered for one mixed M4A file. Choose Save to Files. <a href="https://support.apple.com/guide/iphone/share-a-recording-iph3d6dc359/ios">Apple’s sharing instructions</a></li>
+<li>Choose that file above. For speech with a tight file limit, try <strong>Voice (64 kbps)</strong> first. Select Convert to MP3. For an iPhone app, see <a href="/apps/audio-compressor/">Audio Compressor MP3 Converter</a>.</li>
+<li>Open the downloaded .mp3. Play the first and last few seconds. Check its size against the assignment limit. Attach it and wait for the school site to confirm submission.</li>
+</ol>
+<div class="memo-test"><h3>Why did my MP3 get bigger?</h3>
+<p>MP3 can use more bits per second than the original. Try our <a download href="/m4a-to-mp3/three-tones-mono.m4a">six-second M4A sample</a>. It contains three rising tones, with no speech. Save it, then convert it twice.</p>
+<dl><dt>Original AAC · mono</dt><dd>64,654 bytes</dd><dt>Voice · 64 kbps</dt><dd>48,835 bytes</dd><dt>Balanced · 128 kbps</dt><dd>97,527 bytes</dd></dl>
+<p>We downloaded both MP3s in Chrome and checked the format with ffprobe. Both kept all three tones. Your recording can give different results. Listen before you submit.</p>
+</div></section>
 <div class="sec-head"><span class="eyebrow">Related tools</span><h2>More audio tools</h2></div>
 <div class="mini-tools">
 <a class="mini-tool" href="/mp3-to-m4a/"><b>MP3 to M4A</b><span>Convert MP3 into compact AAC audio.</span></a>
@@ -123,19 +146,22 @@ $('go').addEventListener('click', async () => {
   $('go').disabled = true;
   $('status').textContent = 'Loading engine...';
   try{
+    const source = picked;
     const ffmpeg = await ensureFFmpeg(progress => {
       $('bar').classList.add('show');
       $('barfill').style.width = `${Math.round(progress * 100)}%`;
     });
-    const inName = `input.${extension(picked.name, 'm4a')}`;
+    const inName = `input.${extension(source.name, 'm4a')}`;
     const outName = 'output.mp3';
-    await ffmpeg.writeFile(inName, await fetchFile(picked));
+    await ffmpeg.writeFile(inName, await fetchFile(source));
     await ffmpeg.exec(['-i', inName, '-vn', '-c:a', 'libmp3lame', '-b:a', $('bitrate').value, outName]);
     const data = await ffmpeg.readFile(outName);
-    downloadBlob(new Blob([data.buffer || data], { type: 'audio/mpeg' }), `${baseName(picked.name)}.mp3`);
+    const output = new Blob([data], { type: 'audio/mpeg' });
+    downloadBlob(output, `${baseName(source.name)}.mp3`);
     await cleanupFFmpeg([inName, outName]);
     $('result').className = 'result show';
-    $('result').innerHTML = `Done - converted <b>${formatMB(picked.size)}</b> to an MP3 file.`;
+    $('result').textContent = `${source.name} · ${source.size.toLocaleString('en-US')} bytes → MP3 · ${output.size.toLocaleString('en-US')} bytes.` +
+      (output.size > source.size ? ' The MP3 is larger. Try a lower bitrate if the size limit requires it.' : ' Play the downloaded file before you submit it.');
     $('status').textContent = 'Ready again. No upload.';
   }catch(error){
     $('status').textContent = `Something went wrong: ${error && error.message ? error.message : error}`;

@@ -250,5 +250,57 @@
     "platforms": {
       "iPhone": "1.0"
     }
+  },
+  {
+    "id": "6848159506",
+    "slug": "pacetwin",
+    "name": "Compare Two Videos: PaceTwin",
+    "question": "How do I compare two swings without changing their speed?",
+    "answer": "In PaceTwin, trim each clip to the first frame of the same movement, choose Same start and leave both speeds at 1×. Step forward until one swing reaches the ball. Check where the other swing is at that instant.",
+    "check": "Step through the comparison to the first racket contact. If the second racket is still moving toward the ball, that serve took longer from toss to contact.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.0"
+    }
+  },
+  {
+    "id": "6848198115",
+    "slug": "battenmap",
+    "name": "Board & Batten: BattenMap",
+    "question": "How do I calculate even board and batten spacing?",
+    "answer": "For a batten flush at each end, subtract the combined batten widths from the wall width. Divide by one less than the number of battens. On a 144-inch wall with seven 3-inch battens, the clear gap is (144 − 7 × 3) ÷ 6 = 20.5 inches. Centers are 23.5 inches apart.",
+    "check": "Compare the eight-batten layout. The gap drops to 120 ÷ 7, or about 17.14 inches. The third batten now ends near 43.29 inches and the fourth starts near 60.43 inches, leaving the outlet clear.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.1"
+    }
+  },
+  {
+    "id": "6848205629",
+    "slug": "cutoutpress",
+    "name": "Life Size Cutout: CutoutPress",
+    "question": "How do I print a life-size cutout without shrinking it?",
+    "answer": "Set the finished height or width in CutoutPress. Match the paper size to the paper in the printer. Print the test page single-sided at 100% and measure the 50 mm line before printing the full grid.",
+    "check": "Use the same paper and printer settings you plan to use for the full grid. Print single-sided. Measure the scale line with a ruler and correct any scaling before printing the remaining sheets.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.0"
+    }
+  },
+  {
+    "id": "6849344333",
+    "slug": "veilroll",
+    "name": "Photo Vault: Veilroll",
+    "question": "Why is my photo still in Photos after I put it in Veilroll?",
+    "answer": "Veilroll imports a copy. The original stays in Photos unless you confirm its removal after Veilroll checks the copy. Deleted originals may remain in Recently Deleted. Copies you export back to Photos are visible there too.",
+    "check": "Check the still image, motion and recorded sound against the original. If anything is missing, keep the original. Keep a separate copy of anything you cannot afford to lose.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.1"
+    }
   }
 ]

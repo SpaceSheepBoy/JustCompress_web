@@ -148,5 +148,205 @@
         "sha256": "20b7decd442c4e98ef2d771c4c184fa96f5e194f6a7302f304504e78478b137d"
       }
     ]
+  },
+  "pacetwin": {
+    "store": "https://apps.apple.com/us/app/compare-two-videos-pacetwin/id6848159506",
+    "benefit": "Compare two swings frame by frame",
+    "images": [
+      {
+        "id": "6848159506",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f9/a6/25f9a665-9f34-f3ee-f53e-3995d8d93ee0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/25/f9/a6/25f9a665-9f34-f3ee-f53e-3995d8d93ee0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6848159506-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 23373,
+        "sha256": "9ee14bf5c8b04309f5f0b8417f7efea9a9757b5e6dc320ccfbcac60c39edb866"
+      },
+      {
+        "id": "6848159506",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/c6/65/fdc66515-b59d-03db-eb23-bceadb76e484/01-TennisPair.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fd/c6/65/fdc66515-b59d-03db-eb23-bceadb76e484/01-TennisPair.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848159506-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 501692,
+        "sha256": "736d1b828344260f289a1178558016f606608045fd86a8ba770593e0c7e27235"
+      },
+      {
+        "id": "6848159506",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/80/dc/3280dc53-0392-edb2-b157-0289c148635f/02-TennisFrame.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/80/dc/3280dc53-0392-edb2-b157-0289c148635f/02-TennisFrame.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848159506-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 419736,
+        "sha256": "ed1364550f56764bf23ffe83b6e4447d4f745a885cd88c1e3d0993d4c618fd4f"
+      },
+      {
+        "id": "6848159506",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/8e/2d/d18e2d0e-9a10-96d7-e399-5d94f7dde4c9/03-Live.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/8e/2d/d18e2d0e-9a10-96d7-e399-5d94f7dde4c9/03-Live.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848159506-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 327851,
+        "sha256": "c1b15ca4f4ef4a9cecbf95bffa234d42acab1a44cf208bf6968b20f5195ec0b8"
+      }
+    ]
+  },
+  "battenmap": {
+    "store": "https://apps.apple.com/us/app/board-batten-battenmap/id6848198115",
+    "benefit": "Plan even gaps between battens",
+    "images": [
+      {
+        "id": "6848198115",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/fe/ef/6dfeef1c-f4f7-d432-435f-b8eb1ea85868/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6d/fe/ef/6dfeef1c-f4f7-d432-435f-b8eb1ea85868/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6848198115-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 22162,
+        "sha256": "888281a6b7ed384e004f57dc1ea33e8349e2123cf6c47572ea918e013d1462c3"
+      },
+      {
+        "id": "6848198115",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/2f/91/862f91e4-c48b-b24d-7ada-551eff9c8ca8/01-Wall.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/2f/91/862f91e4-c48b-b24d-7ada-551eff9c8ca8/01-Wall.png/320x480bb.jpg",
+        "url": "/assets/apps/6848198115-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 322851,
+        "sha256": "600a164649a76ca8730bda428a44672ddaa60eb8620a8385ae2390b7b60167f2"
+      },
+      {
+        "id": "6848198115",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/eb/d8/98ebd8ca-841f-ffeb-ebd5-2836260e4ae7/02-Compare.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/98/eb/d8/98ebd8ca-841f-ffeb-ebd5-2836260e4ae7/02-Compare.png/320x480bb.jpg",
+        "url": "/assets/apps/6848198115-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 366605,
+        "sha256": "3f8d31ce72a20256c9a5f39db70688edb0e6069a8355522514361b584888e6af"
+      },
+      {
+        "id": "6848198115",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/da/16/20da1615-88e0-ea53-57f1-8de6a65307e0/03-Cuts.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/da/16/20da1615-88e0-ea53-57f1-8de6a65307e0/03-Cuts.png/320x480bb.jpg",
+        "url": "/assets/apps/6848198115-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 333009,
+        "sha256": "7d884a9c2d156761db409ac7c24b3bfe1dc8c6f48750c5b5e833c701d9074e4b"
+      }
+    ]
+  },
+  "cutoutpress": {
+    "store": "https://apps.apple.com/us/app/life-size-cutout-cutoutpress/id6848205629",
+    "benefit": "Print a life-size cutout on ordinary paper",
+    "images": [
+      {
+        "id": "6848205629",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/9b/54/4b9b549d-9043-3d12-2fc9-bbc39850d861/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/9b/54/4b9b549d-9043-3d12-2fc9-bbc39850d861/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6848205629-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 32425,
+        "sha256": "c4c0d5e5adfe0fce9046ca830841adbe7f57e943babaf95f4beed8eb5a998f50"
+      },
+      {
+        "id": "6848205629",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/80/dc/d580dc5b-2de4-df68-6d0b-92c6522a4be4/01-Board.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/80/dc/d580dc5b-2de4-df68-6d0b-92c6522a4be4/01-Board.png/320x480bb.jpg",
+        "url": "/assets/apps/6848205629-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 456961,
+        "sha256": "78ce952ee475fb37d30e593d7279c77020373e6130940591b1a8b3d02b3389d0"
+      },
+      {
+        "id": "6848205629",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/fc/61/9bfc6114-aa03-7fa9-92e4-cf5c178c8351/02-Focus.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/fc/61/9bfc6114-aa03-7fa9-92e4-cf5c178c8351/02-Focus.png/320x480bb.jpg",
+        "url": "/assets/apps/6848205629-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 463045,
+        "sha256": "e98c12f85c504996fcd9a6056f4b117e3907fed224923a04118865f3015700c0"
+      },
+      {
+        "id": "6848205629",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/4e/fb/6e4efb4a-b93c-260d-a482-1f3f08b747c5/03-Reprint.png/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6e/4e/fb/6e4efb4a-b93c-260d-a482-1f3f08b747c5/03-Reprint.png/320x480bb.jpg",
+        "url": "/assets/apps/6848205629-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 297927,
+        "sha256": "5ce5252bc4d24cf69fa9260300b8cd5667ce6327182f6eb04956d19767572d31"
+      }
+    ]
+  },
+  "veilroll": {
+    "store": "https://apps.apple.com/us/app/photo-vault-veilroll/id6849344333",
+    "benefit": "Keep photos in an offline vault",
+    "images": [
+      {
+        "id": "6849344333",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/85/f8/c285f828-fe34-3070-6522-b4743251ce5a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/85/f8/c285f828-fe34-3070-6522-b4743251ce5a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6849344333-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 17802,
+        "sha256": "2d0112fdba29cda164d1e4f50c59d0d6f9738bc8121438c45ef5df3b0a5d79ab"
+      },
+      {
+        "id": "6849344333",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/ae/7c/19ae7cd1-afd7-e80f-eeac-bd578e9653ac/vr12-01.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/19/ae/7c/19ae7cd1-afd7-e80f-eeac-bd578e9653ac/vr12-01.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6849344333-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 605926,
+        "sha256": "35383d0f6395a7eb98c98da58a76c684a173363b1fec7e11949cf1578869b83f"
+      },
+      {
+        "id": "6849344333",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/9a/cc/599acce0-d794-1aec-cd22-52a7fc3146a5/vr12-02.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/59/9a/cc/599acce0-d794-1aec-cd22-52a7fc3146a5/vr12-02.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6849344333-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 371663,
+        "sha256": "8401c2c8cdfc7b526d6c2312cec3190c3b409c60e8f401b5192a219a94802d54"
+      },
+      {
+        "id": "6849344333",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f7/21/5ff7212d-766b-ac36-76cc-6fd95f29caa6/vr12-03.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5f/f7/21/5ff7212d-766b-ac36-76cc-6fd95f29caa6/vr12-03.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6849344333-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 359530,
+        "sha256": "a8ce9330b1f8879ada778e5bf1b9f0c2b00ae823e2e6773c97ee2371c6ab75e2"
+      }
+    ]
   }
 }
