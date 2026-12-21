@@ -146,16 +146,9 @@ def render(raw, guide):
     {badge}{related}'''
     article.clear()
     article.append(BeautifulSoup(content, 'html.parser'))
-    # A clean tutorial build runs before the SEO generator that owns these backlinks.
-    for page in json.loads((ROOT / 'scripts/seo-content.json').read_text()):
-        if not page.get('published') or page.get('discoveryBacklink') != f'guides/{guide["slug"]}/index.html':
-            continue
-        marker = 'data-structured-article-backlink-' + page['i18n']['id']
-        if not soup.find('section', attrs={marker: True}):
-            link = f'<a href="/{escape(page["slug"])}/">{escape(page["title"])}</a>'
-            block = f'<section {marker}><h2>Related practical guides</h2><ul><li>{link}</li></ul></section>'
-            soup.main.append(BeautifulSoup(block, 'html.parser'))
-    return str(soup)
+    from guide_backlinks import destinations, render as render_links
+    target = f'guides/{guide["slug"]}/index.html'
+    return render_links(str(soup), destinations().get(target))
 
 
 def localized(entry, page, text, lang, url, alternates, languages, root):

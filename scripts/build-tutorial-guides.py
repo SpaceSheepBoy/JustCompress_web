@@ -98,7 +98,13 @@ site='justcaptions' if CAPTIONS else 'justcompress'
 items=sorted([(i,v) for i,v in VIDEOS.items() if v.get('site')==site],key=lambda pair:pair[1].get('published') or '',reverse=True)
 body='<header class="guide-heading"><p class="guide-eyebrow">OUR PUBLISHED WALKTHROUGHS</p><h1>'+('Captioning video tutorials for Mac and iPhone' if CAPTIONS else 'iPhone video tutorials')+'</h1><p class="guide-lede">Watch the app in use, then open the matching written guide. Includes earlier and localized walkthroughs.</p></header><section><div class="guide-grid">'
 for i,v in items:
- body+=f'<article class="guide-card"><a href="https://www.youtube.com/watch?v={i}"><img src="{E(v["thumbnail"])}" width="480" height="360" alt="" loading="lazy" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover"></a><div><h2 style="font-size:20px">{E(v["title"])}</h2><p><a href="https://www.youtube.com/watch?v={i}">Watch on YouTube ↗</a></p><p><a href="{v["guide"]}">Written guide and app →</a></p></div></article>'
+ follow_up = ''
+ if v.get('followUp'):
+  link = v['followUp']
+  if not (ROOT / 'guides' / link['slug'] / 'index.html').is_file():
+   raise FileNotFoundError(link['slug'])
+  follow_up = f'<p><a href="/guides/{E(link["slug"])}/">{E(link["label"])}</a></p>'
+ body+=f'<article class="guide-card"><a href="https://www.youtube.com/watch?v={i}"><img src="{E(v["thumbnail"])}" width="480" height="360" alt="" loading="lazy" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover"></a><div><h2 style="font-size:20px">{E(v["title"])}</h2><p><a href="https://www.youtube.com/watch?v={i}">Watch on YouTube ↗</a></p><p><a href="{v["guide"]}">Written guide and app →</a></p>{follow_up}</div></article>'
 body+='</div><p><a class="guide-button" href="/guides/">Browse written guides →</a></p></section>'
 (ROOT/'videos').mkdir(exist_ok=True)
 (ROOT/'videos/index.html').write_text(page('/videos/','Video tutorials', 'Our published app tutorials, with YouTube videos, written guides and app links.',body,ld({'@type':'CollectionPage','name':'Video tutorial library','url':HOST+'/videos/'})))

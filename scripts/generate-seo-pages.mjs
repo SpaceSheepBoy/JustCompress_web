@@ -142,13 +142,11 @@ execFileSync('python3',[path.join(root,'scripts/article_i18n.py'),'build',...(ta
 const enrolled=pages.filter(p=>p.published);
 const directory = path.join(root, 'guides/index.html');
 fs.writeFileSync(directory, guideDirectory(fs.readFileSync(directory, 'utf8'), enrolled, esc));
-for(const [file, marker, items] of selected.filter(p=>p.published).map(p=>[p.discoveryBacklink,'structured-article-backlink-'+p.i18n.id,[p]])) {
- if(!file)continue;
- const filename=path.join(root,file); let html=fs.readFileSync(filename,'utf8');
- const pattern=new RegExp('<section data-'+marker+'(?:="")?>[\\s\\S]*?</section>','g');html=html.replace(pattern,'');
- const block='<section data-'+marker+'><h2>Related practical guides</h2><ul>'+items.map(p=>'<li><a href="/'+p.slug+'/">'+esc(p.title)+'</a></li>').join('')+'</ul></section>';
- html=html.replace('</main>',block+'</main>');fs.writeFileSync(filename,html);
-}
+// Render one list from all published records, even on a partial build.
+const destinations = new Set(selected.flatMap(p => [
+  p.slug + '/index.html', p.published && p.discoveryBacklink
+]).filter(Boolean));
+execFileSync('python3',['-B',path.join(root,'scripts/guide_backlinks.py'), ...destinations],{stdio:'inherit'});
 let currentMap=fs.readFileSync(sitemapPath,'utf8');
 for(const p of enrolled){const url=site+'/'+p.slug+'/';if(!currentMap.includes('<loc>'+url+'</loc>'))currentMap=currentMap.replace('</urlset>','<url><loc>'+url+'</loc><lastmod>'+p.reviewed+'</lastmod></url>\n</urlset>');}
 fs.writeFileSync(sitemapPath, updateGuideDates(currentMap, site, pages));

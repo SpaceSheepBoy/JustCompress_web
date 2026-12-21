@@ -6,10 +6,10 @@
 <meta content="app-id=6769563659" name="apple-itunes-app"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>M4A to MP3 Converter Online Free - No Upload | Just Compress</title>
-<meta content="Convert M4A to MP3 online for free in your browser. Private audio converter for voice memos, recordings, and music. No upload, no sign-up, no watermark." name="description"/>
+<meta content="Convert an iPhone Voice Memo from M4A to MP3 for free. Estimate which bitrates fit an upload limit and check the final MP3 size in your browser. No upload." name="description"/>
 <link href="https://justcompress.online/m4a-to-mp3/" rel="canonical"/>
 <meta content="M4A to MP3 Converter Online Free - No Upload" property="og:title"/>
-<meta content="Convert M4A, AAC, and voice memos to MP3 privately in your browser." property="og:description"/>
+<meta content="Convert an iPhone Voice Memo to MP3. Check four bitrate estimates against your upload limit, then verify the actual size. No upload." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://justcompress.online/m4a-to-mp3/" property="og:url"/>
 <meta content="#FBFAF6" name="theme-color"/>
@@ -28,6 +28,8 @@
   "featureList": [
     "Convert M4A to MP3 in the browser",
     "Works with AAC and iPhone voice memo files",
+    "Compare four MP3 size estimates with an optional file limit",
+    "Check the final MP3 byte count against the limit",
     "Files stay on your device and are never uploaded",
     "No sign-up, no watermark"
   ]
@@ -48,7 +50,7 @@
 <link href="/assets/sitewide.css?v=20261024" rel="stylesheet"/>
 <meta name="twitter:card" content="summary"/>
 <meta name="twitter:title" content="M4A to MP3 Converter Online Free - No Upload"/>
-<meta name="twitter:description" content="Convert M4A, AAC, and voice memos to MP3 privately in your browser."/>
+<meta name="twitter:description" content="Convert an iPhone Voice Memo to MP3. Check four bitrate estimates against your upload limit, then verify the actual size. No upload."/>
 <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg"/>
 <style>
 .memo-help{margin:2rem auto;line-height:1.55;max-width:48rem;overflow-wrap:anywhere}
@@ -59,6 +61,34 @@
 .memo-test{padding:1rem clamp(.8rem,4vw,1.6rem);border:1px solid #83889466;border-radius:1rem}
 .memo-test dl{display:grid;grid-template-columns:1fr auto;gap:.45rem 1rem}
 .memo-test dd{font-weight:650;font-variant-numeric:tabular-nums;margin:0;text-align:right}
+.memo-limit{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap;margin-top:1rem}
+.memo-limit label{font-weight:650;font-size:15px}
+.memo-limit input{padding:10px 12px;width:7rem;min-height:44px;font:inherit;font-size:16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);color:inherit}
+.memo-limit small,#sizePlan{font-size:14px;line-height:1.45;color:var(--ink-2)}
+#sizePlan:not(:empty){margin-top:.7rem}
+#sizePlan ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;list-style:none;padding:0;margin:.5rem 0}
+#sizePlan li{padding:.5rem .65rem;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);font-variant-numeric:tabular-nums}
+#sizePlan li>*{display:block}
+#tool [data-fit="yes"]{color:#196742}
+#tool [data-fit="no"],#sizePlan.error{color:#97341e}
+#tool>div,#tool .field{min-width:0}
+#tool .field select{font-size:16px;max-width:100%;min-width:0}
+#tool #result,#tool #dropLabel,#sizePlan{overflow-wrap:anywhere}
+#tool #result strong{display:block;font-size:clamp(18px,3vw,23px);line-height:1.2}
+main.measure:has(#tool) .panel#tool .dropzone{padding:24px 12px;min-height:130px}
+main.measure:has(#tool) .panel#tool{margin-top:0;padding:clamp(16px,3vw,32px)}
+@media(max-width:620px){
+  .site-public .nav-links{gap:6px}
+  .tool-first .hero{padding-block:14px 0}
+  .tool-first .hero h1{font-size:clamp(26px,7vw,30px);margin:8px 0}
+  .tool-first .hero .lede{margin-top:8px}
+  #sizePlan ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .memo-limit{gap:.35rem .65rem}
+  .memo-limit small{flex-basis:100%}
+  #tool .controls{gap:.7rem;margin-top:1rem}
+  #tool .field,#tool .run{width:100%}
+  main.measure:has(#tool) .panel#tool .dropzone{padding:18px 10px;min-height:110px}
+}
 </style></head>
 <body class="t-audio seo-visual tool-first compact-page site-public">
 <div class="topline"></div>
@@ -68,18 +98,22 @@
 <div class="nav-links"><a href="/tools/">Free tools</a><a href="/compress-pdf/">Compress PDF</a><a class="active" href="/compress-audio/">Compress Audio</a><a href="/compress-video/">Compress Video</a><a href="/watermark-pdf/">Watermark PDF</a><a href="/tutorials/">Help</a><a href="/blog/">Blog</a></div>
 </nav>
 </div>
-<header class="measure hero"><div class="visual-intro"><span class="kicker">FREE BROWSER TOOL</span><h1>Convert M4A to MP3,<br/><span class="thin">free &amp; private.</span></h1><p class="lede">🔒 On your device · No upload</p></div></header>
+<header class="measure hero"><div class="visual-intro"><span class="kicker">IPHONE VOICE MEMOS · FREE TOOL</span><h1>Convert M4A to MP3</h1><p class="lede">Need an MP3 for class? <a href="#voice-memo">Save a Voice Memo to Files</a> and check your size limit here. No upload.</p></div></header>
 <main class="measure">
-<div aria-label="Three simple steps" class="compact-steps"><span>📂 Choose a file</span><span>⚙️ Pick settings</span><span>⬇️ Save the result</span></div><section aria-label="M4A to MP3 converter" class="panel task-panel single-tool rise d4" id="tool">
+<section aria-label="M4A to MP3 converter" class="panel task-panel single-tool rise d4" id="tool">
 <div>
-<div class="phead"><h2>Convert M4A to MP3 now</h2><span class="mono">PRIVATE TOOL</span></div>
-<p class="hint">Pick audio. Get MP3.</p>
 <label class="dropzone" id="drop">
 <input accept="audio/*,.m4a,.aac,.caf,.aiff" id="file" type="file"/>
 <svg class="dz-ic" fill="none" viewbox="0 0 24 24"><path d="M3 12h2M7 8v8M11 4v16M15 7v10M19 10v4M21 12h0" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
-<div class="dz-title" id="dropLabel">Choose M4A audio - or drop it here</div>
+<div class="dz-title" id="dropLabel">Choose or drop a file</div>
 <div class="dz-sub">M4A, AAC, CAF, AIFF, and voice memos</div>
 </label>
+<div class="memo-limit">
+<label for="limitMB">MP3 limit in MB (optional)</label>
+<input id="limitMB" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 5" aria-describedby="unitHelp sizePlan"/>
+<small id="unitHelp">1 MB = 1,000,000 bytes</small>
+</div>
+<div id="sizePlan" role="status" aria-atomic="true"></div>
 <div class="controls">
 <label class="field">MP3 quality
           <select id="bitrate">
@@ -93,7 +127,7 @@
 </div>
 <div class="status" id="status">Pick an M4A file to begin.</div>
 <div class="progress" id="bar"><i id="barfill"></i></div>
-<div class="result" id="result"></div>
+<div class="result" id="result" role="status" aria-atomic="true"></div>
 </div>
 </section><aside class="visual-app"><img alt="" height="48" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/eb/0f/f2eb0f80-d939-c326-96aa-325fda9b5b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="48"/><div><b>Prefer an iPhone app?</b><p>Audio Compressor MP3 Converter</p></div><a href="/apps/audio-compressor/">See the app ↗</a></aside>
 <section id="voice-memo" class="memo-help">
@@ -102,13 +136,13 @@
 <p>Save the recording to Files, convert it to MP3, then attach the downloaded copy. Changing the file name from .m4a to .mp3 leaves the audio format unchanged.</p>
 <ol>
 <li>In Voice Memos, select the recording. Tap More, then Share. If you see Options, choose Rendered for one mixed M4A file. Choose Save to Files. <a href="https://support.apple.com/guide/iphone/share-a-recording-iph3d6dc359/ios">Apple’s sharing instructions</a></li>
-<li>Choose that file above. For speech with a tight file limit, try <strong>Voice (64 kbps)</strong> first. Select Convert to MP3. For an iPhone app, see <a href="/apps/audio-compressor/">Audio Compressor MP3 Converter</a>.</li>
+<li>Choose that file above. If your school sets a size limit, enter it in MB. Compare the four estimates and choose a bitrate your class accepts. For speech, <strong>Voice (64 kbps)</strong> makes the smallest file. Select Convert to MP3. For an iPhone app, see <a href="/apps/audio-compressor/">Audio Compressor MP3 Converter</a>.</li>
 <li>Open the downloaded .mp3. Play the first and last few seconds. Check its size against the assignment limit. Attach it and wait for the school site to confirm submission.</li>
 </ol>
 <div class="memo-test"><h3>Why did my MP3 get bigger?</h3>
-<p>MP3 can use more bits per second than the original. Try our <a download href="/m4a-to-mp3/three-tones-mono.m4a">six-second M4A sample</a>. It contains three rising tones, with no speech. Save it, then convert it twice.</p>
+<p>MP3 can use more bits per second than the original. Try our <a download href="/m4a-to-mp3/three-tones-mono.m4a">six-second M4A sample</a>. It contains three rising tones, with no speech. Save it and enter <strong>0.08 MB</strong> as a practice limit. Convert it twice. Only the 64 kbps copy below fits in 80,000 bytes.</p>
 <dl><dt>Original AAC · mono</dt><dd>64,654 bytes</dd><dt>Voice · 64 kbps</dt><dd>48,835 bytes</dd><dt>Balanced · 128 kbps</dt><dd>97,527 bytes</dd></dl>
-<p>We downloaded both MP3s in Chrome and checked the format with ffprobe. Both kept all three tones. Your recording can give different results. Listen before you submit.</p>
+<p>To estimate bytes, multiply seconds by kbps and then by 125. At 64 kbps, six seconds gives 48,000 bytes before headers and padding. We downloaded both MP3s in Chrome and checked the format with ffprobe. Both kept all three tones. Your recording can give different results. Listen before you submit.</p>
 </div></section>
 <div class="sec-head"><span class="eyebrow">Related tools</span><h2>More audio tools</h2></div>
 <div class="mini-tools">
@@ -129,21 +163,133 @@ import { $, baseName, cleanupFFmpeg, downloadBlob, ensureFFmpeg, extension, form
 import { fetchFile } from '/vendor/util/index.js';
 
 let picked = null;
+let duration;
+let exported;
+let releaseProbe;
+
+function limitBytes(){
+  const raw = $('limitMB').value.trim().replace(',', '.');
+  if(!raw) return null;
+  if(!/^(?:\d+(?:\.\d{0,6})?|\.\d{1,6})$/.test(raw)) return NaN;
+  const [whole, fraction = ''] = raw.split('.');
+  const bytes = Number(whole) * 1e6 + Number(fraction.padEnd(6, '0'));
+  return Number.isSafeInteger(bytes) && bytes > 0 ? bytes : NaN;
+}
+
+function readDuration(){
+  const audio = new Audio();
+  const url = URL.createObjectURL(picked);
+  const timer = setTimeout(() => finish(NaN), 8000);
+  releaseProbe = () => {
+    clearTimeout(timer);
+    audio.onloadedmetadata = audio.onerror = null;
+    audio.removeAttribute('src');
+    URL.revokeObjectURL(url);
+    releaseProbe = null;
+  };
+  function finish(seconds){
+    releaseProbe();
+    duration = seconds;
+    updateSize();
+  }
+  audio.preload = 'metadata';
+  audio.onloadedmetadata = () => finish(audio.duration);
+  audio.onerror = () => finish(NaN);
+  audio.src = url;
+}
+
+function renderPlan(cap){
+  const plan = $('sizePlan');
+  plan.replaceChildren();
+  $('limitMB').setAttribute('aria-invalid', String(Number.isNaN(cap)));
+  plan.classList.toggle('error', Number.isNaN(cap));
+  if(cap === null) return;
+  if(!Number.isFinite(cap)){
+    plan.textContent = 'Enter a positive MB limit with up to six decimal places, or leave it blank.';
+    return;
+  }
+  if(!picked){
+    plan.textContent = 'Choose a recording to compare the four MP3 sizes.';
+    return;
+  }
+  if(duration === undefined){
+    plan.textContent = 'Reading the recording length…';
+    if(!releaseProbe) readDuration();
+    return;
+  }
+  if(!Number.isFinite(duration) || duration <= 0){
+    plan.textContent = 'Your browser could not read the duration. You can still try converting. We will check the final MP3 size.';
+    return;
+  }
+  const list = document.createElement('ul');
+  let fits = 0;
+  for(const option of $('bitrate').options){
+    const kbps = parseInt(option.value, 10);
+    const estimate = Math.ceil(duration * kbps * 1000 / 8);
+    const over = estimate > cap;
+    if(!over) fits++;
+    const item = document.createElement('li');
+    const rate = document.createElement('b');
+    rate.textContent = kbps + ' kbps';
+    const verdict = document.createElement('strong');
+    verdict.dataset.fit = over ? 'no' : 'yes';
+    verdict.textContent = over ? 'Over limit' : 'May fit';
+    item.append(rate, (estimate / 1e6).toLocaleString('en-US', {maximumFractionDigits:6}) + ' MB', verdict);
+    list.append(item);
+  }
+  plan.append('Estimated MP3 sizes for ' + duration.toLocaleString('en-US', {maximumFractionDigits:2}) + ' seconds', list,
+    fits ? 'Allow room for MP3 headers and padding. We check the actual size after conversion.' :
+    'All four estimates exceed the limit. Check if your class allows a shorter recording.');
+}
+
+function updateSize(){
+  const cap = limitBytes();
+  renderPlan(cap);
+  const result = $('result');
+  result.replaceChildren();
+  result.classList.toggle('show', !!exported);
+  if(!exported) return;
+  const {size, rate} = exported;
+  if(Number.isFinite(cap)){
+    const label = document.createElement('strong');
+    label.dataset.fit = size <= cap ? 'yes' : 'no';
+    label.textContent = (size <= cap ? 'Within limit' : 'Over limit') + ' · ' +
+      size.toLocaleString('en-US') + ' of ' + cap.toLocaleString('en-US') + ' bytes';
+    result.append(label);
+  }
+  result.append(picked.name + ' · ' + picked.size.toLocaleString('en-US') + ' bytes → MP3 (' + rate +
+    ' kbps) · ' + size.toLocaleString('en-US') + ' bytes. ');
+  if(Number.isFinite(cap) && size > cap){
+    result.append(rate > 64 ? 'Try a lower bitrate if your class allows it.' : 'This is the smallest bitrate. Ask if you can shorten the recording.');
+  }else if(cap === null && size > picked.size){
+    result.append('The MP3 is larger. Try a lower bitrate if the size limit requires it.');
+  }else{
+    result.append('Play the downloaded file before you submit it.');
+  }
+}
+$('limitMB').addEventListener('input', updateSize);
 
 function setFile(file){
-  if(!file) return;
+  if(!file || $('file').disabled) return;
+  if(releaseProbe) releaseProbe();
+  duration = exported = undefined;
   picked = file;
   $('dropLabel').textContent = `${file.name} · ${formatMB(file.size)}`;
   $('go').disabled = false;
   $('status').textContent = 'Ready. Click Convert to MP3.';
-  $('result').classList.remove('show');
+  updateSize();
 }
 
 wireSingleFileDrop({ drop: $('drop'), input: $('file'), onFile: setFile });
 
 $('go').addEventListener('click', async () => {
   if(!picked) return;
-  $('go').disabled = true;
+  $('go').disabled = $('file').disabled = $('bitrate').disabled = true;
+  exported = undefined;
+  updateSize();
+  const rate = $('bitrate').value;
+  const inName = `input.${extension(picked.name, 'm4a')}`;
+  const outName = 'output.mp3';
   $('status').textContent = 'Loading engine...';
   try{
     const source = picked;
@@ -151,24 +297,22 @@ $('go').addEventListener('click', async () => {
       $('bar').classList.add('show');
       $('barfill').style.width = `${Math.round(progress * 100)}%`;
     });
-    const inName = `input.${extension(source.name, 'm4a')}`;
-    const outName = 'output.mp3';
     await ffmpeg.writeFile(inName, await fetchFile(source));
-    await ffmpeg.exec(['-i', inName, '-vn', '-c:a', 'libmp3lame', '-b:a', $('bitrate').value, outName]);
+    const code = await ffmpeg.exec(['-i', inName, '-vn', '-c:a', 'libmp3lame', '-b:a', rate, outName]);
+    if(code !== 0) throw new Error('Cannot convert this recording. Check that the original file plays.');
     const data = await ffmpeg.readFile(outName);
     const output = new Blob([data], { type: 'audio/mpeg' });
     downloadBlob(output, `${baseName(source.name)}.mp3`);
-    await cleanupFFmpeg([inName, outName]);
-    $('result').className = 'result show';
-    $('result').textContent = `${source.name} · ${source.size.toLocaleString('en-US')} bytes → MP3 · ${output.size.toLocaleString('en-US')} bytes.` +
-      (output.size > source.size ? ' The MP3 is larger. Try a lower bitrate if the size limit requires it.' : ' Play the downloaded file before you submit it.');
+    exported = {size: output.size, rate: parseInt(rate, 10)};
+    updateSize();
     $('status').textContent = 'Ready again. No upload.';
   }catch(error){
     $('status').textContent = `Something went wrong: ${error && error.message ? error.message : error}`;
   }finally{
+    await cleanupFFmpeg([inName, outName]);
     $('bar').classList.remove('show');
     $('barfill').style.width = '0';
-    $('go').disabled = false;
+    $('go').disabled = $('file').disabled = $('bitrate').disabled = false;
   }
 });
 </script>

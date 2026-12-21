@@ -24,7 +24,11 @@
     "published": "2026-09-30",
     "verified": "2026-10-22",
     "guide": "/apps/glowpop/",
-    "site": "justcompress"
+    "site": "justcompress",
+    "followUp": {
+      "slug": "selfie-glasses-screen-reflections",
+      "label": "Reduce screen reflections in glasses"
+    }
   },
   "41vaGlaPZw8": {
     "title": "How to Batch Translate Subtitles on iPhone",
@@ -69,7 +73,11 @@
     "published": "2026-10-10",
     "verified": "2026-10-22",
     "guide": "/guides/apple-log-to-rec709-iphone/",
-    "site": "justcompress"
+    "site": "justcompress",
+    "followUp": {
+      "slug": "technical-vs-creative-luts",
+      "label": "Choose a conversion LUT or a creative look"
+    }
   },
   "60yNDWsHRmg": {
     "title": "How to Batch Resize Videos on Mac",
@@ -204,7 +212,11 @@
     "published": "2026-09-22T16:20:46Z",
     "verified": "2026-10-22",
     "guide": "/guides/hdr-to-sdr-iphone/",
-    "site": "justcompress"
+    "site": "justcompress",
+    "followUp": {
+      "slug": "rec-709-vs-rec-2020",
+      "label": "Does a Rec.2020 label always mean HDR?"
+    }
   },
   "JAzV-jvlryk": {
     "title": "How to Add a Watermark to a PDF on iPhone",
@@ -231,7 +243,11 @@
     "published": "2026-10-03",
     "verified": "2026-10-22",
     "guide": "/guides/hdr-to-sdr-iphone/",
-    "site": "justcompress"
+    "site": "justcompress",
+    "followUp": {
+      "slug": "hdr-tone-mapping-highlights",
+      "label": "Why bright skies change in an SDR copy"
+    }
   },
   "M1ndSYngnoI": {
     "title": "How to Style Captions on Mac",
@@ -465,7 +481,11 @@
     "published": "2026-10-12T16:30:14+00:00",
     "verified": "2026-10-22",
     "guide": "/guides/batch-convert-hdr-videos-iphone/",
-    "site": "justcompress"
+    "site": "justcompress",
+    "followUp": {
+      "slug": "hlg-vs-pq-hdr-video",
+      "label": "Check HLG and PQ before a batch conversion"
+    }
   },
   "rD66npqsPNc": {
     "title": "How to Translate Captions on Mac",

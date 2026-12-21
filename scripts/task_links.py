@@ -19,16 +19,37 @@ ROUTES = {
         ("Send a smaller recording on WhatsApp", "compress-audio-for-whatsapp"),
     ],
     "compress-video": [
+        ("Fit a video under your Discord upload limit", "compress-video-for-discord"),
+        ("Compare H.264 and HEVC file sizes", "h264-to-hevc-smaller-copy"),
         ("Fit an iPhone video into a Gmail attachment", "fit-iphone-video-personal-gmail-attachment"),
         ("Keep the original when making a smaller video", "make-iphone-video-smaller-without-zip"),
         ("Check color and codec before converting", "hdr-vs-hevc-vs-mp4"),
+    ],
+    "pdf-to-jpg": [
+        ("Save PDF pages as JPG images on iPhone", "pdf-pages-to-jpg-iphone"),
+    ],
+    "watermark-pdf": [
+        ("Keep small text readable under a DRAFT watermark", "draft-watermark-pdf-readable"),
+        ("Why a watermark leaves private text visible", "pdf-watermark-not-redaction"),
+    ],
+    "mov-to-mp4": [
+        ("Choose a compatible codec for an iPhone HEVC video", "hevc-to-mp4-iphone"),
+        ("Why an MP4 can still contain HDR video", "hdr-vs-hevc-vs-mp4"),
     ],
     "compress-pdf": [
         ("Compress a scan without losing fine print", "compress-scanned-pdf-readable"),
         ("Prepare a receipt for SAP Concur", "compress-pdf-receipt-sap-concur-iphone"),
         ("Combine several scanned pages into one PDF", "scan-several-paper-pages-one-pdf-iphone"),
     ],
+    "mp3-to-m4a": [
+        ("Compare AAC and MP3 before converting", "aac-vs-mp3"),
+    ],
+    "trim-audio": [
+        ("Keep a WAV master and share a smaller MP3 copy", "wav-to-mp3-editing-copy"),
+    ],
     "combine-photos": [
+        ("Keep faces inside the collage frame", "photo-collage-crop-faces"),
+        ("Check the crop from a 4 × 6 layout to a 5 × 7 print", "5x7-photo-crop-ratio"),
         ("Fit four photos on a 4 × 6 print", "put-four-photos-on-one-4x6-print-iphone"),
         ("Check 4 × 6 pixels at 300 DPI", "4x6-photo-pixels-300-dpi"),
         ("Turn receipt screenshots into one upload", "combine-receipt-screenshots-one-upload-iphone"),
@@ -76,7 +97,8 @@ def apply():
         if not slug:
             content = content.replace('>Easy Background Remover</a>', '>White Background Photo Cutout</a>')
             content = content.replace('>Video guides →</a>', '>All guides →</a>')
-        anchor = '<aside'
+        # Keep links outside the tool's download panel.
+        anchor = '<aside class="visual-app"' if slug in {'pdf-to-jpg', 'trim-audio'} else '<aside'
         if anchor not in content:
             raise ValueError(f"No insertion point in {slug}")
         content = content.replace(anchor, block + anchor, 1)
