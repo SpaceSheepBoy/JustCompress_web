@@ -311,15 +311,16 @@
       ]
     },
     "guides/hdr-to-sdr-iphone/index.html": {
-      "src": "/assets/guides/editorial/hdr-brightness-web-be60c099c1d2.webp",
-      "width": 1536,
-      "height": 1024,
-      "alt": "A bright window scene and brightness ranges explain HDR-to-SDR tone mapping without pretending this webpage displays HDR.",
-      "caption": "AI-generated explanation of brightness ranges and tone mapping. This ordinary webpage is not a true HDR display comparison or an App export test.",
+      "src": "/assets/guides/hdr-to-sdr-iphone-dec22.webp",
+      "width": 1400,
+      "height": 933,
+      "alt": "A camera faces a bright kitchen window with a white mug and dark cloth nearby.",
+      "caption": "AI illustration of a scene you can use to check lights and shadows.",
       "tool": "built-in imagegen",
-      "provenance": "Generated with the built-in imagegen tool on 2026-11-17. Prompt and original generation result are retained in growth/output/seo-agent/2026-11-17/all-article-images/. Conceptual educational artwork, not measured App behavior.",
+      "provenance": "Original and prompt retained in the December 22 Space Sheep Studio research receipt.",
       "remove_sources": [
-        "/assets/apps/90b9def57ec24b0d9a.jpg"
+        "/assets/apps/90b9def57ec24b0d9a.jpg",
+        "/assets/guides/videofix-pc-check.webp"
       ]
     },
     "guides/hdr-photos-to-sdr-iphone/index.html": {

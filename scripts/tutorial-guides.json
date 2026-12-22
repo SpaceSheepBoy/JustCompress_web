@@ -46,7 +46,7 @@
       "/hdr-video-checker/",
       "/guides/hdr-vs-sdr-video/"
     ],
-    "modified": "2026-12-17",
+    "modified": "2026-12-22",
     "videofix_case": "pc",
     "steps_ja": [
       "パソコンで同じ動画を別のプレーヤーで開きます。自然な色で見られれば、変換は不要です。",
@@ -59,7 +59,9 @@
     "shorts_durations": {
       "en": "PT17.933S",
       "ja": "PT21.6S"
-    }
+    },
+    "workflow_version": "1.0.14",
+    "published": "2026-10-22"
   },
   {
     "slug": "hevc-to-mp4-iphone",

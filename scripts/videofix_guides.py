@@ -118,6 +118,12 @@ def render(raw, guide):
                     'duration': guide['shorts_durations'][lang]
                 })
             node.string = json.dumps(detail, ensure_ascii=False).replace('</', '<\\/')
+    workflow_version = escape(guide.get('workflow_version', '1.0.13'))
+    export_check = ''
+    early_badge = ''
+    if guide['slug'] == 'hdr-to-sdr-iphone':
+        early_badge = str(badge)
+        export_check = (ROOT / 'scripts/guide-layouts/hdr-to-sdr-export-check.html').read_text()
     steps = ''.join(f'<li>{escape(text)}</li>' for text in guide['steps'])
     ja_steps = ''.join(f'<li>{escape(text)}</li>' for text in guide['steps_ja'])
     faq = ''.join(f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q, a in guide['faq'])
@@ -125,11 +131,12 @@ def render(raw, guide):
       <div class="vf-watch">
         {player(topic, 'en', title)}
         <div><ol>{steps}</ol>
-         <p class="vf-note">The videos show an earlier interface. These steps use VideoFix 1.0.13. Each successful conversion counts as one of the first three free conversions, even in a batch.</p>
+         <p class="vf-note">The videos show an earlier interface. These steps use VideoFix {workflow_version}. Each successful conversion counts as one of the first three free conversions, even in a batch.</p>
         </div>
       </div>
       <details class="vf-language"><summary>Full walkthrough on YouTube</summary>{youtube}</details>
     </section>
+    {early_badge}{export_check}
     {example(topic, guide['sections'])}
     <section id="vf-ja" lang="ja">
       <h2>{ja_title}</h2>

@@ -6055,72 +6055,76 @@
   {
     "slug": "guides/mp3-to-wav-compatible-copy",
     "tag": "PRACTICAL GUIDE",
-    "title": "Need a WAV File? Converting an MP3 Does Not Restore Detail",
-    "description": "Converting an MP3 to WAV can satisfy a file-format requirement, but it cannot recover sound discarded when the MP3 was made.",
-    "reviewed": "2026-11-25",
+    "title": "Convert MP3 to WAV for Editing",
+    "description": "Convert MP3 to a compatible WAV copy. Try our eight-second sample to see how PCM WAV grows without recovering the original sound.",
+    "reviewed": "2026-12-22",
     "published": "2026-11-22",
     "appId": "6769563659",
-    "direct": "Convert MP3 to WAV when a recipient or editor needs WAV. Keep the MP3 source because decoding it into WAV does not restore detail already discarded.",
+    "direct": "Convert MP3 to PCM WAV when an editor or recipient requires it. Keep the MP3. The WAV can be easier to import, but it contains only the audio decoded from that MP3.",
     "cards": [
       {
         "id": "choice",
-        "heading": "Start with the decision",
-        "body": "A recipient may require WAV for an editing or playback workflow. That requirement is different from asking for better sound. A larger decoded file can contain the same audible limitations as the small MP3, including distortion or missing detail."
+        "heading": "Ask for the exact WAV format",
+        "body": "If the recipient specifies PCM, sample rate, bit depth or mono versus stereo, match those settings. WAV is a container and the extension alone does not tell you what is inside."
       }
     ],
     "steps": [
       {
         "id": "step-1",
-        "text": "Keep the MP3 and read the recipient’s actual format requirements. Do not infer sample rate or bit depth from the filename."
+        "text": "In Audio Compressor MP3 Converter, tap Convert and import the MP3 from Files."
       },
       {
         "id": "step-2",
-        "text": "In Audio Compressor MP3 Converter, use audio format conversion and choose the available output that matches the requirement. Save a separate copy rather than replacing the source."
+        "text": "Choose WAV and tap Convert to WAV. Save a separate copy. The app may ask you to unlock Pro before it exports. If the interface does not offer a required setting, use a converter that does."
       },
       {
         "id": "step-3",
-        "text": "Open the saved file in the receiving app. Check duration, the beginning and end, and any place that must align with video. Keep enough storage for a larger output."
+        "text": "Open the WAV in the receiving app. Confirm it imports and check the first and last sounds. For video work, check sync at both ends."
       }
     ],
     "sections": [
       {
         "id": "detail-0",
-        "heading": "Why size can increase",
-        "body": "A typical uncompressed WAV stores decoded samples rather than the MP3’s compact representation. Its size therefore follows duration, channels, sample rate and sample format. Increasing these settings cannot reconstruct the earlier source. Renaming .mp3 to .wav does not perform decoding or create a valid WAV."
+        "heading": "Try our eight-second sample",
+        "body": "We generated a mono tone clip, encoded it to a 64 kbps MP3 and decoded that MP3 to 44.1 kHz, 16-bit mono PCM with FFmpeg. The MP3 was 64,617 bytes. The decoded WAV was 705,678 bytes, about 11 times larger. Download all three files below."
       },
       {
         "id": "detail-1",
-        "heading": "Use conversion for compatibility",
-        "body": "Its current listing includes audio compression and format conversion, with MP3 and WAV among supported formats. Match the choices actually offered in your workflow; no particular professional delivery preset is promised. Avoid repeated MP3 exports while preparing a working copy."
+        "heading": "What changed in the test",
+        "body": "The MP3 and its WAV copy decoded to identical 16-bit PCM samples in FFmpeg. The original WAV and the decoded WAV differed. The larger file records what the MP3 decoder produced. If you have the original WAV, use it for editing."
       }
     ],
-    "figure": "/assets/guides/mp3-to-wav-compatible-copy.webp",
-    "figureAlt": "Photographic sound-editing desk with headphones, one audio reel, and two physical file cards MP3 and WAV",
-    "figureCaption": "AI-generated conceptual illustration, not an App screenshot, measured result or real export.",
-    "figureWidth": 1536,
-    "figureHeight": 1024,
-    "faqs": [
-      {
-        "id": "reader-question-1",
-        "heading": "Why is the resulting WAV larger?",
-        "body": "A typical uncompressed WAV stores decoded samples. The larger byte count describes that representation, not recovered sound detail."
-      },
-      {
-        "id": "reader-question-2",
-        "heading": "Can I rename the MP3 file with a .wav extension?",
-        "body": "No. Use a converter so the contents are written in a WAV file, then test that file in the required workflow."
-      }
-    ],
+    "figure": "/assets/guides/mp3-to-wav-compatible-copy-dec22.webp",
+    "figureAlt": "Headphones and a recorder sit beside MP3 and WAV file sleeves.",
+    "figureCaption": "AI illustration. The waveforms are illustrative. Find the measured sample files below.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "faqs": [],
     "sources": [
       {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.5 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      },
+      {
         "id": "reference",
-        "label": "Reference: manual.audacityteam.org",
+        "label": "Audacity manual on lossy MP3 encoding",
         "url": "https://manual.audacityteam.org/man/mp3_export_options.html"
       },
       {
-        "id": "store",
-        "label": "Audio Compressor MP3 Converter 1.2.1: current iPhone features",
-        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+        "id": "original",
+        "label": "Original tone recording (WAV)",
+        "url": "/guides/mp3-to-wav-compatible-copy/samples/original.wav"
+      },
+      {
+        "id": "mp3",
+        "label": "64 kbps sample (MP3)",
+        "url": "/guides/mp3-to-wav-compatible-copy/samples/source.mp3"
+      },
+      {
+        "id": "decoded",
+        "label": "Decoded copy (PCM WAV)",
+        "url": "/guides/mp3-to-wav-compatible-copy/samples/decoded.wav"
       }
     ],
     "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
@@ -6135,28 +6139,36 @@
     "i18n": {
       "id": "mp3-to-wav-compatible-copy",
       "ui": {
-        "chooseHeading": "Ask what kind of WAV the recipient needs",
-        "stepsHeading": "Make and test a separate WAV copy",
+        "chooseHeading": "Check the format request",
+        "stepsHeading": "Export and open a test copy",
         "choose": "Quick check",
         "steps": "Steps",
         "details": "Details"
       },
       "diagram": {},
       "photo": {
-        "alt": "Photographic sound-editing desk with headphones, one audio reel, and two physical file cards MP3 and WAV",
-        "caption": "AI-generated conceptual illustration, not an App screenshot, measured result or real export."
+        "alt": "Headphones and a recorder sit beside MP3 and WAV file sleeves.",
+        "caption": "AI illustration. The waveforms are illustrative. Find the measured sample files below."
       }
     },
     "workflowHtml": true,
     "omitWorkflow": true,
     "photoExample": {
-      "src": "/assets/guides/mp3-to-wav-compatible-copy.webp",
-      "width": 1536,
-      "height": 1024,
-      "kind": "educational-illustration",
-      "provenance": "Built-in imagegen, 2026-11-22. Original and full prompt retained in growth/output/seo-agent/2026-11-22/."
+      "src": "/assets/guides/mp3-to-wav-compatible-copy-dec22.webp",
+      "width": 1400,
+      "height": 933,
+      "provenance": "Original and prompt retained in the December 22 Space Sheep Studio research receipt.",
+      "kind": "educational-illustration"
     },
-    "discoveryBacklink": "guides/wav-to-mp3-editing-copy/index.html"
+    "discoveryBacklink": "guides/wav-to-mp3-editing-copy/index.html",
+    "appScreen": {
+      "src": "/assets/guides/iphone-voice-memo-wav-for-field-recording-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "The conversion screen shows an MP3 example. Choose WAV for this task.",
+      "hint": "Open the audio converter and choose WAV. The example screen shows MP3 selected.",
+      "source": "App screenshot"
+    }
   },
   {
     "slug": "guides/log-noise-after-rec709",
@@ -16671,6 +16683,11 @@
         "id": "related",
         "label": "Related practical guide",
         "url": "/guides/wav-to-mp3-editing-copy/"
+      },
+      {
+        "id": "mp3-wav-test",
+        "label": "See how much larger a WAV copy gets",
+        "url": "/guides/mp3-to-wav-compatible-copy/"
       }
     ],
     "figure": "/assets/guides/convert-wav-mp3-car-usb-iphone.webp",
@@ -30887,6 +30904,11 @@
         "id": "related",
         "label": "Related guide or app help",
         "url": "/guides/wav-to-mp3-editing-copy/"
+      },
+      {
+        "id": "mp3-wav-test",
+        "label": "Convert an existing MP3 to WAV",
+        "url": "/guides/mp3-to-wav-compatible-copy/"
       }
     ],
     "figure": "/assets/guides/iphone-voice-memo-wav-for-field-recording.webp",
@@ -31449,5 +31471,125 @@
       "source": "App Store preview"
     },
     "discoveryBacklink": "guides/clear-glass-cutout-iphone/index.html"
+  },
+  {
+    "slug": "guides/iphone-dolby-vision-shows-as-hlg",
+    "tag": "VIDEO GUIDE",
+    "title": "Why iPhone Dolby Vision Shows Up as HLG",
+    "description": "An iPhone Dolby Vision file can play as HLG on a TV. Check the original and the copy with two downloadable samples before converting.",
+    "reviewed": "2026-12-22",
+    "published": "2026-12-22",
+    "appId": "6812821310",
+    "direct": "An iPhone Dolby Vision Profile 8.4 clip can show up as HLG when the playback device uses its HLG picture and does not apply the Dolby Vision metadata. Check the file itself before you convert it.",
+    "cards": [
+      {
+        "id": "quick-check",
+        "heading": "Check the file and the player",
+        "body": "A TV badge identifies the mode used for playback. Open the original and the file you sent in the linked HDR checker. If both show Dolby Vision but the TV reports HLG, check whether that player, connection and TV support Profile 8.4. If only the original shows Dolby Vision, try copying the original again without conversion."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "Keep the original if the HLG playback looks right. If your screen needs SDR, open our VideoFix: HDR Video Converter on iPhone and choose Repair video color."
+      },
+      {
+        "id": "step-2",
+        "text": "Select the HDR clip. Check for Rec.709 SDR in the output line and tap Convert."
+      },
+      {
+        "id": "step-3",
+        "text": "Save the SDR file separately. Open it on the target screen and check faces, bright areas and sound."
+      }
+    ],
+    "sections": [
+      {
+        "id": "check-samples",
+        "heading": "Try two files that both show HLG",
+        "body": "Our VideoFix iPhone export and the plain HLG fixture both report the HLG transfer tag (arib-std-b67) in ffprobe. Only the VideoFix sample reports Dolby Vision profile 8, compatibility ID 4 and Dolby Vision metadata. Download both files below, then compare their results in the checker. If a reader cannot identify the metadata, inspect the original with a second tool before assuming it is missing."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "apple",
+        "label": "Apple guidance on Dolby Vision Profile 8.4",
+        "url": "https://developer.apple.com/documentation/technotes/tn3145-hdr-video-metadata"
+      },
+      {
+        "id": "dolby",
+        "label": "Dolby documentation on the compatible HLG layer",
+        "url": "https://professionalsupport.dolby.com/s/article/Using-an-Apple-iPhone-12-captured-Dolby-Vision-content-as-a-source-in-a-Dolby-Vision-production?language=en_US"
+      },
+      {
+        "id": "store",
+        "label": "VideoFix: HDR Video Converter 1.0.14 on the App Store",
+        "url": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4"
+      },
+      {
+        "id": "dv-sample",
+        "label": "Download our Dolby Vision 8.4 sample (MP4)",
+        "url": "/guides/iphone-dolby-vision-shows-as-hlg/samples/videofix-profile-84.mp4"
+      },
+      {
+        "id": "hlg-sample",
+        "label": "Download a plain HLG sample (MP4)",
+        "url": "/hdr-video-checker/fixtures/bars-hlg.mp4"
+      },
+      {
+        "id": "checker",
+        "label": "Check the file for HDR and Dolby Vision",
+        "url": "/hdr-video-checker/"
+      }
+    ],
+    "related": [
+      {
+        "id": "rework",
+        "label": "Convert HDR video to SDR on iPhone",
+        "url": "/guides/hdr-to-sdr-iphone/"
+      },
+      {
+        "id": "transfer",
+        "label": "Compare HLG and PQ",
+        "url": "/guides/hlg-vs-pq-hdr-video/"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "appScreen": {
+      "src": "/assets/guides/iphone-hdr-before-capcut-sdr-edit-app.webp",
+      "width": 1206,
+      "height": 2622,
+      "alt": "VideoFix home screen with Repair video color.",
+      "hint": "For an SDR copy, choose Repair video color. Keep the original Dolby Vision file.",
+      "source": "App screenshot"
+    },
+    "i18n": {
+      "id": "iphone-dolby-vision-shows-as-hlg",
+      "ui": {
+        "chooseHeading": "Find where the label changed",
+        "stepsHeading": "Make an SDR copy if needed"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A phone and television display the same coastal scene.",
+        "caption": "AI illustration of the same clip on two devices. The picture does not show measured HDR playback."
+      }
+    },
+    "discoveryBacklink": "guides/hlg-vs-pq-hdr-video/index.html",
+    "figure": "/assets/guides/iphone-dolby-vision-shows-as-hlg-dec22.webp",
+    "figureAlt": "A phone and television display the same coastal scene.",
+    "figureCaption": "AI illustration of the same clip on two devices. The picture does not show measured HDR playback.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "photoExample": {
+      "src": "/assets/guides/iphone-dolby-vision-shows-as-hlg-dec22.webp",
+      "width": 1400,
+      "height": 933,
+      "provenance": "Original and prompt retained in the December 22 Space Sheep Studio research receipt.",
+      "kind": "educational-illustration"
+    }
   }
 ]

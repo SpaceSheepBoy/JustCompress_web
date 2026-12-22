@@ -70,6 +70,8 @@ MORE_GUIDES = [
             ("technical-vs-creative-luts", "Choose a conversion or a creative LUT"),
             ("rec-709-vs-rec-2020", "Choose Rec. 709 or Rec. 2020"),
             ("hlg-vs-pq-hdr-video", "Identify HLG or PQ video"),
+            ("hdr-to-sdr-iphone", "Convert iPhone HDR video to SDR"),
+            ("iphone-dolby-vision-shows-as-hlg", "Why Dolby Vision plays as HLG"),
             ("hdr-tone-mapping-highlights", "Keep detail in bright highlights"),
         ],
     ),
@@ -94,6 +96,7 @@ MORE_GUIDES = [
             ("aac-vs-mp3", "Choose AAC or MP3 for sharing"),
             ("pitch-vs-tempo-music-practice", "Slow a song without changing pitch"),
             ("wav-to-mp3-editing-copy", "Make an MP3 and keep the WAV master"),
+            ("mp3-to-wav-compatible-copy", "Convert MP3 to a WAV editing copy"),
         ],
     ),
     (

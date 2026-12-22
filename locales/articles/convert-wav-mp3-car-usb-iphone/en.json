@@ -13,6 +13,7 @@
   "sources.reader-question.label": "Public reader discussion",
   "sources.store.label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
   "related.related.label": "Related practical guide",
+  "related.mp3-wav-test.label": "See how much larger a WAV copy gets",
   "steps.step-1.text": "Pick one WAV track with a quiet passage and a loud one. Save the original in Files before you start.",
   "steps.step-2.text": "Open the track in Audio Compressor MP3 Converter, choose MP3 as the output and export a copy. Listen to the copy on the phone first. If the app offers settings the manual calls for, use those settings.",
   "steps.step-3.text": "Copy the MP3 to a USB drive the stereo supports. Check that the stereo lists the track and plays it through the loud and quiet passages. Start with one track in a simple folder.",
