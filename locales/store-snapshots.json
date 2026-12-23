@@ -287,12 +287,12 @@
     },
     "pt": {
       "trackName": "VideoFix: Conversor HDR",
-      "version": "1.0.6",
+      "version": "1.0.15",
       "releaseDate": "2026-09-17T07:00:00Z",
       "minimumOsVersion": "17.0",
       "trackViewUrl": "https://apps.apple.com/br/app/videofix-conversor-hdr/id6812821310?uo=4",
       "country": "br",
-      "checked_at": "2026-10-26T23:43:10.734648+00:00",
+      "checked_at": "2026-12-23T14:36:00+01:00",
       "source_url": "https://itunes.apple.com/lookup?id=6812821310&country=br&lang=pt_br",
       "screens": [
         {
