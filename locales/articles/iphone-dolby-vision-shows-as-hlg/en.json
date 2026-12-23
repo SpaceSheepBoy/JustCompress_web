@@ -17,6 +17,7 @@
   "sources.checker.label": "Check the file for HDR and Dolby Vision",
   "related.rework.label": "Convert HDR video to SDR on iPhone",
   "related.transfer.label": "Compare HLG and PQ",
+  "related.dec23-hdr-vs-sdr-video.label": "Compare HDR and SDR video file tags",
   "steps.step-1.text": "Keep the original if the HLG playback looks right. If your screen needs SDR, open our VideoFix: HDR Video Converter on iPhone and choose Repair video color.",
   "steps.step-2.text": "Select the HDR clip. Check for Rec.709 SDR in the output line and tap Convert.",
   "steps.step-3.text": "Save the SDR file separately. Open it on the target screen and check faces, bright areas and sound.",

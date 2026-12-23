@@ -1,9 +1,9 @@
 {
   "article": "hlg-vs-pq-hdr-video",
   "component": "article-hlg-vs-pq-hdr-video",
-  "checked_at": "2026-11-25T12:52:58.437656+01:00",
-  "source_sha256": "bbbfeb46a3703a7c2d19e9d6948a5ee20651fc4604f06d0be229f9f08f4a59c5",
-  "context_sha256": "3cb6fbbd6a1759880ff43d511882d36680b0050ca3910fcb30fb71d8410ef465",
+  "checked_at": "2026-12-23T10:39:58.983851+01:00",
+  "source_sha256": "3fd2de27ce2a700e180e76d1816ac5032d07bb8e1a62500af02e4d8913a0d45e",
+  "context_sha256": "d461c8bd5a1dae663100dd0b63427e42d3569aee1b44e80832b8d7de0ba19163",
   "catalogs": {},
   "languages": {}
 }

@@ -13,6 +13,7 @@
   "sources.reader-question.label": "Reader question",
   "sources.store.label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
   "related.related.label": "Related guide or app help",
+  "related.dec23-export-voice-memos-without-silence-iphone.label": "Export a voice memo with long pauses shortened",
   "steps.step-1.text": "In Voice Memos, share the recording and choose Save to Files. Keep the source and note its total duration.",
   "steps.step-2.text": "In Audio Compressor MP3 Converter, open the memo in Auto Split. Pick a part count that leaves headroom under the service’s duration limit. Save the resulting files and check each size in Files.",
   "steps.step-3.text": "Keep the parts numbered in order. Listen to the end of one part and the start of the next. Upload them in sequence to the service you chose, then check the transcript joins.",

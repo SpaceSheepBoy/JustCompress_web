@@ -18,6 +18,7 @@
   "sources.reference.label": "BBC: HLG and PQ explained",
   "sources.store.label": "VideoFix: HDR Video Converter 1.0.9: current iPhone features",
   "related.related.label": "Rec.709 vs Rec.2020: Color Gamut Is Not HDR",
+  "related.dec23-hdr-vs-sdr-video.label": "Test HDR and SDR video tags with sample clips",
   "steps.step-1.text": "Check the source color information in a trusted editor or media inspector; keep the original tags and file.",
   "steps.step-2.text": "If the recipient needs SDR, use VideoFix: HDR Video Converter to create a Rec.709 SDR sharing copy.",
   "steps.step-3.text": "Play the result in the intended player and inspect faces, bright lights and shadows before sending it.",

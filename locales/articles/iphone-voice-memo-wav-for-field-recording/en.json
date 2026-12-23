@@ -16,6 +16,7 @@
   "sources.store.label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
   "related.related.label": "Related guide or app help",
   "related.mp3-wav-test.label": "Convert an existing MP3 to WAV",
+  "related.dec23-export-voice-memos-without-silence-iphone.label": "Shorten pauses in a saved iPhone recording",
   "steps.step-1.text": "Import the saved memo in Audio Compressor MP3 Converter.",
   "steps.step-2.text": "Choose WAV as the format and export a copy.",
   "steps.step-3.text": "Keep the original M4A and try the WAV in the receiving editor.",

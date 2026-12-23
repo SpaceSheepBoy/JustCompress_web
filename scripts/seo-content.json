@@ -1637,6 +1637,11 @@
         "id": "related",
         "label": "Rec.709 vs Rec.2020: Color Gamut Is Not HDR",
         "url": "/guides/rec-709-vs-rec-2020/"
+      },
+      {
+        "id": "dec23-hdr-vs-sdr-video",
+        "label": "Test HDR and SDR video tags with sample clips",
+        "url": "/guides/hdr-vs-sdr-video/"
       }
     ],
     "i18n": {
@@ -2793,6 +2798,11 @@
         "id": "related",
         "label": "HLG vs PQ: Two Ways to Encode HDR Video",
         "url": "/guides/hlg-vs-pq-hdr-video/"
+      },
+      {
+        "id": "dec23-hdr-vs-sdr-video",
+        "label": "Tell an HDR file from an SDR file",
+        "url": "/guides/hdr-vs-sdr-video/"
       }
     ],
     "i18n": {
@@ -21807,6 +21817,11 @@
         "id": "related",
         "label": "Related practical guide",
         "url": "/guides/export-live-photos-as-separate-videos-iphone/"
+      },
+      {
+        "id": "dec23-turn-video-into-live-photo-iphone",
+        "label": "Turn a video back into a Live Photo",
+        "url": "/guides/turn-video-into-live-photo-iphone/"
       }
     ],
     "figure": "/assets/guides/share-live-photo-motion-android-video.webp",
@@ -22585,6 +22600,11 @@
         "id": "related",
         "label": "Share Live Photo motion with Android",
         "url": "/guides/share-live-photo-motion-android-video/"
+      },
+      {
+        "id": "dec23-turn-video-into-live-photo-iphone",
+        "label": "Create a Live Photo from a source video",
+        "url": "/guides/turn-video-into-live-photo-iphone/"
       }
     ],
     "figure": "/assets/guides/live-photo-to-video-keep-sound-iphone.webp",
@@ -23362,6 +23382,11 @@
         "id": "related",
         "label": "Save several Live Photos as separate videos",
         "url": "/guides/export-live-photos-as-separate-videos-iphone/"
+      },
+      {
+        "id": "dec23-turn-video-into-live-photo-iphone",
+        "label": "Turn a video into a Live Photo",
+        "url": "/guides/turn-video-into-live-photo-iphone/"
       }
     ],
     "figure": "/assets/guides/save-two-frames-from-one-live-photo-iphone.webp",
@@ -23501,60 +23526,60 @@
     "slug": "guides/turn-video-into-live-photo-iphone",
     "tag": "PRACTICAL GUIDE",
     "title": "Turn a Video Into a Live Photo on iPhone",
-    "description": "Choose up to three seconds from an existing iPhone video, save it as a Live Photo, and check that the new photo plays in Apple Photos.",
-    "reviewed": "2026-12-17",
+    "description": "Turn three seconds of an iPhone video into a Live Photo. Try our five-second source clip and check that motion plays in Apple Photos.",
+    "reviewed": "2026-12-23",
     "published": "2026-12-17",
     "appId": "6823122882",
-    "direct": "To turn an existing iPhone video into a Live Photo, choose up to three seconds of motion, export that selection as a Live Photo, and test it in Apple Photos.",
+    "direct": "In Live Photo to Video: 4K, select up to three seconds from a video and save that selection as a Live Photo. Open the new item in Photos and press and hold to check the motion.",
     "cards": [
       {
         "id": "decision",
-        "heading": "Pick one short moment",
-        "body": "Start where the action is about to happen. A short moment such as a dog catching a ball works well because the movement is easy to see when you press and hold the photo."
+        "heading": "Choose the motion to keep",
+        "body": "Set the start just before the action. Preview the selected range to confirm that the important part fits. The rest of the source remains available in the original video."
       }
     ],
     "steps": [
       {
         "id": "step-1",
-        "text": "Open Live Photo to Video: 4K, an iPhone app from Space Sheep Studio, and choose its video-to-Live-Photo tool."
+        "text": "Open Video to Live Photo in Live Photo to Video: 4K, our iPhone app from Space Sheep Studio. Pick the original video."
       },
       {
         "id": "step-2",
-        "text": "Select the source video and set a range of up to three seconds. Preview the range before saving so the action fits inside it."
+        "text": "Move the range over the action and select up to three seconds. Tap Preview Clip, then Create Live Photo and Save Live Photo. Allow access to save to Photos if asked."
       },
       {
         "id": "step-3",
-        "text": "Save as a Live Photo. In Photos, go to Collections, then Media Types and Live Photos. Open the saved item and press and hold it to play."
+        "text": "In Apple Photos, open Collections, then Media Types and Live Photos. Open the new item and press and hold the screen. Check that the selected action plays."
       }
     ],
     "sections": [
       {
         "id": "detail-1",
-        "heading": "Look for the saved Live Photo",
-        "body": "If you still see a video player, check that you opened the new item in the Live Photos collection. The source video and the exported Live Photo are separate items. Keep the original for its full duration."
+        "heading": "Try our five-second source clip",
+        "body": "Import the downloadable five-second test pattern and select a three-second range. Check that the motion plays in Photos. In a separate studio test, a five-second video produced a 3.00-second MOV and a JPEG, both at 1080 × 1440. The pair shared a Live Photo identifier. Opening the JPEG alone shows only a still."
       },
       {
         "id": "detail-2",
-        "heading": "Check where you want to use it",
-        "body": "Test the saved item in Photos first. Lock Screen motion uses a separate check on iPhone, so a Live Photo that plays in Photos may still be unavailable as a moving wallpaper."
+        "heading": "Check the copy at the destination",
+        "body": "Test the saved item in Apple Photos first. Apple Mail sends Live Photos as stills. If the recipient only sees a still, share a video copy to preserve the motion. If you want a moving Lock Screen, test that separately."
       }
     ],
     "faqs": [],
     "sources": [
       {
         "id": "reference",
-        "label": "Reference from support.apple.com",
+        "label": "Apple instructions for viewing and sharing Live Photos",
         "url": "https://support.apple.com/en-us/104966"
       },
       {
-        "id": "reader-question",
-        "label": "Public reader discussion",
-        "url": "https://www.reddit.com/r/iphone/comments/1af4ckx"
+        "id": "store",
+        "label": "Live Photo to Video: 4K 1.0.2 on the App Store",
+        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
       },
       {
-        "id": "store",
-        "label": "Live Photo to Video: 4K 1.0.0 on the App Store",
-        "url": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4"
+        "id": "source-video",
+        "label": "Download the five-second MP4 test pattern",
+        "url": "/guides/turn-video-into-live-photo-iphone/samples/source-video.mp4"
       }
     ],
     "primaryCta": "https://apps.apple.com/us/app/live-photo-to-video-4k/id6823122882?uo=4",
@@ -23564,33 +23589,38 @@
         "id": "related",
         "label": "Save two frames as separate still photos",
         "url": "/guides/save-two-frames-from-one-live-photo-iphone/"
+      },
+      {
+        "id": "share-motion",
+        "label": "Share the motion as a video with an Android user",
+        "url": "/guides/share-live-photo-motion-android-video/"
       }
     ],
-    "figure": "/assets/guides/turn-video-into-live-photo-iphone.webp",
-    "figureAlt": "A sequence shows the same dog watching a ball, jumping for it, and catching it.",
-    "figureCaption": "AI illustration of one short moment to select from a longer video.",
-    "figureWidth": 1024,
-    "figureHeight": 1536,
+    "figure": "/assets/guides/turn-video-into-live-photo-iphone-dec23.webp",
+    "figureAlt": "A pinwheel and a ribbon move in a garden breeze.",
+    "figureCaption": "AI illustration of a short moment you could select from a longer video.",
+    "figureWidth": 1400,
+    "figureHeight": 788,
     "i18n": {
       "id": "turn-video-into-live-photo-iphone",
       "ui": {
-        "chooseHeading": "Quick check",
-        "stepsHeading": "Try it on iPhone"
+        "chooseHeading": "Choose a short range",
+        "stepsHeading": "Create the Live Photo and check motion"
       },
       "diagram": {},
       "photo": {
-        "alt": "A sequence shows the same dog watching a ball, jumping for it, and catching it.",
-        "caption": "AI illustration of one short moment to select from a longer video."
+        "alt": "A pinwheel and a ribbon move in a garden breeze.",
+        "caption": "AI illustration of a short moment you could select from a longer video."
       }
     },
     "workflowHtml": true,
     "omitWorkflow": true,
     "photoExample": {
-      "src": "/assets/guides/turn-video-into-live-photo-iphone.webp",
-      "width": 1024,
-      "height": 1536,
+      "src": "/assets/guides/turn-video-into-live-photo-iphone-dec23.webp",
+      "width": 1400,
+      "height": 788,
       "kind": "educational-illustration",
-      "provenance": "Built-in imagegen, 2026-12-17. Original and full prompt retained in growth/output/seo-agent/2026-12-17/."
+      "provenance": "Built-in imagegen. Source and prompt retained in the December 23 Space Sheep Studio receipt."
     },
     "discoveryBacklink": "guides/save-two-frames-from-one-live-photo-iphone/index.html",
     "appScreen": {
@@ -25214,6 +25244,11 @@
         "id": "related",
         "label": "Related guide or app help",
         "url": "/guides/trim-interview-audio-before-transcription/"
+      },
+      {
+        "id": "dec23-export-voice-memos-without-silence-iphone",
+        "label": "Export a voice memo with long pauses shortened",
+        "url": "/guides/export-voice-memos-without-silence-iphone/"
       }
     ],
     "figure": "/assets/guides/split-long-voice-memo-for-transcription-iphone.webp",
@@ -30909,6 +30944,11 @@
         "id": "mp3-wav-test",
         "label": "Convert an existing MP3 to WAV",
         "url": "/guides/mp3-to-wav-compatible-copy/"
+      },
+      {
+        "id": "dec23-export-voice-memos-without-silence-iphone",
+        "label": "Shorten pauses in a saved iPhone recording",
+        "url": "/guides/export-voice-memos-without-silence-iphone/"
       }
     ],
     "figure": "/assets/guides/iphone-voice-memo-wav-for-field-recording.webp",
@@ -31552,6 +31592,11 @@
         "id": "transfer",
         "label": "Compare HLG and PQ",
         "url": "/guides/hlg-vs-pq-hdr-video/"
+      },
+      {
+        "id": "dec23-hdr-vs-sdr-video",
+        "label": "Compare HDR and SDR video file tags",
+        "url": "/guides/hdr-vs-sdr-video/"
       }
     ],
     "primaryCta": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4",
@@ -31590,6 +31635,126 @@
       "height": 933,
       "provenance": "Original and prompt retained in the December 22 Space Sheep Studio research receipt.",
       "kind": "educational-illustration"
+    }
+  },
+  {
+    "slug": "guides/export-voice-memos-without-silence-iphone",
+    "tag": "AUDIO GUIDE",
+    "title": "Export Voice Memos Without Long Pauses on iPhone",
+    "description": "Voice Memos Skip Silence only changes playback. Try two WAV samples, then save an edited copy with shorter pauses on your iPhone.",
+    "appId": "6769563659",
+    "reviewed": "2026-12-23",
+    "published": "2026-12-23",
+    "direct": "Voice Memos Skip Silence only changes playback. To send a file with shorter pauses, save the recording and export a separate edited copy.",
+    "cards": [
+      {
+        "id": "playback",
+        "heading": "Why the pauses come back",
+        "body": "Apple applies Skip Silence when you listen in Voice Memos. The shared recording still contains those pauses. Save the original first, especially if you need to keep a complete interview or record."
+      }
+    ],
+    "steps": [
+      {
+        "id": "step-1",
+        "text": "In Voice Memos, open the recording, tap More, then Share and Save to Files. Open Remove Silence in Audio Compressor MP3 Converter and import the file."
+      },
+      {
+        "id": "step-2",
+        "text": "Start with Gentle removal. Use Pause length to choose which gaps qualify. Review the red Remove areas on the waveform. Use a longer minimum pause or gentler setting if the marks include quiet words."
+      },
+      {
+        "id": "step-3",
+        "text": "Tap Remove Silence & Export. Save the separate M4A copy, open it in Files and listen on both sides of each cut. Check quiet words and keep enough space between speakers."
+      }
+    ],
+    "sections": [
+      {
+        "id": "sample",
+        "heading": "Hear the same sentences with two pause lengths",
+        "body": "Our two downloadable WAV files use the same synthetic speech. We changed the gap from 2 seconds to 0.3 seconds. The whole file went from 5.32 to 3.62 seconds. These reference files show how a shorter pause changes the saved audio. Import the longer file to try the workflow. Your export duration depends on the removal settings."
+      },
+      {
+        "id": "sync",
+        "heading": "Check timing before replacing audio",
+        "body": "Removing a pause changes the timing of everything that follows it. Keep the original duration when the recording must line up with a video or transcript timestamps."
+      }
+    ],
+    "faqs": [],
+    "sources": [
+      {
+        "id": "apple",
+        "label": "Apple guide to Voice Memos playback options",
+        "url": "https://support.apple.com/en-gb/guide/iphone/iphebbd067ce/ios"
+      },
+      {
+        "id": "share",
+        "label": "Apple guide to sharing a Voice Memos recording",
+        "url": "https://support.apple.com/guide/iphone/iph831c37815/ios"
+      },
+      {
+        "id": "store",
+        "label": "Audio Compressor MP3 Converter 1.2.5 on the App Store",
+        "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
+      },
+      {
+        "id": "long",
+        "label": "Download the WAV with a two-second pause",
+        "url": "/guides/export-voice-memos-without-silence-iphone/samples/voice-with-pause.wav"
+      },
+      {
+        "id": "short",
+        "label": "Download the WAV with a 0.3-second pause",
+        "url": "/guides/export-voice-memos-without-silence-iphone/samples/voice-shorter-pause.wav"
+      }
+    ],
+    "related": [
+      {
+        "id": "trim",
+        "label": "Trim the start or end of a voice memo",
+        "url": "/guides/trim-voice-memo-keep-original-iphone/"
+      },
+      {
+        "id": "split",
+        "label": "Split a voice memo into transcription files",
+        "url": "/guides/split-long-voice-memo-for-transcription-iphone/"
+      }
+    ],
+    "primaryCta": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4",
+    "primaryCtaLabel": "Download on the App Store",
+    "workflowHtml": true,
+    "omitWorkflow": true,
+    "discoveryBacklink": "guides/trim-voice-memo-keep-original-iphone/index.html",
+    "i18n": {
+      "id": "export-voice-memos-without-silence-iphone",
+      "ui": {
+        "chooseHeading": "Check what Skip Silence does",
+        "stepsHeading": "Save a copy with shorter pauses"
+      },
+      "diagram": {},
+      "photo": {
+        "alt": "A microphone and headphones on a desk.",
+        "caption": "AI illustration. Listen to the two reference WAV files below."
+      }
+    },
+    "appScreen": {
+      "src": "/assets/guides/export-voice-memos-without-silence-iphone-app.webp",
+      "width": 690,
+      "height": 1500,
+      "alt": "Audio Compressor Remove Silence screen with red areas marked for removal and a Remove Silence & Export button.",
+      "hint": "Check the red Remove areas before you export. This screen shows a separate example recording.",
+      "source": "Space Sheep Studio developer-build screenshot"
+    },
+    "figure": "/assets/guides/export-voice-memos-without-silence-iphone-dec23.webp",
+    "figureAlt": "A microphone and headphones on a desk.",
+    "figureCaption": "AI illustration. Listen to the two reference WAV files below.",
+    "figureWidth": 1400,
+    "figureHeight": 933,
+    "photoExample": {
+      "src": "/assets/guides/export-voice-memos-without-silence-iphone-dec23.webp",
+      "width": 1400,
+      "height": 933,
+      "kind": "educational-illustration",
+      "provenance": "Built-in imagegen. Source and prompt retained in the December 23 Space Sheep Studio receipt."
     }
   }
 ]

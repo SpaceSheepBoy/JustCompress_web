@@ -299,13 +299,13 @@
       "remove_sources": []
     },
     "guides/hdr-vs-sdr-video/index.html": {
-      "src": "/assets/guides/editorial/hdr-brightness.webp",
-      "width": 1536,
-      "height": 1024,
-      "alt": "A bright window scene and brightness ranges explain HDR-to-SDR tone mapping without pretending this webpage displays HDR.",
-      "caption": "AI-generated explanation of brightness ranges and tone mapping. This ordinary webpage is not a true HDR display comparison or an App export test.",
+      "src": "/assets/guides/hdr-vs-sdr-video-dec23.webp",
+      "width": 1400,
+      "height": 933,
+      "alt": "Bright curtains, a dark blanket and an orange illustrate a scene with lights and shadows.",
+      "caption": "AI illustration of a scene for an HDR and SDR playback check.",
       "tool": "built-in imagegen",
-      "provenance": "Generated with the built-in imagegen tool on 2026-11-17. Prompt and original generation result are retained in growth/output/seo-agent/2026-11-17/all-article-images/. Conceptual educational artwork, not measured App behavior.",
+      "provenance": "Original and prompt retained in the December 23 Space Sheep Studio receipt.",
       "remove_sources": [
         "/assets/guides/hdr-sdr/simulated-color-mismatch.jpg"
       ]

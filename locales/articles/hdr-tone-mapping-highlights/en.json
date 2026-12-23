@@ -18,6 +18,7 @@
   "sources.reference.label": "Adobe: tone mapping HDR to SDR",
   "sources.store.label": "VideoFix: HDR Video Converter 1.0.11: current iPhone features",
   "related.related.label": "HLG vs PQ: Two Ways to Encode HDR Video",
+  "related.dec23-hdr-vs-sdr-video.label": "Tell an HDR file from an SDR file",
   "steps.step-1.text": "Keep the tagged HDR original. Identify the intended destination: use an SDR copy when the recipient requests standard Rec.709 SDR.",
   "steps.step-2.text": "In VideoFix: HDR Video Converter on iPhone, choose Convert HDR to SDR and export a separate H.264 MP4.",
   "steps.step-3.text": "Review faces, bright windows and shadow transitions in the saved copy and in the intended player. Retain the HDR original for future work.",

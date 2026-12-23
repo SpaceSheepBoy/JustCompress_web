@@ -15,6 +15,7 @@
   "sources.reader-question.label": "Public reader discussion",
   "sources.store.label": "Live Photo to Video: 4K 1.0.0 on the App Store",
   "related.related.label": "Save several Live Photos as separate videos",
+  "related.dec23-turn-video-into-live-photo-iphone.label": "Turn a video into a Live Photo",
   "steps.step-1.text": "Open Live Photo to Video: 4K by Space Sheep Studio. Open the frame extraction tool, tap Choose from Photos and select one Live Photo.",
   "steps.step-2.text": "Move along the timeline. Use Previous frame or Next frame to find the first moment you want. Note its frame number, then tap Extract Frame.",
   "steps.step-3.text": "Wait for Saved to Photos. If automatic saving is off, tap Save to Photos before moving the timeline. Changing the selected frame clears the current result.",

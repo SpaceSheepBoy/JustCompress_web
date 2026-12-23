@@ -97,6 +97,7 @@ MORE_GUIDES = [
             ("pitch-vs-tempo-music-practice", "Slow a song without changing pitch"),
             ("wav-to-mp3-editing-copy", "Make an MP3 and keep the WAV master"),
             ("mp3-to-wav-compatible-copy", "Convert MP3 to a WAV editing copy"),
+            ("export-voice-memos-without-silence-iphone", "Export a voice memo with shorter pauses"),
         ],
     ),
     (
@@ -116,6 +117,7 @@ MORE_GUIDES = [
             ("convert-raw-to-jpeg-iphone", "Convert RAW to JPEG"),
             ("remove-photo-location-export", "Check location data before sharing"),
             ("screen-fill-light-selfies", "Use the screen as a selfie light"),
+            ("turn-video-into-live-photo-iphone", "Turn a video into a Live Photo"),
             ("selfie-glasses-screen-reflections", "Reduce screen glare on glasses"),
         ],
     ),

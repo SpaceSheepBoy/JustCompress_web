@@ -1,9 +1,9 @@
 {
   "article": "hdr-tone-mapping-highlights",
   "component": "article-hdr-tone-mapping-highlights",
-  "checked_at": "2026-11-25T12:52:58.437656+01:00",
-  "source_sha256": "a90a74218529291d61515bb4109f271a449de0540446028f9cb7677fed092023",
-  "context_sha256": "51203bb3d8f7bbd35c36aabcc248338619d0268b06d3e4e4f0a4a897b14de864",
+  "checked_at": "2026-12-23T10:39:58.985352+01:00",
+  "source_sha256": "9cd4dc94bd1e6d95667a666b91e2a3a5b7a88a5a262a7d9b154109be8256fccc",
+  "context_sha256": "198e43b469dc20e651e79b21708daf42308d8b8f062c9e5692cb0597a93f0133",
   "catalogs": {},
   "languages": {}
 }

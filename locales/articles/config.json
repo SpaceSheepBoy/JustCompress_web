@@ -2400,6 +2400,14 @@
       "locales": [],
       "translation_date": "2026-12-22",
       "publication_authorization": "One new English file guide under the December 22 cadence."
+    },
+    {
+      "id": "export-voice-memos-without-silence-iphone",
+      "slug": "guides/export-voice-memos-without-silence-iphone",
+      "component": "article-export-voice-memos-without-silence-iphone",
+      "locales": [],
+      "translation_date": "2026-12-23",
+      "publication_authorization": "One new English file guide under the December 22 cadence."
     }
   ]
 }
