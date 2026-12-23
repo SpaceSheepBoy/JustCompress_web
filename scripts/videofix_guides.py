@@ -71,9 +71,9 @@ def render(raw, guide):
     """Keep the original page shell, traffic attribution, video and related links."""
     topic = guide['videofix_case']
     anchor, link, _, _ = TOPICS[topic]
-    title, ja_title = {
-        'pc': ('Make one SDR copy for your PC', 'iPhoneの動画がパソコンで白っぽく見えるときは？'),
-        'batch': ('Test one clip, then convert the rest', '撮影済みのHDR動画をまとめてSDRに変換する方法'),
+    title = {
+        'pc': 'Make one SDR copy for your PC',
+        'batch': 'Test one clip, then convert the rest',
     }[topic]
     soup = BeautifulSoup(raw, 'html.parser')
     # The generic generator also adds a header badge. These pages use one in the article.
@@ -99,7 +99,7 @@ def render(raw, guide):
     if old:
         old.decompose()
     heading.append(BeautifulSoup(f'''<div class="vf-nav">
-        <a href="#vf-steps">Watch the steps</a><a href="#{anchor}">{link}</a><a href="#vf-ja" lang="ja">日本語の手順と動画</a>
+        <a href="#vf-steps">Watch the steps</a><a href="#{anchor}">{link}</a>
         </div>''', 'html.parser'))
     if not soup.select_one('link[href^="/assets/videofix-guides.css"]'):
         soup.head.append(soup.new_tag('link', rel='stylesheet', href=CSS))
@@ -108,15 +108,14 @@ def render(raw, guide):
         if detail.get('@type') == 'Article':
             detail['dateModified'] = guide['modified']
             detail['description'] = lead
-            detail['video'] = []
-            for lang, name, summary in [('en', title, lead), ('ja', ja_title, guide['steps_ja'][0])]:
-                media = f'https://justcompress.online/videos/videofix-{topic}-{lang}'
-                detail['video'].append({
-                    '@type': 'VideoObject', 'name': name, 'inLanguage': lang,
-                    'description': summary, 'contentUrl': media + '.mp4',
-                    'thumbnailUrl': media + '.jpg', 'uploadDate': guide['shorts_date'],
-                    'duration': guide['shorts_durations'][lang]
-                })
+            media = f'https://justcompress.online/videos/videofix-{topic}-en'
+            detail['inLanguage'] = 'en'
+            detail['video'] = [{
+                '@type': 'VideoObject', 'name': title, 'inLanguage': 'en',
+                'description': lead, 'contentUrl': media + '.mp4',
+                'thumbnailUrl': media + '.jpg', 'uploadDate': guide['shorts_date'],
+                'duration': guide['shorts_durations']['en']
+            }]
             node.string = json.dumps(detail, ensure_ascii=False).replace('</', '<\\/')
     workflow_version = escape(guide.get('workflow_version', '1.0.13'))
     export_check = ''
@@ -125,7 +124,6 @@ def render(raw, guide):
         early_badge = str(badge)
         export_check = (ROOT / 'scripts/guide-layouts/hdr-to-sdr-export-check.html').read_text()
     steps = ''.join(f'<li>{escape(text)}</li>' for text in guide['steps'])
-    ja_steps = ''.join(f'<li>{escape(text)}</li>' for text in guide['steps_ja'])
     faq = ''.join(f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>' for q, a in guide['faq'])
     content = f'''<section id="vf-steps"><h2>{title}</h2>
       <div class="vf-watch">
@@ -138,17 +136,6 @@ def render(raw, guide):
     </section>
     {early_badge}{export_check}
     {example(topic, guide['sections'])}
-    <section id="vf-ja" lang="ja">
-      <h2>{ja_title}</h2>
-      <div class="vf-watch">
-        {player(topic, 'ja', ja_title)}
-        <div><ol>{ja_steps}</ol>
-         <p class="vf-note">動画は以前の画面です。手順はVideoFix 1.0.13に合わせています。最初の3回は無料です。一括変換でも、変換が完了した動画1本につき1回と数えます。4回目以降は購入が必要です。</p>
-         <p><a href="/guides/{guide['slug']}/ja/" hreflang="ja">日本語で全文を読む</a></p>
-         <p><a href="/apps/videofix/ja/">VideoFixの日本語ページを見る</a></p>
-        </div>
-      </div>
-    </section>
     <section class="guide-faq"><h2>Common questions</h2>{faq}</section>
     {badge}{related}'''
     article.clear()
