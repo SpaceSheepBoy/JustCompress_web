@@ -1,4 +1,20 @@
 {
+  "smart_app_banners": {
+    "/guides/before-after-photo-order/": "6810266264",
+    "/guides/compare-two-photos-side-by-side-iphone/": "6810266264",
+    "/guides/hdr-to-sdr-iphone/": "6812821310",
+    "/guides/iphone-hdr-clips-in-sdr-timeline/": "6812821310",
+    "/guides/premiere-import-iphone-hevc-audio-only/": "6812821310",
+    "/guides/remove-repeated-seams-screenshot-stitch/": "6810266264",
+    "/guides/send-long-voice-memo-iphone/": "6769563659",
+    "/guides/stitched-screenshots-reversed-iphone/": "6810266264",
+    "/iphone-video-tutorials/08-how-to-compress-a-voice-memo-on-iphone/": "6769563659",
+    "/iphone-video-tutorials/11-how-to-compress-an-audio-file-on-iphone/": "6769563659",
+    "/iphone-video-tutorials/12-how-to-compress-multiple-audio-files-on-iphone/": "6769563659",
+    "/iphone-video-tutorials/13-how-to-speed-up-or-slow-down-audio-on-iphone/": "6769563659",
+    "/iphone-video-tutorials/14-how-to-split-an-audio-file-on-iphone/": "6769563659",
+    "/iphone-video-tutorials/15-how-to-trim-audio-on-iphone/": "6769563659"
+  },
   "titles": {
     "/apps/": "iPhone and Mac Apps, Screenshots and Guides | Just Compress",
     "/apps/collage-maker/ar/": "Combine Photos: Stitch & Grid | دمج الصور ولقطات الشاشة",

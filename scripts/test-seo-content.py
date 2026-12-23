@@ -2,10 +2,30 @@
 from pathlib import Path
 import json,subprocess,tempfile,shutil
 from bs4 import BeautifulSoup
+from urllib.parse import parse_qsl, urlencode, urlsplit
+from seo_metadata import COPY, normalize
 ROOT=Path(__file__).resolve().parents[1]
+for route, app_id in COPY['smart_app_banners'].items():
+ raw = (ROOT / route.strip('/') / 'index.html').read_text()
+ page = BeautifulSoup(raw, 'html.parser')
+ banners = page.select('head meta[name="apple-itunes-app"]')
+ assert len(banners) == 1 and banners[0]['content'] == f'app-id={app_id}', route
+ badges = page.select('a.guide-store-badge[href]')
+ assert badges, route
+ for badge in badges:
+  url = urlsplit(badge['href'])
+  assert url.scheme == 'https' and url.hostname == 'apps.apple.com' and url.path.endswith('/id' + app_id), route
+ assert normalize(raw, route) == raw, route
 for p in json.loads((ROOT/'scripts/seo-content.json').read_text()):
  s=BeautifulSoup((ROOT/p['slug']/'index.html').read_text(),'html.parser')
  text=s.get_text(' ',strip=True)
+ if p.get('storeCampaign'):
+  base = urlsplit(p['primaryCta'])
+  query = dict(parse_qsl(base.query))
+  query.update(pt='128501272', ct=p['storeCampaign'], mt='8')
+  expected = base._replace(query=urlencode(query)).geturl()
+  badges = s.select('a.guide-store-badge')
+  assert badges and all(badge['href'] == expected for badge in badges), p['slug']
  for row in p['sections']:
   heading,body = (row['heading'],row['body']) if isinstance(row,dict) else row
   if p.get('taskGuide'):
@@ -20,7 +40,8 @@ for p in json.loads((ROOT/'scripts/seo-content.json').read_text()):
    assert f'href="{link}"' in src.read_text(),(src,link)
   assert len(s.select('tbody tr'))==p['taskGuide']['rows']
   assert [el.get_text(strip=True) for el in s.select('#steps li')]==[r['text'] for r in p['steps']]
-  assert s.select_one('.guide-store-badge')['href']==p['primaryCta']
+  if not p.get('storeCampaign'):
+   assert s.select_one('.guide-store-badge')['href']==p['primaryCta']
   assert len(s.select('img[fetchpriority=high]'))==1
   for x in s.select('img'):
    assert (ROOT/x['src'].lstrip('/')).is_file(),x

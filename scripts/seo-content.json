@@ -5140,6 +5140,7 @@
   },
   {
     "slug": "guides/before-after-photo-order",
+    "storeCampaign": "web-combine-guides-20261223",
     "tag": "PRACTICAL GUIDE",
     "title": "Before-and-After Photos Confusing? Keep the Order Consistent",
     "description": "For a readable before-and-after collage, put the earlier image first and the later image second, then state the order and dates in your accompanying caption.",
@@ -9828,6 +9829,7 @@
   },
   {
     "slug": "guides/remove-repeated-seams-screenshot-stitch",
+    "storeCampaign": "web-combine-guides-20261223",
     "tag": "PRACTICAL GUIDE",
     "title": "Crop Repeated Headers Before Stitching Screenshots",
     "description": "Crop fixed headers and overlapping content before joining iPhone screenshots. Use one shared landmark to check that the join keeps every line once.",
@@ -13361,6 +13363,7 @@
   },
   {
     "slug": "guides/compare-two-photos-side-by-side-iphone",
+    "storeCampaign": "web-combine-guides-20261223",
     "tag": "PRACTICAL GUIDE",
     "title": "Compare Two Photos Side by Side on iPhone",
     "description": "Match the crop and scale of two iPhone photos in one side-by-side JPEG or PNG you can save and share with someone else.",
@@ -27332,6 +27335,7 @@
   },
   {
     "slug": "guides/stitched-screenshots-reversed-iphone",
+    "storeCampaign": "web-combine-guides-20261223",
     "tag": "PRACTICAL GUIDE",
     "title": "Why are my stitched screenshots in reverse order on iPhone?",
     "description": "Find out whether the photo picker or the layout reversed your screenshots. Test three images, then fix the order before saving a long image.",

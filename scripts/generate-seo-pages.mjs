@@ -91,7 +91,17 @@ function render(page) {
   if (!fs.existsSync(path.join(root, 'assets/brand/app-store-badges/en.svg'))) throw new Error('Official English App Store badge is required');
   // A 240px badge cap keeps quarter-height clear space below 21px; use 24px local spacing.
   const dpiGuide = page.slug === 'guides/change-72-to-300-dpi';
-  const storeUrl = dpiGuide ? 'https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&ct=dpi-300-export-20261204&mt=8' : product.url;
+  let storeUrl = dpiGuide ? 'https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&ct=dpi-300-export-20261204&mt=8' : product.url;
+  if (page.storeCampaign) {
+    const link = new URL(storeUrl);
+    for (const [key, value] of Object.entries({pt:'128501272', ct:page.storeCampaign, mt:'8'})) {
+      if (link.searchParams.has(key) && link.searchParams.get(key) !== value) {
+        throw new Error('Conflicting App Store campaign for ' + page.slug);
+      }
+      link.searchParams.set(key, value);
+    }
+    storeUrl = link.href;
+  }
   const download = `<aside class="guide-cta" style="padding:24px;gap:24px"><div><strong>${esc(product.name)}</strong><p>Our App by Space Sheep Studio. See the App Store for current access and purchase options.</p></div><a class="guide-store-badge" style="width:min(100%,240px);margin:24px 0 0" href="${esc(storeUrl)}"><img src="/assets/brand/app-store-badges/en.svg" width="240" height="80" alt="Download on the App Store"></a></aside>`;
   const heading = `<p class="guide-eyebrow">${esc(page.tag)} · REVIEWED <time datetime="${page.reviewed}">${page.reviewed}</time></p><h1>${esc(page.title)}</h1><p class="guide-lede">${esc(page.direct)}</p>`;
   const schema = ld({'@type':'Article',headline:page.title,description:page.description,...(page.published?{datePublished:page.published}:{}),dateModified:page.reviewed,mainEntityOfPage:url,author:{'@type':'Organization',name:'Space Sheep Studio'},publisher:{'@type':'Organization',name:'Space Sheep Studio'}})

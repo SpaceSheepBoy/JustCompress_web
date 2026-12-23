@@ -95,6 +95,10 @@ def normalize(raw, route, root=ROOT):
         else:
             additions.append(tag)
 
+    app_id = COPY['smart_app_banners'].get(route)
+    if app_id:
+        put('apple-itunes-app', f'app-id={app_id}')
+
     old_title = soup.title.get_text(strip=True) if soup.title else ''
     title = COPY['titles'].get(route, old_title)
     if len(title) > MAX_TITLE_LENGTH:
