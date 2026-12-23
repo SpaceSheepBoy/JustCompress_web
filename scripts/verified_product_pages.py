@@ -292,3 +292,7 @@ def build():
 
 if __name__ == "__main__":
     build()
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

@@ -12,6 +12,8 @@ from urllib.parse import unquote, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 from xml.etree import ElementTree
 
+from google_focus import INVENTORY, git_pages, strip_focus
+
 
 ROOT = Path(__file__).resolve().parents[1]
 HOST = "justcompress.online"
@@ -43,12 +45,21 @@ def sitemap_urls(sitemap):
     return {node.text.strip() for node in ElementTree.fromstring(sitemap).findall(LOC) if node.text}
 
 
+def catalog(revision, fallback=None):
+    if git("ls-tree", "--name-only", revision, "--", INVENTORY).strip():
+        return sitemap_urls(git("show", f"{revision}:{INVENTORY}"))
+    return sitemap_urls(fallback or git("show", f"{revision}:sitemap.xml"))
+
+
 def plan_urls(base, target, target_sitemap, url_file):
-    previous = sitemap_urls(git("show", f"{base}:sitemap.xml"))
-    current = sitemap_urls(target_sitemap)
+    candidates = catalog(base) | catalog(target, target_sitemap)
     differences = git("diff", "--name-only", "--no-renames", "-z", base, target)
     changed_files = set(differences.decode().split("\0"))
-    urls = (previous ^ current) | {url for url in previous | current if page_path(url) in changed_files}
+    paths = {page_path(url): url for url in candidates if page_path(url) in changed_files}
+    before = git_pages(ROOT, base, paths)
+    after = git_pages(ROOT, target, paths)
+    urls = {url for path, url in paths.items() if path not in before or path not in after
+            or strip_focus(before[path]) != strip_focus(after[path])}
     if url_file:
         backlog = {line.strip() for line in url_file.read_text().splitlines() if line.strip()}
         for url in backlog:

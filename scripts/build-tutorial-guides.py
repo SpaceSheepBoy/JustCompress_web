@@ -110,3 +110,7 @@ body+='</div><p><a class="guide-button" href="/guides/">Browse written guides â†
 (ROOT/'videos/index.html').write_text(page('/videos/','Video tutorials', 'Our published app tutorials, with YouTube videos, written guides and app links.',body,ld({'@type':'CollectionPage','name':'Video tutorial library','url':HOST+'/videos/'})))
 
 print(HOST,len(GUIDES),'guides generated')
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

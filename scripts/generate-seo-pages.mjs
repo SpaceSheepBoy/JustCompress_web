@@ -138,7 +138,7 @@ for (const page of selected) {
   fs.writeFileSync(path.join(dir,'index.html'),render(page));
 }
 // Touch dates only for the articles actually revised, preserving their original URLs.
-const sitemapPath=path.join(root,'sitemap.xml');
+const sitemapPath=path.join(root,'scripts/page-inventory.xml');
 const llmsPath=path.join(root,'llms.txt');
 if(fs.existsSync(llmsPath)){
   let lines=fs.readFileSync(llmsPath,'utf8').split('\n');
@@ -163,3 +163,5 @@ fs.writeFileSync(sitemapPath, updateGuideDates(currentMap, site, pages));
 execFileSync('python3',['-B',path.join(root,'scripts/task_routes.py')],{stdio:'inherit'});
 execFileSync('python3',[path.join(root,'scripts/seo_metadata.py'),...selected.map(page=>page.slug+'/index.html')],{stdio:'inherit'});
 execFileSync('python3',[path.join(root,'scripts/optimize-web-images.py')],{stdio:'inherit'});
+
+execFileSync('python3', ['-B', path.join(root, 'scripts/google_focus.py')], {stdio:'inherit'});

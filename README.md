@@ -53,6 +53,16 @@ After a standalone HTML generator, finalize search metadata and X cards with `py
 
 Review generated pages at desktop and 390px width. Update sitemap entries only for genuinely changed or added pages. Check internal links, canonical URLs, JSON-LD, product availability and prohibited personal names before deploying. Keep deployment, search indexing and analytics ingestion evidence separate.
 
+Run the Google focus step after all generators and before each deployment.
+
+```sh
+python3 -B scripts/update-sitemap.py
+python3 -B scripts/google_focus.py --check
+python3 -B scripts/test-google-focus.py
+```
+
+The first command updates dates for changed pages and runs the finalizer. Use `python3 -B scripts/google_focus.py` to apply the policy without changing dates. Only this finalizer writes the public sitemap. Keep `scripts/page-inventory.xml` out of discovery files. Tests and IndexNow use it to find pages outside the 35 core URLs. Keep the existing redirects and general exclusions in `scripts/google-focus.json` unchanged. When the trial ends with approval to restore all pages, set `enabled` to false and repeat these steps.
+
 After the Pages deployment succeeds and the public pages match the deployed commit, notify IndexNow in the same release workflow:
 
 ```sh

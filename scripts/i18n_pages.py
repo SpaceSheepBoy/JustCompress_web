@@ -257,7 +257,7 @@ def build():
             path.write_text(html)
     ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
     ET.register_namespace('', ns)
-    sitemap_path = ROOT/'sitemap.xml'
+    sitemap_path = ROOT/'scripts/page-inventory.xml'
     tree = ET.parse(sitemap_path)
     existing = {el.findtext('{'+ns+'}loc') for el in tree.getroot()}
     for el in tree.getroot():
@@ -279,14 +279,11 @@ def build():
 if __name__ == '__main__':
     build()
 
-# Keep verified Mac downloads on regenerated app directories.
-from mac_download_badges import apply as apply_mac_download_badges
-apply_mac_download_badges()
-
-from camrecorder_catalog import apply as apply_camrecorder_catalog
-apply_camrecorder_catalog()
-
-if __name__ == '__main__':
+    # Keep imports read-only. Only builds may change the catalogs.
+    from mac_download_badges import apply as apply_mac_download_badges
+    from camrecorder_catalog import apply as apply_camrecorder_catalog
+    apply_mac_download_badges()
+    apply_camrecorder_catalog()
     from videofix_jp_links import apply as apply_videofix_jp_links
     apply_videofix_jp_links()
     from seo_metadata import apply as apply_seo_metadata

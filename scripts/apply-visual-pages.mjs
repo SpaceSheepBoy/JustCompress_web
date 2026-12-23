@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 import {visualPage} from './visual-page.mjs';
@@ -9,3 +10,5 @@ for(const dir of fs.readdirSync(root,{withFileTypes:true})){
  for(const slug of paths){const p=path.join(root,slug,'index.html');if(!fs.existsSync(p))continue;const before=fs.readFileSync(p,'utf8');const after=visualPage(before,slug);if(before!==after){fs.writeFileSync(p,after);count++;}}
 }
 console.log(`Updated ${count} guide/tool pages`);
+
+execFileSync('python3', ['-B', path.join(root, 'scripts/google_focus.py')], {stdio:'inherit'});

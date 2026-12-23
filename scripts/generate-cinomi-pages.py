@@ -60,3 +60,7 @@ for page, languages in sections.items():
  directory=root/'apps'/'cinomi'/page;directory.mkdir(parents=True,exist_ok=True)
  (directory/'index.html').write_text(output)
 print('Generated three Cinomi pages; legal pages remain excluded from website analytics.')
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

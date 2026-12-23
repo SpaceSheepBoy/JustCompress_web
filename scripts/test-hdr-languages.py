@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://justcompress.online'
 guides = {g['slug']: g for g in json.loads((ROOT / 'scripts/tutorial-guides.json').read_text())
           if g.get('videofix_case')}
-urls = {n.text for n in ElementTree.parse(ROOT / 'sitemap.xml').iterfind('.//{*}loc')}
+urls = {n.text for n in ElementTree.parse(ROOT / 'scripts/page-inventory.xml').iterfind('.//{*}loc')}
 
 
 def check(html, route, lang, tutorial):

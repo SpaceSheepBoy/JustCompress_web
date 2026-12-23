@@ -160,3 +160,7 @@ if __name__ == '__main__':
     root = Path(__file__).resolve().parents[1]
     app = next(a for a in json.loads((root / 'scripts/app-portfolio.json').read_text())['apps'] if a['id'] == '6811067941')
     build(root, app)
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

@@ -23,7 +23,7 @@ source = build.load('en.json')
 review = build.load('review.json')
 assert review['source_sha256'] == build.digest(source)
 assert all(v['approved'] == v['total'] and not v['failing_check_ids'] for v in review['languages'].values())
-sitemap = ET.parse(ROOT/'sitemap.xml')
+sitemap = ET.parse(ROOT/'scripts/page-inventory.xml')
 listed = {x.text for x in sitemap.getroot().iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
 checked = []
 for lang in build.TARGETS:

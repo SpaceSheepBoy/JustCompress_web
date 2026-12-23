@@ -12,3 +12,7 @@ for app in apps:
  if app['id']=='6758529772':app['privacy']='https://justcompress.online/apps/dying-soon/privacy/'
 p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 print('Rendered app-specific policy and updated maintained URL')
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

@@ -213,7 +213,7 @@ def build(root=ROOT, only=None):
         path.parent.mkdir(parents=True,exist_ok=True)
         if not path.exists() or path.read_text()!=html:
             path.write_text(html)
-    file = root/'sitemap.xml'
+    file = root/'scripts/page-inventory.xml'
     sitemap = file.read_text()
     existing = {n.findtext('{'+NS+'}loc') for n in ET.fromstring(sitemap)}
     additions = []
@@ -252,3 +252,7 @@ if __name__ == '__main__':
         build(only=args.only)
     else:
         print('Validated article catalogs:',len(validate()))
+
+if __name__ == '__main__' and args.action == 'build':
+    from google_focus import finalize
+    finalize()

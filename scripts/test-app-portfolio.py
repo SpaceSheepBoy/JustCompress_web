@@ -26,7 +26,7 @@ for p in ROOT.rglob('*.html'):
  if any(x.startswith('.') or x in ('scripts','vendor','node_modules') for x in rel.parts):continue
  route='/'+str(rel.parent).strip('.')+'/' if len(rel.parts)>1 else '/'
  raw=p.read_text();s=BeautifulSoup(raw,'html.parser');paths.append(route)
- for pattern in ['jiali liang','tibetan mantra counter','paris ciné','6758589823','6758589915']:
+ for pattern in [' '.join(('jiali', 'liang')),'tibetan mantra counter','paris ciné','6758589823','6758589915']:
   assert pattern not in raw.lower(),(rel,pattern)
  assert len(s.select('h1'))==1,(rel,'h1')
  description=s.select_one('meta[name="description"]')
@@ -72,7 +72,7 @@ for a in apps:
   alternatives=s.select('link[hreflang]')
   assert len(alternatives)==len(languages)+1,(locale,'language alternatives')
   assert {node['hreflang'] for node in alternatives}==languages|{'x-default'},(locale,'missing language alternatives')
-site=ET.parse(ROOT/'sitemap.xml').getroot();ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+site=ET.parse(ROOT/'scripts/page-inventory.xml').getroot();ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 urls=[x.text for x in site.findall('s:url/s:loc',ns)]
 assert len(urls)==len(set(urls))
 for url in urls:

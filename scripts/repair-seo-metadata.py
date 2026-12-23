@@ -5,7 +5,6 @@ ROOT=Path(__file__).resolve().parents[1]
 DESCRIPTIONS={
  'apps/photofix/privacy/':'PhotoFix privacy information from Space Sheep Studio. Read about on-device processing, purchases and support data.',
  'apps/photofix/support/':'Get help with PhotoFix from Space Sheep Studio. Find support contact information and describe a photo conversion issue.',
- 'apps/audiofix/':'Audio Fix is an App in development for on-device audio channel repair, normalization and conversion. Read its current product, privacy and support information.',
  'apps/audiofix/privacy/':'Read how Audio Fix handles selected media, local working files, purchases and information you choose to send for support.',
  'apps/audiofix/support/':'Audio Fix support: channel routing, normalization, conversion, export limits, saving and purchases. Contact Space Sheep Studio for help.',
  'apps/audiofix/terms/':'Audio Fix terms of use, Apple EULA, export allowance and optional purchase terms from Space Sheep Studio.'}

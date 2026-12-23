@@ -42,7 +42,7 @@ def render():
     html = html.replace('</head>', '<script defer src="/assets/posthog-init.js?v=20261022-3"></script></head>')
     (ROOT / PATH.strip('/') / 'index.html').write_text(html, encoding='utf-8')
     # A real content revision changes this URL only, never experiment D0.
-    sitemap = ROOT / 'sitemap.xml'
+    sitemap = ROOT / 'scripts/page-inventory.xml'
     content = sitemap.read_text(encoding='utf-8')
     pattern = r'(<loc>https://justcompress\.online' + re.escape(PATH) + r'</loc>\s*<lastmod>)[^<]*(</lastmod>)'
     content, count = re.subn(pattern, lambda match: match[1] + DATE + match[2], content)
@@ -78,3 +78,7 @@ def render_audio_downloads():
 if __name__ == '__main__':
     render()
     render_audio_downloads()
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

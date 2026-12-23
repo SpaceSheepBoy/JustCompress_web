@@ -44,3 +44,7 @@ for slug, title, body in [('support', 'CamRecorder Support', support), ('privacy
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(page, encoding='utf-8')
     print(target.relative_to(ROOT))
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

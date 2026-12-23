@@ -104,3 +104,7 @@ if __name__ == '__main__':
     parser.add_argument('--check', action='store_true', help='List oversized references without changing files')
     args = parser.parse_args()
     optimize(ROOT, check=args.check)
+
+if __name__ == '__main__' and not args.check:
+    from google_focus import finalize
+    finalize()

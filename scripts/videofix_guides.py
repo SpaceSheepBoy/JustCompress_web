@@ -264,3 +264,7 @@ def apply():
 
 if __name__ == '__main__':
     apply()
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

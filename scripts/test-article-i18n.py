@@ -54,9 +54,9 @@ for entry,page,source in articles:
                 url=link['href'].split('#')[0].split('?')[0]
                 dest=root/url.strip('/')
                 assert dest.exists() or (dest/'index.html').exists(),link['href']
-        assert m.SITE+m.route(page,lang) in (root/'sitemap.xml').read_text()
+        assert m.SITE+m.route(page,lang) in (root/'scripts/page-inventory.xml').read_text()
         assert not re.search(r'jiali\s+liang',str(soup),re.I)
-ET.fromstring((root/'sitemap.xml').read_text())
+ET.fromstring((root/'scripts/page-inventory.xml').read_text())
 
 with tempfile.TemporaryDirectory() as temp:
     sandbox=Path(temp)
@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory() as temp:
     (sandbox/'scripts').mkdir()
     for name in ['seo-content.json','app-portfolio.json','tutorial-guides.json']:
         shutil.copy(root/'scripts'/name,sandbox/'scripts'/name)
-    shutil.copy(root/'sitemap.xml',sandbox/'sitemap.xml')
+    shutil.copy(root/'scripts/page-inventory.xml',sandbox/'scripts/page-inventory.xml')
     shutil.copytree(root/'guides',sandbox/'guides')
     for entry,page,_ in articles:
         shutil.copytree(root/page['slug'],sandbox/page['slug'],dirs_exist_ok=True)

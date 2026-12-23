@@ -1,3 +1,4 @@
+import { execFileSync } from 'node:child_process';
 import { visualPage } from './visual-page.mjs';
 import fs from "node:fs";
 import path from "node:path";
@@ -541,7 +542,7 @@ for (const article of articles) {
 }
 if (!process.argv.includes("--articles-only")) fs.writeFileSync(path.join(blogRoot, "index.html"), indexPage());
 
-const sitemapPath = path.join(root, "sitemap.xml");
+const sitemapPath = path.join(root, "scripts/page-inventory.xml");
 let sitemap = fs.readFileSync(sitemapPath, "utf8");
 const blogUrls = [
   { loc: `${site}/blog/`, priority: "0.9" },
@@ -566,3 +567,5 @@ if (!llms.includes("[Blog](https://justcompress.online/blog/)")) {
 fs.writeFileSync(llmsPath, llms);
 
 console.log(`Generated ${articles.length} privacy articles${process.argv.includes("--articles-only") ? " (index preserved)" : " plus /blog/"}.`);
+
+execFileSync('python3', ['-B', path.join(root, 'scripts/google_focus.py')], {stdio:'inherit'});

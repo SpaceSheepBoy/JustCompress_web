@@ -114,7 +114,7 @@ def apply(root=ROOT):
             updated = str(soup)
         if updated != raw:
             updates[path] = updated
-    sitemap = root/'sitemap.xml'
+    sitemap = root/'scripts/page-inventory.xml'
     xml = sitemap.read_text()
     for path in updates:
         url = SITE+'/'+path.parent.relative_to(root).as_posix()+'/'
@@ -131,3 +131,7 @@ def apply(root=ROOT):
 
 if __name__ == '__main__':
     print('Updated Japanese VideoFix routes:',len(apply()))
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()

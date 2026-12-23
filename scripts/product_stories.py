@@ -110,3 +110,7 @@ if __name__ == '__main__':
     for app in json.loads((ROOT / 'scripts/app-portfolio.json').read_text())['apps']:
         if app['id'] in STORIES:
             build(ROOT, app)
+
+if __name__ == '__main__':
+    from google_focus import finalize
+    finalize()
