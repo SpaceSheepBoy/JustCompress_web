@@ -5,3 +5,8 @@
 .product-example .sample-frames figure{padding:12px;min-width:0}
 .product-example .sample-frames img{width:100%;height:auto}
 .product-example .sample-frames p{font-size:14px;margin:8px 0}
+.product-example .sample-results{width:100%;max-width:720px;margin:16px 0;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+.product-example .sample-results th,.product-example .sample-results td{padding:10px 8px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.product-example .sample-results small{display:block;color:var(--muted)}
+.product-example .sample-screen{margin:16px 0;max-width:360px}
+.product-example .sample-screen img{display:block;width:100%;height:auto;border-radius:16px}

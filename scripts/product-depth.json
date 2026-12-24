@@ -165,6 +165,7 @@
     "studio_title": "Everyday audio jobs, in one place.",
     "studio_body": "Audio Compressor is made by Space Sheep Studio for the work that comes after recording. Keep the useful section of an interview, divide a long lecture into parts, or prepare a smaller file to send. The tools bring these everyday jobs together so you can move from a recording in Files to a clip you can use.",
     "tool": "audio",
+    "example_link": ["#interview-size-test", "See a 10-minute interview at three bitrates"],
     "tool_title": "Estimate an audio file’s size.",
     "tool_intro": "Try a duration and bitrate before exporting. The result is a mathematical estimate, not an analysis of your recording.",
     "tool_link": [

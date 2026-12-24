@@ -36,7 +36,7 @@
     "guide": "send-long-voice-memo-iphone",
     "label": "Send a long voice memo",
     "platforms": {
-      "iPhone": "1.2.4",
+      "iPhone": "1.2.6",
       "Mac": "1.0.3"
     }
   },
