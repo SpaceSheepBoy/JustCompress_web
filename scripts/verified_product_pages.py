@@ -64,14 +64,14 @@ PRODUCTS = {
         ],
     },
     "rowlilt": {
-        "id": "6848288571", "name": "Knitting Calculator: RowLilt", "version": "1.0",
+        "id": "6848288571", "name": "Knitting Calculator: RowLilt", "version": "1.1.1",
         "category": "LifestyleApplication", "os": "iOS 18.0", "policy": "/apps/rowlilt/",
         "store": "https://apps.apple.com/us/app/knitting-calculator-rowlilt/id6848288571",
         "dimensions": (1320, 2868),
         "question": "How do I increase 8 stitches evenly across 72?",
         "answer": "Enter 72 as the starting count and 80 as the target. For the example shown, choose In the round and M1L. The first instruction is K5, M1L. Knit five stitches, then make one left.",
         "description": "Work a row from 72 to 80 stitches with RowLilt. Check the first increase, follow the stitch count and see how a sleeve plan handles paired decreases.",
-        "access": "Single rows and sleeve previews are free. One purchase unlocks additional project and tracking features.",
+        "access": "Single rows and sleeve previews are free. Pro unlocks additional project and tracking features through a monthly subscription or a lifetime purchase.",
         "task": "Read the row one step at a time",
         "steps": [
             ("Set the two stitch counts", "Choose One row and open Change counts. Enter 72 in Start and 80 in Target. Choose the technique your pattern calls for. For flat knitting, use Each edge to leave border stitches unchanged."),
@@ -85,7 +85,7 @@ PRODUCTS = {
         ],
         "faq": [
             ("Will my first increase always come after five stitches?", "No. That placement belongs to the example shown. Your counts, technique and edge settings determine the instructions for your row."),
-            ("Which features require a purchase?", "One purchase unlocks tracking for your own sleeves, multiple saved projects and printable PDF instructions. Single rows and sleeve previews remain free. There is no subscription."),
+            ("Which features require a purchase?", "Pro unlocks tracking for your own sleeves, multiple saved projects and printable PDF instructions. Choose a monthly subscription that renews until canceled or a lifetime purchase. Single rows and sleeve previews remain free."),
             ("Where is my progress saved?", "RowLilt saves the plan and your place on this device. No account is required. Keep your pattern handy for the rows between shaping points."),
         ],
     },
@@ -93,7 +93,7 @@ PRODUCTS = {
     "pacetwin": {
         "id": "6848159506",
         "name": "Compare Two Videos: PaceTwin",
-        "version": "1.0",
+        "version": "1.1.1",
         "category": "SportsApplication",
         "os": "iOS 18.0",
         "policy": "/apps/pacetwin/",
@@ -102,7 +102,7 @@ PRODUCTS = {
         "question": "How do I compare two swings without changing their speed?",
         "answer": "In PaceTwin, trim each clip to the first frame of the same movement, choose Same start and leave both speeds at 1×. Step forward until one swing reaches the ball. Check where the other swing is at that instant.",
         "description": "Compare two practice videos on iPhone. Line up the first movement, step through each frame and see which swing reaches contact first.",
-        "access": "Use Same start at 1× for free exports up to 5 seconds without a watermark. One purchase unlocks longer exports.",
+        "access": "Use Same start at 1× for free exports up to 5 seconds without a watermark. Pro unlocks longer exports through a monthly subscription or a lifetime purchase.",
         "task": "Compare the time to contact",
         "steps": [
             ("Choose a common starting point", "Open the two clips from Photos or Files. For a tennis serve, find the frame where the ball leaves the serving hand in each clip. Start both selections there."),
@@ -116,14 +116,14 @@ PRODUCTS = {
         ],
         "faq": [
             ("Why do both swings finish together even when one is faster?", "Matching the finish slows the shorter clip so both end together. Use that view to compare body position. Switch back to Same start at 1× to compare elapsed time."),
-            ("Can I export a short comparison without a watermark?", "Yes. Keep the comparison at five seconds or less with Same start and both clips at 1×. You can preview other speeds for free. Longer exports, matched timing and speed changes in exported comparisons require a one-time PaceTwin Pro purchase."),
+            ("Can I export a short comparison without a watermark?", "Yes. Keep the comparison at five seconds or less with Same start and both clips at 1×. You can preview other speeds for free. Longer exports, matched timing and speed changes in exported comparisons require PaceTwin Pro. Choose a monthly subscription that renews until canceled or a lifetime purchase."),
             ("How do I save the comparison?", "Choose Export MP4, then Save or share MP4. Save the file before closing the export screen. Open the saved file and check that both swings start at the point you chose."),
         ],
     },
     "battenmap": {
         "id": "6848198115",
         "name": "Board & Batten: BattenMap",
-        "version": "1.1",
+        "version": "1.1.1",
         "category": "UtilitiesApplication",
         "os": "iOS 18.0",
         "policy": "/apps/battenmap/",
@@ -132,7 +132,7 @@ PRODUCTS = {
         "question": "How do I calculate even board and batten spacing?",
         "answer": "For a batten flush at each end, subtract the combined batten widths from the wall width. Divide by one less than the number of battens. On a 144-inch wall with seven 3-inch battens, the clear gap is (144 − 7 × 3) ÷ 6 = 20.5 inches. Centers are 23.5 inches apart.",
         "description": "Calculate clear gaps for a board and batten wall on iPhone. Check the marks against your outlets and compare layouts before buying lumber.",
-        "access": "Plan and save layouts for free. One purchase unlocks cut plans and PDF sharing.",
+        "access": "Plan and save layouts for free. Pro unlocks cut plans and PDF sharing through a monthly subscription or a lifetime purchase.",
         "task": "Check a 144-inch wall with an outlet",
         "steps": [
             ("Start with seven battens", "Set the wall width to 144 inches, batten width to 3 inches and count to 7. Choose Flush ends. The six clear gaps should each measure 20.5 inches."),
@@ -146,14 +146,14 @@ PRODUCTS = {
         ],
         "faq": [
             ("What if a batten lands on an outlet?", "Enter the outlet position and width in BattenMap. The marked area spans the full height of the layout. If a batten overlaps it, try a different count and check the new marks on the wall before cutting."),
-            ("Can I save the layout before buying lumber?", "Yes. View the marks and save plans on your device for free. A one-time BattenMap Pro purchase adds cut plans for each board, an allowance for the width of the saw cut and PDF sharing."),
+            ("Can I save the layout before buying lumber?", "Yes. View the marks and save plans on your device for free. BattenMap Pro adds cut plans for each board, an allowance for the width of the saw cut and PDF sharing. Choose a monthly subscription that renews until canceled or a lifetime purchase."),
             ("Should I use nominal or actual batten width?", "Measure the face of the material you plan to use. The example assumes each batten measures exactly 3 inches across. If yours measure differently, enter the measured width and check the new marks."),
         ],
     },
     "cutoutpress": {
         "id": "6848205629",
         "name": "Life Size Cutout: CutoutPress",
-        "version": "1.0",
+        "version": "1.0.2",
         "category": "MultimediaApplication",
         "os": "iOS 18.0",
         "policy": "/apps/cutoutpress/",
@@ -162,7 +162,7 @@ PRODUCTS = {
         "question": "How do I print a life-size cutout without shrinking it?",
         "answer": "Set the finished height or width in CutoutPress. Match the paper size to the paper in the printer. Print the test page single-sided at 100% and measure the 50 mm line before printing the full grid.",
         "description": "Turn a photo into a life-size cutout on iPhone. Check the printed scale with a ruler before you use a stack of Letter, A4 or A3 paper.",
-        "access": "The scale check, test page and single-sheet projects are free. Full multi-sheet output requires a one-time purchase.",
+        "access": "The scale check, test page and single-sheet projects are free. Pro unlocks full multi-sheet output through a monthly subscription or a lifetime purchase.",
         "task": "Check the layout before printing",
         "steps": [
             ("Frame the subject", "Open a photo and set the finished height or width. The picture keeps its proportions. For a full-height cutout, check that the frame includes the top and bottom of the subject."),
@@ -176,7 +176,7 @@ PRODUCTS = {
         ],
         "faq": [
             ("What if the 50 mm line measures only 47.5 mm?", "The printer produced 95% of the intended size. At that scale a 100 cm cutout would measure 95 cm. Check for a fit-to-page setting, select actual size and repeat the test until the line measures 50 mm."),
-            ("Do I need Pro to check the scale?", "No. The scale check and a test page are free. A one-time Pro purchase unlocks multi-sheet printing, full PDF export with an optional assembly map and individual reprints."),
+            ("Do I need Pro to check the scale?", "No. The scale check and a test page are free. Pro unlocks multi-sheet printing, full PDF export with an optional assembly map and individual reprints. Choose a monthly subscription that renews until canceled or a lifetime purchase."),
             ("How large can the grid be?", "CutoutPress supports up to 144 grid cells. Check the sheet count after setting the finished dimensions, paper size and overlap. Image detail still depends on the source photo and printer."),
         ],
     },
