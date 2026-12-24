@@ -67,6 +67,7 @@
     "studio_title": "Tools for the handoff after filming.",
     "studio_body": "VideoFix is made by Space Sheep Studio for the handoff after filming. You may want to keep your HDR or Log original while sending a standard-color copy, or give an editor the format their project requires. Source information, export choices and a preview of the finished file help you make that separate copy with a clear purpose.",
     "tool": "video",
+    "example_link": ["#hdr-export", "Compare the iPhone original and SDR export"],
     "tool_title": "Find a sensible export starting point.",
     "tool_intro": "Pick a source and a destination requirement. This guide recommends a workflow; it does not inspect or convert a video.",
     "tool_link": [

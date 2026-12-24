@@ -9,11 +9,13 @@ import json
 
 ROOT = Path(__file__).resolve().parents[1]
 DEPTH = json.loads((ROOT / 'scripts/product-depth.json').read_text())
+EXAMPLES = ROOT / 'scripts' / 'product-examples'
 
 
 def resources(slug):
     photo = '<script defer src="/assets/combine-photos.js"></script>' if slug == 'collage-maker' else ''
-    return '<link rel="stylesheet" href="/assets/product-depth.css?v=20261026-links"><script type="module" src="/assets/product-depth.js?v=20261026-depth"></script>' + photo
+    example_style = '<link rel="stylesheet" href="/assets/product-examples.css">' if (EXAMPLES / f'{slug}.html').is_file() else ''
+    return '<link rel="stylesheet" href="/assets/product-depth.css?v=20261026-links"><script type="module" src="/assets/product-depth.js?v=20261026-depth"></script>' + example_style + photo
 
 
 def jump_links():
@@ -69,7 +71,20 @@ def tool(slug):
     else:
         body = '''<div class="photo-workbench"><div class="settings"><label class="drop" id="drop"><b>Add your photos</b><span>JPG, PNG, WebP · up to 12 images</span><input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple></label><button class="secondary" id="demo" type="button">Try with example illustrations</button><ul id="thumbnails" aria-label="Images in output order"></ul><label class="field" for="layout">Layout<select id="layout"><option value="grid">Grid</option><option value="vertical">Vertical / long image</option><option value="horizontal">Side by side</option></select></label><label class="field" for="gap">Spacing<select id="gap"><option value="0">None</option><option value="16" selected>Small</option><option value="40">Large</option></select></label><label class="field" for="background">Background<input id="background" type="color" value="#ffffff"></label><label class="field" for="format">Download as<select id="format"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option></select></label><button id="download" type="button" disabled>Download combined image</button><p id="message" role="status" aria-live="polite"></p><a id="save" class="story-button" hidden>Save image</a></div><div><div class="preview-box"><canvas id="canvas" aria-label="Preview of combined photos"></canvas><div id="empty">Your photos, together.</div></div><p id="dimensions"></p><p class="fine-print">Web tool limits: 20 MB per image, 80 MB total, 40 megapixels per image; output up to 4096 pixels on its longest side. Images fit inside square cells without cropping. No automatic overlap removal. The iPhone app has its own layouts and export allowance.</p></div></div>'''
     wrapper = 'photo-tool' if d['tool'] == 'photos' else 'tool-workbench'
-    return '<section class="section" id="try-it">' + heading('Try it before you download', d['tool_title'], d['tool_intro']) + f'<div class="{wrapper}">{body}</div><p><a class="text-link" href="{d["tool_link"][0]}">{E(d["tool_link"][1])} ↗</a></p></section>'
+    example_path = EXAMPLES / f'{slug}.html'
+    example = example_path.read_text(encoding='utf-8') if example_path.is_file() else ''
+    example_link = ''
+    if example:
+        anchor, label = d['example_link']
+        example_link = f'<p><a class="text-link" href="{E(anchor)}">{E(label)}</a></p>'
+    return (
+        '<section class="section" id="try-it">'
+        + heading('Try it before you download', d['tool_title'], d['tool_intro'])
+        + example_link
+        + f'<div class="{wrapper}">{body}</div>'
+        + example
+        + f'<p><a class="text-link" href="{d["tool_link"][0]}">{E(d["tool_link"][1])} ↗</a></p></section>'
+    )
 
 
 def build_guides(root, app):
