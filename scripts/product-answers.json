@@ -9,7 +9,7 @@
     "guide": "hdr-to-sdr-iphone",
     "label": "Check desktop playback",
     "platforms": {
-      "iPhone": "1.0.13",
+      "iPhone": "1.0.15",
       "Mac": "1.0.5"
     }
   },
@@ -36,7 +36,7 @@
     "guide": "send-long-voice-memo-iphone",
     "label": "Send a long voice memo",
     "platforms": {
-      "iPhone": "1.2.6",
+      "iPhone": "1.2.7",
       "Mac": "1.0.3"
     }
   },
@@ -63,7 +63,7 @@
     "guide": "compress-i864-pdf-ceac-iphone",
     "label": "Check a compressed form",
     "platforms": {
-      "iPhone": "1.3.3",
+      "iPhone": "1.3.4",
       "Mac": "1.0.2"
     }
   },
