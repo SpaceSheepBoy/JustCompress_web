@@ -302,5 +302,19 @@
     "platforms": {
       "iPhone": "1.1"
     }
+  },
+  {
+    "id": "6848318349",
+    "slug": "petalfit",
+    "name": "Locket Photo Size: PetalFit",
+    "detail_path": "/apps/petalfit/support/",
+    "question": "How do I print a photo to fit a locket?",
+    "answer": "Measure the inside opening, then set the size and crop each side in PetalFit. Print a free blank template at actual size and measure the 20 mm line before printing your photos.",
+    "check": "Preview your own photos for free. Exporting your own photos requires the one-time PetalFit Pro purchase.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.0"
+    }
   }
 ]

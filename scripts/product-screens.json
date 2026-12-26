@@ -348,5 +348,55 @@
         "sha256": "a8ce9330b1f8879ada778e5bf1b9f0c2b00ae823e2e6773c97ee2371c6ab75e2"
       }
     ]
+  },
+  "petalfit": {
+    "store": "https://apps.apple.com/us/app/locket-photo-size-petalfit/id6848318349",
+    "benefit": "Size and crop photos for both sides of a locket",
+    "images": [
+      {
+        "id": "6848318349",
+        "index": 0,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/7e/c6/9e7ec65a-4d69-bf70-b03e-09c888e305c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/7e/c6/9e7ec65a-4d69-bf70-b03e-09c888e305c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+        "url": "/assets/apps/6848318349-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 39828,
+        "sha256": "74bd3493f5447b268ae508a7e89bfe3ae034cbab816d0bfe10780d9e46cdd8af"
+      },
+      {
+        "id": "6848318349",
+        "index": 1,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/97/14/ea97144f-d680-6c26-313a-0e5a556eaa08/01-Board.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ea/97/14/ea97144f-d680-6c26-313a-0e5a556eaa08/01-Board.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848318349-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 397822,
+        "sha256": "5bb3bfd034139fbdc17e257c9301080d60f552454fea8d578582118f730ea98a"
+      },
+      {
+        "id": "6848318349",
+        "index": 2,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/d9/76/05d97656-9cf0-fc40-4125-b4cf0f5e111f/02-Focus.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/05/d9/76/05d97656-9cf0-fc40-4125-b4cf0f5e111f/02-Focus.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848318349-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 405143,
+        "sha256": "af410c049f7e2d7633751328a99ff61051b4e1c71304d3d1d429564164c2fa38"
+      },
+      {
+        "id": "6848318349",
+        "index": 3,
+        "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/a3/03/30a303fc-7eed-68e6-6602-0bb7f0b7ad6f/03-Reprint.jpg/1320x2868bb.jpg",
+        "original": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/a3/03/30a303fc-7eed-68e6-6602-0bb7f0b7ad6f/03-Reprint.jpg/320x480bb.jpg",
+        "url": "/assets/apps/6848318349-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 386838,
+        "sha256": "5ab145a7806a727c39175014c72f30067755695e2b11de123536382585b5e5ea"
+      }
+    ]
   }
 }

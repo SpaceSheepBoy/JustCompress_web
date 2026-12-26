@@ -68,10 +68,12 @@ def apply():
     catalog=ROOT/'apps/index.html'
     s=update(catalog,None,dict(slug='cutout',name='White Background Photo Cutout'))
     listings=[]
+    details={}
     for row in rows:
         slug=row['slug']
         app=apps.get(slug)
-        url='/apps/'+slug+'/'
+        url=row.get('detail_path', '/apps/'+slug+'/')
+        details[slug]=url
         if app:
             assert row['name']==app['name'] and app['id']==row['id']
             update(ROOT/'apps'/slug/'index.html',app,row)
@@ -79,8 +81,9 @@ def apply():
             extra=more[slug]
             name=h(row['name'])
             uid=row['id']
+            detail_label='Support' if row.get('detail_path') else 'App details'
             photos=''.join(f'<a href="{url}"><img width="{img["width"]}" height="{img["height"]}" class="catalog-shot" alt="{name} screenshot {j}" src="{img["url"]}" loading="lazy"/></a>' for j,img in enumerate(extra['images'][1:],1))
-            card=f'''<article class="app-card" data-extra-product="{uid}" id="{slug}"><a class="catalog-identity" href="{url}"><img class="app-icon" alt="" width="512" height="512" src="{extra["images"][0]["url"]}" loading="lazy"/><div><h2>{name}</h2><p class="benefit">{extra["benefit"]}</p></div></a><figure class="catalog-gallery"><div class="catalog-shots">{photos}</div></figure><input id="name-{uid}" type="hidden" value="{name}"/><div class="actions"><a class="catalog-store-badge" data-store="" href="{h(extra["store"])}" aria-label="Download {name} on the App Store"><img width="120" height="40" alt="Download on the App Store" src="/assets/brand/app-store-badges/en.svg"/></a><button type="button" data-copy="name-{uid}" aria-label="Copy app name: {name}">Copy name</button></div><p><a href="{url}">App details →</a></p></article>'''
+            card=f'''<article class="app-card" data-extra-product="{uid}" id="{slug}"><a class="catalog-identity" href="{url}"><img class="app-icon" alt="" width="512" height="512" src="{extra["images"][0]["url"]}" loading="lazy"/><div><h2>{name}</h2><p class="benefit">{extra["benefit"]}</p></div></a><figure class="catalog-gallery"><div class="catalog-shots">{photos}</div></figure><input id="name-{uid}" type="hidden" value="{name}"/><div class="actions"><a class="catalog-store-badge" data-store="" href="{h(extra["store"])}" aria-label="Download {name} on the App Store"><img width="120" height="40" alt="Download on the App Store" src="/assets/brand/app-store-badges/en.svg"/></a><button type="button" data-copy="name-{uid}" aria-label="Copy app name: {name}">Copy name</button></div><p><a href="{url}">{detail_label} →</a></p></article>'''
             s.select_one('.app-catalog').append(frag(card))
         card=s.select_one('article#'+slug)
         if slug=='vidkit':card.select_one('.benefit').string=app['benefit']
@@ -90,7 +93,7 @@ def apply():
     for el in s.select('script[type="application/ld+json"]'):
         data=json.loads(el.string)
         if data.get('@type')=='CollectionPage':
-            data['mainEntity']['itemListElement']=[dict({'@type':'ListItem'},position=j,name=el.select_one('h2').text,url=BASE+'/apps/'+el['id']+'/') for j,el in enumerate(s.select('.app-catalog article.app-card'),1)]
+            data['mainEntity']['itemListElement']=[dict({'@type':'ListItem'},position=j,name=el.select_one('h2').text,url=BASE+details.get(el['id'], '/apps/'+el['id']+'/')) for j,el in enumerate(s.select('.app-catalog article.app-card'),1)]
             el.string=dump(data)
     catalog.write_text(str(s))
     file=ROOT/'llms.txt'
