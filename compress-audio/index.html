@@ -45,7 +45,7 @@
   "step": [
     { "@type": "HowToStep", "position": 1, "name": "Choose your audio file", "text": "Click 'Choose audio' and pick an MP3, M4A, WAV, or voice memo. It stays on your device." },
     { "@type": "HowToStep", "position": 2, "name": "Pick a bitrate", "text": "Lower bitrate means a smaller file. 64 kbps is great for voice, 128 kbps for music." },
-    { "@type": "HowToStep", "position": 3, "name": "Compress and download", "text": "Click Compress. The audio is re-encoded in your browser and the smaller file downloads automatically." }
+    { "@type": "HowToStep", "position": 3, "name": "Compress and download", "text": "Click Compress audio and compare the file sizes. The browser downloads smaller copies automatically. Keep the original if the copy is the same size or larger." }
   ]
 }
 </script>
@@ -56,7 +56,18 @@
 <meta name="twitter:title" content="Compress Audio Online: MP3, M4A and WAV | Just Compress"/>
 <meta name="twitter:description" content="Shrink MP3, M4A, and WAV files in your browser. Files never leave your device. Free."/>
 <meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg"/>
-<link href="/assets/task-links.css" rel="stylesheet"/></head>
+<link href="/assets/task-links.css" rel="stylesheet"/><style>
+#bitrate-test { margin: 28px 0; }
+#bitrate-test section { margin: 22px 0; }
+.bitrate-clips { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; }
+@media (min-width: 640px) { .bitrate-clips { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (min-width: 1060px) { .bitrate-clips { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+.bitrate-clip { border: 1px solid currentColor; border-radius: 12px; padding: 12px; }
+.bitrate-clip h4 { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px; margin: 0 0 8px; }
+.bitrate-clip h4 span { font-weight: normal; }
+.bitrate-clip audio { display: block; width: 100%; margin-bottom: 6px; }
+</style>
+</head>
 <body class="t-audio seo-visual tool-first compact-page site-public">
 <div class="topline"></div>
 <div class="shell">
@@ -76,7 +87,7 @@
 <main class="measure">
 <div aria-label="Three simple steps" class="compact-steps"><span>📂 Choose a file</span><span>⚙️ Pick settings</span><span>⬇️ Save the result</span></div><section aria-label="Audio compressor tool" class="panel rise d4" id="tool">
 <div class="phead"><h2>Compress audio now</h2><span class="mono">PRIVATE TOOL</span></div>
-<p class="hint">No upload. Works in your browser.</p>
+<p class="hint">Exports AAC audio in an M4A file. <a href="#bitrate-test">Hear the same clip at four bitrates</a>.</p>
 <label class="dropzone" id="drop">
 <input accept="audio/*,.m4a,.mp3,.wav,.aac,.caf,.aiff" id="file" type="file"/>
 <svg class="dz-ic" fill="none" viewbox="0 0 24 24"><path d="M3 12h2M7 8v8M11 4v16M15 7v10M19 10v4M21 12h0" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
@@ -101,11 +112,58 @@
 <script src="/assets/audio-preset.js"></script>
 <div class="morehint">
 <svg fill="none" viewbox="0 0 24 24"><path d="M12 3l1.7 4.8L18.5 9.5 13.7 11.2 12 16l-1.7-4.8L5.5 9.5l4.8-1.7L12 3Z" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"></path></svg>
-<span><b>Need more on iPhone?</b> ✅ Pick format · ✅ Set target size · ✅ Batch compress · ✅ Split, trim, merge, convert. <a href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener">Get the app -&gt;</a></span>
+<span><b>Need more on iPhone?</b> ✅ Pick format · ✅ Set target size · ✅ Batch compress · ✅ Split, trim, merge, convert. <a href="/apps/audio-compressor/">See Audio Compressor</a></span>
 </div>
-<div class="status" id="status">Pick audio to begin.</div>
+<div class="status" id="status" role="status">Pick audio to begin.</div>
 <div class="progress" id="bar"><i id="barfill"></i></div>
 <div class="result" id="result"></div>
+</section>
+<section class="panel" id="bitrate-test">
+<div class="phead"><h2>Hear the difference between four bitrates</h2></div>
+<p>Each row starts at the same point in its source. We made all eight AAC-LC M4A files with the browser tool above. The labels show the selected bitrate and the measured file size. Listen to the same words or sounds when you switch settings.</p>
+<section aria-label="Speech samples">
+<h3>Speech · 5.32 seconds</h3>
+<p>Mono speech from our voice memo trimming guide. <a download href="samples/voice-source.wav">Download source WAV (511,182 bytes)</a>.</p>
+<div class="bitrate-clips"><div class="bitrate-clip">
+<h4>48 kbps <span>30,712 bytes</span></h4>
+<audio controls preload="none" src="samples/voice-48.m4a" aria-label="Speech at 48 kilobits per second"></audio>
+<a href="samples/voice-48.m4a" download>Download 48 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>64 kbps <span>37,102 bytes</span></h4>
+<audio controls preload="none" src="samples/voice-64.m4a" aria-label="Speech at 64 kilobits per second"></audio>
+<a href="samples/voice-64.m4a" download>Download 64 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>128 kbps <span>68,621 bytes</span></h4>
+<audio controls preload="none" src="samples/voice-128.m4a" aria-label="Speech at 128 kilobits per second"></audio>
+<a href="samples/voice-128.m4a" download>Download 128 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>192 kbps <span>85,432 bytes</span></h4>
+<audio controls preload="none" src="samples/voice-192.m4a" aria-label="Speech at 192 kilobits per second"></audio>
+<a href="samples/voice-192.m4a" download>Download 192 kbps M4A</a>
+</div></div>
+</section><section aria-label="Music samples">
+<h3>Music · 7.00 seconds</h3>
+<p>Stereo excerpt from an original Sound-generated instrumental. <a download href="samples/music-source.wav">Download source WAV (1,344,078 bytes)</a>.</p>
+<div class="bitrate-clips"><div class="bitrate-clip">
+<h4>48 kbps <span>44,235 bytes</span></h4>
+<audio controls preload="none" src="samples/music-48.m4a" aria-label="Music at 48 kilobits per second"></audio>
+<a href="samples/music-48.m4a" download>Download 48 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>64 kbps <span>58,389 bytes</span></h4>
+<audio controls preload="none" src="samples/music-64.m4a" aria-label="Music at 64 kilobits per second"></audio>
+<a href="samples/music-64.m4a" download>Download 64 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>128 kbps <span>114,773 bytes</span></h4>
+<audio controls preload="none" src="samples/music-128.m4a" aria-label="Music at 128 kilobits per second"></audio>
+<a href="samples/music-128.m4a" download>Download 128 kbps M4A</a>
+</div><div class="bitrate-clip">
+<h4>192 kbps <span>174,682 bytes</span></h4>
+<audio controls preload="none" src="samples/music-192.m4a" aria-label="Music at 192 kilobits per second"></audio>
+<a href="samples/music-192.m4a" download>Download 192 kbps M4A</a>
+</div></div>
+</section>
+<h3>When an export gets larger</h3>
+<p>We imported the 30,712-byte speech M4A from the 48 kbps row and exported it at 192 kbps. The new file was 65,169 bytes. Exporting at a higher bitrate adds size without recovering detail lost in the earlier export. Keep the input if you only need a smaller file. You can still download the copy if you need AAC for a particular player.</p>
 </section><section class="task-routes" data-task-links=""><h2>Related guides</h2><div><a href="/guides/send-long-voice-memo-iphone/">Send a long iPhone voice memo<span aria-hidden="true">→</span></a><a href="/guides/audio-bitrate-file-size/">Estimate file size from bitrate<span aria-hidden="true">→</span></a><a href="/guides/compress-audio-for-whatsapp/">Send a smaller recording on WhatsApp<span aria-hidden="true">→</span></a></div></section><aside class="visual-app"><img alt="" height="48" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/eb/0f/f2eb0f80-d939-c326-96aa-325fda9b5b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="48"/><div><b>Prefer an iPhone app?</b><p>Audio Compressor MP3 Converter</p></div><a href="/apps/#audio-compressor">See the app ↗</a></aside>
 <div class="sec-head">
 <span class="eyebrow">Help &amp; FAQ</span>
@@ -118,7 +176,7 @@
 <ol>
 <li><strong>Choose your audio file.</strong> Click <em>Choose audio</em> above or drag a file in. MP3, M4A, WAV, AAC, and voice memos all work.</li>
 <li><strong>Pick a bitrate.</strong> Lower bitrate = smaller file. <em>48-64 kbps</em> is ideal for voice; <em>128 kbps</em> is a good balance for music; <em>192 kbps</em> keeps more detail.</li>
-<li><strong>Click Compress.</strong> Just Compress makes a smaller M4A and downloads it automatically.</li>
+<li><strong>Click Compress.</strong> A smaller M4A downloads automatically. If the copy is the same size or larger, keep the original to save space.</li>
 </ol>
 </div>
 </details>
@@ -129,7 +187,7 @@
 <thead><tr><th>Content</th><th>Bitrate</th><th>Best for</th></tr></thead>
 <tbody>
 <tr><td>Voice memo / interview</td><td>48-64 kbps</td><td>Smallest size, email &amp; messaging</td></tr>
-<tr><td>Podcast / spoken word</td><td>64-96 kbps</td><td>Clear speech, small file</td></tr>
+<tr><td>Podcast / spoken word</td><td>64 kbps</td><td>Clear speech, small file</td></tr>
 <tr><td>Music (recommended)</td><td>128 kbps</td><td>Good quality, easy to share</td></tr>
 <tr><td>Music · keep detail</td><td>192 kbps</td><td>Higher fidelity</td></tr>
 </tbody>
@@ -169,18 +227,24 @@ import { FFmpeg } from '/vendor/ffmpeg/index.js';
 import { fetchFile, toBlobURL } from '/vendor/util/index.js';
 const CORE = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/esm';
 const $ = id => document.getElementById(id);
-const appCta = `<div class="result-cta"><img class="app-ic sm" src="/assets/apps/5980b2f82847a81e98.jpg" alt="" width="24" height="24"><div class="meta"><b>More audio tools?</b><span>Batch · Split · Trim · Convert.</span></div><a class="appstore" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Audio Compressor MP3 Converter on the App Store"></a></div>`;
-let jobId = 0, picked = null, ffmpeg = null, loaded = false;
+const appCta = `<div class="result-cta"><img class="app-ic sm" src="/assets/apps/5980b2f82847a81e98.jpg" alt="" width="24" height="24"><div class="meta"><b>More audio tools?</b><span>Batch · Split · Trim · Convert.</span></div><a class="appstore" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="/assets/brand/app-store-badges/en.svg" alt="Download Audio Compressor MP3 Converter on the App Store"></a></div>`;
+let jobId = 0, picked = null, ffmpeg = null, loaded = false, outputUrl = null;
+function clearOutput(){
+  if(!outputUrl) return;
+  URL.revokeObjectURL(outputUrl);
+  outputUrl = null;
+}
+window.addEventListener('pagehide', event => {
+  if(!event.persisted) clearOutput();
+});
 function compressionDetails(before, after){
-  const delta = after - before;
-  const pct = Math.round(Math.abs(delta) / before * 100);
-  const direction = delta <= 0 ? 'smaller' : 'larger';
-  const deltaText = `${delta <= 0 ? '-' : '+'}${(Math.abs(delta) / 1e6).toFixed(2)} MB`;
-  return `<span class="fine">${(before / 1e6).toFixed(2)} MB -> ${(after / 1e6).toFixed(2)} MB · ${deltaText} (${pct}% ${direction})</span>`;
+  const formatBytes = new Intl.NumberFormat('en');
+  return `<span class="fine">${formatBytes.format(before)} bytes → ${formatBytes.format(after)} bytes</span>`;
 }
 let duration = null, probe = null;
 function showEstimate(){
   if(!picked) return;
+  clearOutput();
   const result = $('result');
   result.className = 'result show estimate';
   if(!duration){
@@ -246,6 +310,7 @@ async function ensureLoaded(){
 $('go').addEventListener('click', async () => {
   if(!picked) return;
   const source = picked, rate = $('bitrate').value;
+  showEstimate();
   let cleanup = [];
   fileInput.disabled = $('bitrate').disabled = true;
   $('go').disabled = true;
@@ -261,19 +326,22 @@ $('go').addEventListener('click', async () => {
     if(code !== 0) throw new Error('Try a different audio file.');
     const data = await ffmpeg.readFile(outName);
     if(!data.length) throw new Error('No audio was exported.');
-    const before = source.size, after = data.length || data.byteLength;
-    const pct = Math.max(0, Math.round((1 - after/before) * 100));
-    const blob = new Blob([data.buffer || data], { type: 'audio/mp4' });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url; a.download = source.name.replace(/\.[^.]+$/,'') + '-compressed.m4a'; a.click();
-    URL.revokeObjectURL(url);
-    $('result').className = 'result show';
-    const details = compressionDetails(before, after);
-    $('result').innerHTML = pct > 0
-      ? `<div class="result-metrics"><div class="metric save"><span>Saved</span><b>${((before - after) / 1e6).toFixed(2)} MB</b></div><div class="metric out"><span>New size</span><b>${(after / 1e6).toFixed(2)} MB</b></div></div>${details}${appCta}`
-      : `<div class="result-metrics"><div class="metric save"><span>Already small</span><b>0 MB</b></div><div class="metric out"><span>New size</span><b>${(after / 1e6).toFixed(2)} MB</b></div></div>${details}${appCta}`;
-    $('status').textContent = 'Ready again. No upload.';
+    const before = source.size, after = data.byteLength;
+    const smaller = after < before;
+    const result = $('result');
+    outputUrl = URL.createObjectURL(new Blob([data], {type:'audio/mp4'}));
+    const download = document.createElement('a');
+    download.href = outputUrl;
+    download.download = source.name.replace(/\.[^.]+$/,'') + '-compressed.m4a';
+    download.textContent = smaller ? 'Download smaller M4A' : 'Download AAC copy for compatibility';
+    result.className = 'result show';
+    result.innerHTML = `<p><strong>${smaller ? 'Smaller copy ready.' : 'Keep your original to save space.'}</strong> ${smaller ? '' : 'The AAC copy ' + (after > before ? 'is larger.' : 'has the same size.')}</p>${compressionDetails(before, after)}`;
+    const action = document.createElement('p');
+    action.append(download);
+    result.append(action);
+    result.insertAdjacentHTML('beforeend', appCta);
+    if(smaller) download.click();
+    $('status').textContent = smaller ? 'Smaller M4A ready.' : 'Keep your original to save space.';
   }catch(err){
     $('status').textContent = 'Something went wrong: ' + (err && err.message || err);
   }finally{
