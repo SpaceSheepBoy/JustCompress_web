@@ -110,6 +110,7 @@
 - [Life Size Cutout: CutoutPress](https://justcompress.online/apps/cutoutpress/) (iPhone). How do I print a life-size cutout without shrinking it? Set the finished height or width in CutoutPress. Match the paper size to the paper in the printer. Print the test page single-sided at 100% and measure the 50 mm line before printing the full grid.
 - [Photo Vault: Veilroll](https://justcompress.online/apps/veilroll/) (iPhone). Why is my photo still in Photos after I put it in Veilroll? Veilroll imports a copy. The original stays in Photos unless you confirm its removal after Veilroll checks the copy. Deleted originals may remain in Recently Deleted. Copies you export back to Photos are visible there too.
 - [Locket Photo Size: PetalFit](https://justcompress.online/apps/petalfit/support/) (iPhone). How do I print a photo to fit a locket? Measure the inside opening, then set the size and crop each side in PetalFit. Print a free blank template at actual size and measure the 20 mm line before printing your photos.
+- [Text Message Export: MsgFolio](https://justcompress.online/apps/msgfolio/support/) (iPhone). How can I print an iPhone text conversation? Import a screen recording or overlapping screenshots. Choose PDF, then preview and print on US Letter or A4.
 
 ## Video playback in Japanese
 

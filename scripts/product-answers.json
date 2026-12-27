@@ -316,5 +316,19 @@
     "platforms": {
       "iPhone": "1.0"
     }
+  },
+  {
+    "id": "6849251594",
+    "slug": "msgfolio",
+    "name": "Text Message Export: MsgFolio",
+    "detail_path": "/apps/msgfolio/support/",
+    "question": "How can I print an iPhone text conversation?",
+    "answer": "Import a screen recording or overlapping screenshots. Choose PDF, then preview and print on US Letter or A4.",
+    "check": "One-page documents are free to save, share and print. Pro unlocks longer documents.",
+    "guide": "",
+    "label": "",
+    "platforms": {
+      "iPhone": "1.0"
+    }
   }
 ]

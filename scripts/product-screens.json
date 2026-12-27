@@ -398,5 +398,56 @@
         "sha256": "5ab145a7806a727c39175014c72f30067755695e2b11de123536382585b5e5ea"
       }
     ]
+  },
+  "msgfolio": {
+    "store": "https://apps.apple.com/us/app/text-message-export-msgfolio/id6849251594",
+    "benefit": "Save and print iPhone conversations",
+    "images": [
+      {
+        "id": "6849251594",
+        "index": 0,
+        "url": "/assets/apps/6849251594-0.jpg",
+        "width": 512,
+        "height": 512,
+        "bytes": 20651,
+        "sha256": "ed6dd1fdd20cb6154aa6664b988db8ed5c5df5717c248ac92a17be1f66882d4a"
+      },
+      {
+        "id": "6849251594",
+        "index": 1,
+        "url": "/assets/apps/6849251594-1.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 431545,
+        "sha256": "4c8e94eb3a14debbb642247f601da45e3118193fc703aba0d9b5c77cb05ef558"
+      },
+      {
+        "id": "6849251594",
+        "index": 2,
+        "url": "/assets/apps/6849251594-2.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 458276,
+        "sha256": "f6d9fd393b8c944a172a2613e8a77eb0da14ca667922ff5970f6ebf1e0408df8"
+      },
+      {
+        "id": "6849251594",
+        "index": 3,
+        "url": "/assets/apps/6849251594-3.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 449421,
+        "sha256": "5a9910b69611acf573b4cf8d6eeef03947a1455827435d631a4ed11025c619de"
+      },
+      {
+        "id": "6849251594",
+        "index": 4,
+        "url": "/assets/apps/6849251594-4.jpg",
+        "width": 1320,
+        "height": 2868,
+        "bytes": 464924,
+        "sha256": "e8bf656f8b16cf447c620c9c0f36365ff790b8f4c4a034f019b77450525f3529"
+      }
+    ]
   }
 }
