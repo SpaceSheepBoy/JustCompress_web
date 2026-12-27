@@ -124,7 +124,7 @@
     "sections": [
       [
         "How to keep an archive of older MOV files",
-        "Turning off HDR in Camera only changes future recordings. For older clips, keep the originals and make separate SDR copies for playback."
+        "Keep the originals. Sort them into confirmed HDR, already SDR and needs a separate check. Test one HDR clip before you batch the rest."
       ],
       [
         "Three recordings, three viewing copies",
@@ -132,7 +132,7 @@
       ],
       [
         "Check the first and last few seconds",
-        "Open each copy in the intended player. Match it to the original by scene and duration. Play the start and the end with sound on. Check for missing speech, an abrupt ending or an unexpected rotation. If one file fails, retry just that original."
+        "Open each copy in the intended player. Match it to the original by scene and duration. Play the start and the end with sound on. Check for missing speech, an abrupt ending or an unexpected rotation. If a readable clip fails during export, choose Review settings & retry failed videos. Check your settings, then convert the failed clips. If a clip cannot be opened, get a readable original and import it separately."
       ],
       [
         "What we checked in three sample files",
@@ -154,7 +154,8 @@
       "/guides/batch-resize-videos-iphone/",
       "/apps/videofix/"
     ],
-    "modified": "2026-12-17",
+    "modified": "2026-12-27",
+    "workflow_version": "1.0.15",
     "videofix_case": "batch",
     "store_link": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?utm_source=justcompress&utm_medium=guide&utm_campaign=tutorial-library",
     "steps_ja": [
@@ -163,7 +164,7 @@
       "パソコンで冒頭と最後の数秒を音声付きで再生します。映像が白っぽいままだったり、音が途切れたりしたら、残りの変換は見送りましょう。",
       "問題がなければコピーを「パソコン用」に移します。残りの2本だけを選び、同じ設定で「2本の動画を変換」をタップします。最後に3本そろったか確認します。"
     ],
-    "problem_summary": "Turning off HDR will not change older iPhone videos. Test one SDR copy on your PC, then batch convert the remaining HDR clips with the same settings.",
+    "problem_summary": "Sort the originals first. Test one SDR copy, batch the remaining HDR clips, then retry only failed videos.",
     "shorts_date": "2026-12-17",
     "shorts_durations": {
       "en": "PT18.6S",

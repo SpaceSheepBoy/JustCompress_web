@@ -1,0 +1,14 @@
+<div id="batch-test">
+  <h3>A five-file test with one retry</h3>
+  <p>Check your originals with the <a href="/hdr-video-checker/">HDR video checker</a>. Make SDR copies from the confirmed HDR clips. Keep the SDR clips you already have. Set unreadable or unclear clips aside.</p>
+  <p>We used the conversion code from VideoFix 1.0.15 (build 34) on an iPhone 17 simulator. The downloadable inputs contain generated test patterns and tones. The SDR copies are actual exports.</p>
+  <ul>
+    <li><a href="/assets/guides/videofix-mixed-batch/test-window.mp4" download>test-window.mp4</a> (HLG). Converted first and checked the <a href="/assets/guides/videofix-mixed-batch/test-window-sdr.mp4" download>2-second SDR copy</a> before starting the batch.</li>
+    <li><a href="/assets/guides/videofix-mixed-batch/batch-walk.mp4" download>batch-walk.mp4</a> (HLG). The batch saved one <a href="/assets/guides/videofix-mixed-batch/batch-walk-sdr.mp4" download>3-second SDR copy</a>.</li>
+    <li><a href="/assets/guides/videofix-mixed-batch/batch-sky.mp4" download>batch-sky.mp4</a> (HLG). We made the staged file unavailable to cause an export failure. We restored the file and retried that item. It produced one <a href="/assets/guides/videofix-mixed-batch/batch-sky-sdr.mp4" download>4-second SDR copy</a>. The saved copy of batch-walk kept the same file and record.</li>
+    <li><a href="/assets/guides/videofix-mixed-batch/already-sdr.mp4" download>already-sdr.mp4</a> (BT.709). Left out of the batch.</li>
+    <li><code>unreadable.mov</code>. Failed the open check. Left out of the batch. If your original fails this check, get a working copy and import it separately.</li>
+  </ul>
+  <p>Final check: three distinct SDR copies. All three kept the input video duration and a non-silent AAC track. File inspection found H.264 and BT.709 on all three. Play your own copies on the screen you will use.</p>
+  <p>In the app, use <strong>Review settings &amp; retry failed videos</strong> after you fix a readable clip’s export problem. Check the settings and convert the failed clips. <strong>Continue remaining videos</strong> resumes clips still waiting in a paused batch.</p>
+</div>

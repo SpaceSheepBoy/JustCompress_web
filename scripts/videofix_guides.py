@@ -51,7 +51,9 @@ def example(topic, sections):
         <p>If only the HDR version looks pale, keep the SDR copy for that player.
         <a href="/guides/batch-convert-hdr-videos-iphone/#archive">Make viewing copies of the rest</a>.</p>
         </section>'''
+    batch_test = (ROOT / 'scripts/guide-layouts/videofix-mixed-batch.html').read_text()
     return f'''<section id="{anchor}">{heading(1)}
+        {batch_test}
         <p><a href="/guides/pick-hdr-clips-before-sdr-batch/">Check which clips are HDR</a>.
         MOV files can contain HDR or SDR. Set unclear cases aside. Group only the clips that need the same resolution and frame rate.</p>
         {heading(2)}{image}
