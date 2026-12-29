@@ -8,7 +8,7 @@
 <title>Trim MP3, M4A and WAV Audio Online | Just Compress</title>
 <meta content="Trim audio in your browser. Cut MP3, M4A, WAV, AAC, and voice memos by start and end time. No upload, no sign-up. Free iOS app for more audio tools." name="description"/>
 <link href="https://justcompress.online/trim-audio/" rel="canonical"/>
-<meta property="og:title" content="Trim MP3, M4A and WAV Audio Online | Just Compress"/>
+<meta content="Trim MP3, M4A and WAV Audio Online | Just Compress" property="og:title"/>
 <meta content="Cut audio by start and end time in your browser. Files stay on your device." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://justcompress.online/trim-audio/" property="og:url"/>
@@ -57,10 +57,10 @@
 </script>
 <link href="/assets/seo-visual.css?v=20261002" rel="stylesheet"/><meta content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg" property="og:image"/><link href="/assets/compact.css" rel="stylesheet"/><link href="/assets/tutorial-guides.css?v=20261024-portfolio" rel="stylesheet"/><script defer="" src="/assets/posthog-init.js?v=20261022-3"></script>
 <link href="/assets/sitewide.css?v=20261024" rel="stylesheet"/>
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="Trim MP3, M4A and WAV Audio Online | Just Compress"/>
-<meta name="twitter:description" content="Cut audio by start and end time in your browser. Files stay on your device."/>
-<meta name="twitter:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg"/>
+<meta content="summary" name="twitter:card"/>
+<meta content="Trim MP3, M4A and WAV Audio Online | Just Compress" name="twitter:title"/>
+<meta content="Cut audio by start and end time in your browser. Files stay on your device." name="twitter:description"/>
+<meta content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ef/5d/5c/ef5d5cf8-a5a1-7578-79e4-f23bb5ac0d90/01-compress-mp3-save-space.png/320x480bb.jpg" name="twitter:image"/>
 <link href="/assets/task-links.css" rel="stylesheet"/></head>
 <body class="t-audio seo-visual tool-first compact-page site-public">
 <div class="topline"></div>
@@ -70,11 +70,21 @@
 <div aria-label="Three simple steps" class="compact-steps"><span>📂 Choose a file</span><span>⚙️ Pick settings</span><span>⬇️ Save the result</span></div><section aria-label="Trim audio tool" class="panel task-panel rise d4" id="tool">
 <div>
 <div class="phead"><h2>Trim audio now</h2><span class="mono">PRIVATE TOOL</span></div>
-<p class="hint">Drag handles. Preview. Trim.</p>
+<details class="compact-details" id="trim-example">
+<summary>Try a 60-second spoken sample</summary>
+<p><a download="" href="/assets/audio/trim/sixty-second-time-check.wav">Download the sample WAV</a> (2.65 MB). Choose it below.</p>
+<ol>
+<li>Set <strong>Start seconds</strong> to 12 and <strong>End seconds</strong> to 35.</li>
+<li>Choose <strong>Play selection</strong> to hear the kept part. <strong>Reset</strong> restores 0 to 60 seconds. Set 12 and 35 again before exporting.</li>
+<li>Choose <strong>Trim audio</strong>. Open the M4A download. In the 23-second copy, the first cue is “Twelve seconds. Start here.” The last cue is “End here.”</li>
+</ol>
+<p>If the times are reversed, enter the smaller number in <strong>Start seconds</strong>. The tool waits for a valid range before it previews or exports.</p>
+<p>For several clips of equal length, use <a href="/split-audio/">Split Audio</a>.</p>
+</details>
 <label class="dropzone" id="drop">
 <input accept="audio/*,.m4a,.mp3,.wav,.aac,.caf,.aiff" id="file" type="file"/>
 <svg class="dz-ic" fill="none" viewbox="0 0 24 24"><path d="M4 7h16M4 17h16M8 4v6M16 14v6" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><path d="M8 10l8 4M16 10l-8 4" stroke="currentColor" stroke-linecap="round" stroke-width="1.7"></path></svg>
-<div class="dz-title" id="dropLabel">Choose audio ,  or drop it here</div>
+<div class="dz-title" id="dropLabel">Choose audio or drop it here</div>
 <div class="dz-sub">MP3, M4A, WAV, AAC, and voice memos</div>
 </label>
 <div class="trim-editor" hidden="" id="trimEditor">
@@ -100,7 +110,7 @@
 <button class="run" disabled="" id="go">Trim audio</button>
 </div>
 <div class="morehint"><span><b>Need more?</b> Compress · Split · Batch · Convert. <a class="guide-store-badge" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img alt="Download on the App Store" height="80" src="/assets/brand/app-store-badges/en.svg" width="240"/></a></span></div>
-<div class="status" id="status">Pick an audio file to begin.</div>
+<div class="status" id="status" role="status">Pick an audio file to begin.</div>
 <div class="progress" id="bar"><i id="barfill"></i></div>
 <div class="result" id="result"></div>
 </div>
@@ -113,7 +123,7 @@
 <div class="sec-head"><span class="eyebrow">Related tools</span><h2>More audio pages</h2></div>
 <div class="mini-tools"><a class="mini-tool" href="/compress-audio/"><b>Compress Audio</b><span>Shrink audio without uploading.</span></a><a class="mini-tool" href="/split-audio/"><b>Split Audio</b><span>Break audio into parts.</span></a><a class="mini-tool" href="/compress-video/"><b>Compress Video</b><span>Make short clips smaller.</span></a><a class="mini-tool" href="/compress-pdf/"><b>Compress PDF</b><span>Reduce PDF size.</span></a></div>
 <details class="compact-details"><summary>❓ Quick answers</summary><div class="faq"><details class="faq-item" open=""><summary>Can I trim audio without uploading?<span class="pm"></span></summary><div class="faq-body"><p>Yes. Your audio stays on your device. It is not uploaded.</p></div></details><details class="faq-item"><summary>What do start and end seconds mean?<span class="pm"></span></summary><div class="faq-body"><p>Start is where the kept section begins. End is where it stops. For example, start 10 and end 45 keeps the section from 10 seconds to 45 seconds.</p></div></details></div></details>
-<section class="guide-enhancement" data-tutorial-library=""><section class="guide-video"><h2>Watch the real app walkthrough</h2><p>How to Trim Audio on iPhone</p><div class="guide-player"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/X8c04hiaAQc" title="How to Trim Audio on iPhone"></iframe></div><p><a href="https://www.youtube.com/watch?v=X8c04hiaAQc">Watch on YouTube ↗</a></p></section><aside class="guide-cta"><div><strong>Audio Compressor MP3 Converter</strong><p>See the App Store for current access and purchase options.</p></div><a class="guide-store-badge" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?utm_source=justcompress&amp;utm_medium=guide&amp;utm_campaign=tutorial-library"><img alt="Download on the App Store" height="80" src="/assets/brand/app-store-badges/en.svg" width="240"/></a></aside><p><a href="/guides/">More app walkthroughs →</a></p></section></main>
+<section class="guide-enhancement" data-tutorial-library=""><section class="guide-video"><h2>Watch the real app walkthrough</h2><p>How to Trim Audio on iPhone</p><div class="guide-player"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/X8c04hiaAQc" title="How to Trim Audio on iPhone"></iframe></div><p><a href="https://www.youtube.com/watch?v=X8c04hiaAQc">Watch on YouTube ↗</a></p></section><aside class="guide-cta guide-download"><div><strong>Audio Compressor MP3 Converter</strong><p>See the App Store for current access and purchase options.</p></div><a class="guide-store-badge" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4?utm_source=justcompress&amp;utm_medium=guide&amp;utm_campaign=tutorial-library"><img alt="Download on the App Store" height="80" src="/assets/brand/app-store-badges/en.svg" width="240"/></a></aside><p><a href="/guides/">More app walkthroughs →</a></p></section></main>
 <footer class="site-foot"><div class="compact-footer"><a href="/tools/">🧰 Tools</a><a href="/apps/">📱 Apps</a><a href="/tutorials/">💡 Guides</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></div></footer>
 <script type="module">
 import { FFmpeg } from '/vendor/ffmpeg/index.js';
@@ -123,6 +133,28 @@ const $ = id => document.getElementById(id);
 const appCta = `<div class="result-cta"><img class="app-ic sm" src="/assets/apps/5980b2f82847a81e98.jpg" alt="" width="24" height="24"><div class="meta"><b>More on iPhone?</b><span>✅ Trim · ✅ Split · ✅ Batch compress · ✅ Merge · ✅ Convert · ✅ Size control.</span></div><a class="appstore" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Audio Compressor MP3 Converter on the App Store"></a></div>`;
 let picked = null, ffmpeg = null, loaded = false, duration = null, previewUrl = null, stopTimer = null;
 const drop = $('drop'), input = $('file');
+let trimming = false;
+function numberRange(){
+  return [Number($('start').value), $('end').value === '' ? duration : Number($('end').value)];
+}
+function rangeError(start, end){
+  if(!Number.isFinite(end) && duration === null) return 'Enter an end time in seconds.';
+  if(!Number.isFinite(start) || start < 0) return 'Enter a start time of zero or more.';
+  if(!Number.isFinite(end) || end <= start) return 'Enter an end time that is after the start time.';
+  if(Number.isFinite(duration) && end > duration) return 'Enter an end time within the audio length.';
+  return '';
+}
+function syncActions(start, end){
+  const error = rangeError(start, end);
+  $('go').disabled = !picked || trimming || Boolean(error);
+  $('playSelection').disabled = !Number.isFinite(duration) || Boolean(error);
+  if(picked && !trimming) $('status').textContent = error || 'Ready. Preview or trim.';
+  return !error;
+}
+function stopPreview(){
+  clearInterval(stopTimer);
+  $('preview').pause();
+}
 function fmtTime(seconds){
   if(!Number.isFinite(seconds)) return '0:00';
   const total = Math.max(0, Math.round(seconds));
@@ -140,12 +172,16 @@ function clampTrim(start, end){
   return [s, e];
 }
 function syncTrim(source){
+  let [start, end] = numberRange();
+  if(source === 'range' && Number.isFinite(duration)){
+    [start, end] = clampTrim(Number($('startRange').value), Number($('endRange').value));
+    $('start').value = String(start);
+    $('end').value = String(end);
+  }
+  const valid = syncActions(start, end);
+  $('rangeFill').hidden = !valid;
+  if(!valid){ $('rangeLabel').textContent = 'Check start and end times'; return; }
   if(!Number.isFinite(duration) || duration <= 0) return;
-  let start = source === 'number' ? parseFloat($('start').value || '0') : parseFloat($('startRange').value || '0');
-  let end = source === 'number' ? parseFloat($('end').value || String(duration)) : parseFloat($('endRange').value || String(duration));
-  [start, end] = clampTrim(start, end);
-  $('start').value = start.toFixed(1).replace(/\.0$/,'');
-  $('end').value = end.toFixed(1).replace(/\.0$/,'');
   $('startRange').value = String(start);
   $('endRange').value = String(end);
   $('rangeFill').style.left = (start / duration * 100) + '%';
@@ -162,30 +198,36 @@ function readDuration(file){
   });
 }
 async function setFile(f){
-  if(!f){ return; }
+  if(!f || trimming) return;
+  stopPreview();
   picked = f;
+  duration = null;
+  $('start').value = '0';
+  $('end').value = '';
+  $('trimEditor').hidden = true;
   if(previewUrl) URL.revokeObjectURL(previewUrl);
   previewUrl = URL.createObjectURL(f);
   $('preview').src = previewUrl;
   $('dropLabel').textContent = f.name + '  ·  ' + (f.size/1e6).toFixed(2) + ' MB';
-  $('go').disabled = false;
+  $('go').disabled = true;
   $('status').textContent = 'Reading audio length...';
   $('result').classList.remove('show');
   try{
-    duration = await readDuration(f);
+    const seconds = await readDuration(f);
+    if(picked !== f) return;
+    if(!Number.isFinite(seconds) || seconds <= 0) throw new Error('Audio length unavailable.');
+    duration = seconds;
     $('trimEditor').hidden = false;
     $('fileMeta').textContent = `${f.name} · ${fmtTime(duration)}`;
     $('startRange').max = String(duration);
     $('endRange').max = String(duration);
     $('endRange').value = String(duration);
     $('end').placeholder = Math.floor(duration).toString();
-    $('end').value = (Math.round(duration * 10) / 10).toString();
+    $('end').value = String(duration);
     syncTrim('number');
-    $('status').textContent = 'Ready. Preview or trim.';
   }catch(e){
-    duration = null;
-    $('trimEditor').hidden = true;
-    $('status').textContent = 'Ready. Set start and end.';
+    if(picked !== f) return;
+    syncTrim('number');
   }
 }
 input.addEventListener('change', e => setFile(e.target.files[0]));
@@ -201,14 +243,16 @@ drop.addEventListener('drop', e => setFile(e.dataTransfer.files[0]));
 $('resetTrim').addEventListener('click', () => {
   if(!Number.isFinite(duration)) return;
   $('start').value = '0';
-  $('end').value = (Math.round(duration * 10) / 10).toString();
+  $('end').value = String(duration);
+  stopPreview();
   syncTrim('number');
   $('preview').currentTime = 0;
 });
 $('playSelection').addEventListener('click', async () => {
   if(!picked || !Number.isFinite(duration)) return;
-  const [start, end] = clampTrim(parseFloat($('start').value || '0'), parseFloat($('end').value || String(duration)));
-  clearInterval(stopTimer);
+  const [start, end] = numberRange();
+  if(!syncActions(start, end)) return;
+  stopPreview();
   const audio = $('preview');
   audio.currentTime = start;
   await audio.play();
@@ -233,23 +277,25 @@ async function ensureLoaded(){
   loaded = true;
 }
 $('go').addEventListener('click', async () => {
-  if(!picked) return;
-  const start = Math.max(0, parseFloat($('start').value || '0'));
-  const endRaw = parseFloat($('end').value || '');
-  const end = Number.isFinite(endRaw) ? endRaw : duration;
-  if(!Number.isFinite(end) || end <= start){ $('status').textContent = 'Enter an end time that is after the start time.'; return; }
+  if(!picked || trimming) return;
+  const [start, end] = numberRange();
+  if(!syncActions(start, end)) return;
+  const source = picked;
+  trimming = true;
   $('go').disabled = true;
-  $('status').textContent = 'Trimming...';
+  input.disabled = true;
+  $('status').textContent = loaded ? 'Trimming...' : 'Loading the audio engine...';
   try{
     await ensureLoaded();
-    const ext = (picked.name.match(/\.([a-z0-9]+)$/i)?.[1] || 'audio').toLowerCase();
+    $('status').textContent = 'Trimming...';
+    const ext = (source.name.match(/\.([a-z0-9]+)$/i)?.[1] || 'audio').toLowerCase();
     const inName = 'input.' + ext, outName = 'trimmed.m4a';
-    await ffmpeg.writeFile(inName, await fetchFile(picked));
+    await ffmpeg.writeFile(inName, await fetchFile(source));
     await ffmpeg.exec(['-ss', String(start), '-to', String(end), '-i', inName, '-vn', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', outName]);
     const data = await ffmpeg.readFile(outName);
     const url = URL.createObjectURL(new Blob([data.buffer || data], { type: 'audio/mp4' }));
     const a = document.createElement('a');
-    a.href = url; a.download = picked.name.replace(/\.[^.]+$/,'') + '-trimmed.m4a'; a.click();
+    a.href = url; a.download = source.name.replace(/\.[^.]+$/,'') + '-trimmed.m4a'; a.click();
     URL.revokeObjectURL(url);
     try{ await ffmpeg.deleteFile(inName); await ffmpeg.deleteFile(outName); }catch(e){}
     $('result').className = 'result show';
@@ -259,7 +305,9 @@ $('go').addEventListener('click', async () => {
     $('status').textContent = 'Something went wrong: ' + (err && err.message || err);
   }finally{
     $('bar').classList.remove('show'); $('barfill').style.width = '0';
-    $('go').disabled = false;
+    trimming = false;
+    input.disabled = false;
+    $('go').disabled = !picked || Boolean(rangeError(...numberRange()));
   }
 });
 </script>

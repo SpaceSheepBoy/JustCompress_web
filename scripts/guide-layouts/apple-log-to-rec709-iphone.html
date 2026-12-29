@@ -1,0 +1,77 @@
+<header class="guide-heading">
+  <p class="guide-eyebrow">IPHONE GUIDE · UPDATED {{DATE}}</p>
+  <h1>How to convert Apple Log video to Rec.709 on iPhone</h1>
+  <p class="guide-lede">Make one Rec.709 SDR copy from the Apple Log original. If the file is already Rec.709, leave the editor’s Apple Log conversion off.</p>
+  <p><a href="#file-types">Identify your file</a> · <a href="#one-or-two-passes">Compare two exports</a> · <a href="#steps">Follow the iPhone steps</a></p>
+</header>
+<article class="guide-article">
+  <section class="guide-video" id="walkthrough">
+    <h2>Watch the real app walkthrough</h2>
+    <p>How to Fix Apple ProRes Log Colors on iPhone</p>
+    <div class="guide-player"><iframe src="https://www.youtube-nocookie.com/embed/5P5RlwsKG18" title="How to Fix Apple ProRes Log Colors on iPhone" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <p><a href="https://www.youtube.com/watch?v=5P5RlwsKG18">Watch on YouTube ↗</a> · <a href="#one-or-two-passes">See what a second conversion changes</a></p>
+  </section>
+  <section id="file-types">
+    <h2>Identify the file before choosing a conversion</h2>
+    <dl>
+      <dt><strong>Apple Log camera original</strong></dt>
+      <dd>The test scene was recorded as Apple Log in a ProRes MOV. If you need a standard sharing copy, select the Apple Log-to-Rec.709 conversion once. Keep the camera original for editing.</dd>
+      <dt><strong>Ordinary HDR video</strong></dt>
+      <dd>The <a href="/assets/product-pages/videofix/hdr-export/iphone-hlg-original-video.mp4">HLG sample clip</a> is a separate iPhone recording. Use the HDR-to-SDR path if you need an SDR copy. Leave the Apple Log override off.</dd>
+      <dt><strong>Already converted Rec.709 SDR</strong></dt>
+      <dd>The first export below is H.264 in an MP4 with BT.709 tags. Import it as Rec.709 and leave the Apple Log camera LUT off. Use the <a href="/hdr-video-checker/">HDR video checker</a> to inspect HDR and SDR tags. For Log, check the camera setting or the editor’s source information.</dd>
+    </dl>
+  </section>
+  <section id="one-or-two-passes">
+    <h2>Compare one pass with two on the same frame</h2>
+    <p>We used the same frame at 1.20 seconds from a real Apple Log clip. The iPhone 17 simulator ran VideoFix 1.0.15 (34) using an HEVC Apple Log copy of the original ProRes recording.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+      <figure style="margin:0">
+        <img src="/assets/guides/apple-log-conversion/autumn-once.webp" width="432" height="540" alt="The autumn lake after one conversion to Rec.709" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px">
+        <figcaption><strong>One pass.</strong> Convert the Apple Log input to Rec.709. <a href="/assets/guides/apple-log-conversion/autumn-once.mp4" download>Download the SDR copy</a>.</figcaption>
+      </figure>
+      <figure style="margin:0">
+        <img src="/assets/guides/apple-log-conversion/autumn-twice.webp" width="432" height="540" alt="The same autumn lake frame after forcing a second Apple Log conversion" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px">
+        <figcaption><strong>Two passes.</strong> Open that SDR copy and force <strong>Interpret source as → Apple Log</strong>. <a href="/assets/guides/apple-log-conversion/autumn-twice.mp4" download>Download the second export</a>.</figcaption>
+      </figure>
+    </div>
+    <p>Both MP4 exports carry BT.709 tags. The second pass treats the already converted pixels as Apple Log. In this crop, the sunlit rock warms, the leaves turn more orange-red and the dark water loses detail. The file tags stay the same even though the picture changed.</p>
+    <h3>Check skin tones and highlights together</h3>
+    <p>The chart below is a synthetic test with two warm skin-tone patches, a neutral midtone and a highlight. We ran it through the same export settings. It shows what to inspect on a real face near a bright area.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+      <figure style="margin:0">
+        <img src="/assets/guides/apple-log-conversion/chart-once.webp" width="648" height="360" alt="Warm skin-tone test patches and a highlight after one conversion" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px">
+        <figcaption><strong>Chart after one pass.</strong> The patches run left to right from two warm tones to a neutral midtone and a highlight.</figcaption>
+      </figure>
+      <figure style="margin:0">
+        <img src="/assets/guides/apple-log-conversion/chart-twice.webp" width="648" height="360" alt="The same skin-tone patches and highlight after a second conversion" loading="lazy" style="display:block;width:100%;height:auto;border-radius:12px">
+        <figcaption><strong>Chart after two passes.</strong> The warm patches shift toward red. The bright neutral patch shifts toward green.</figcaption>
+      </figure>
+    </div>
+    <p>If the image changes unexpectedly, check the clip’s input color setting and any camera LUT in the editor. In Final Cut Pro, <a href="https://support.apple.com/en-om/guide/final-cut-pro/ver24f966423/mac">check the Camera LUT setting</a>. Turn off the extra transform on a Rec.709 copy and compare the same frame again.</p>
+  </section>
+  <section id="steps">
+    <h2>Make one Rec.709 sharing copy in VideoFix</h2>
+    <ol>
+      <li>Open <strong>Repair video color</strong> and choose the Apple Log clip in Photos or Files. For Files, select the clip and tap <strong>Open</strong>.</li>
+      <li>Keep the detected Apple Log input and the <strong>Rec.709</strong> look. Tap <strong>Preview effect</strong> to check a frame with bright and dark areas.</li>
+      <li>Tap <strong>Done</strong>, then <strong>Convert</strong>. Save the MP4. Keep your original ProRes Log recording for grading.</li>
+      <li>Open the copy in the player or editor you’ll use for delivery. Compare faces and highlights at the same time and on the same screen.</li>
+    </ol>
+    {{CTA}}
+  </section>
+  <section class="guide-faq">
+    <h2>Common questions</h2>
+    <details><summary>Is Apple Log the same as HDR?</summary><p>Apple Log is a recording curve for color grading. HLG and PQ are HDR delivery curves. Choose the conversion that matches your source.</p></details>
+    <details><summary>Does this export keep the ProRes codec?</summary><p>This workflow creates an H.264 MP4 sharing copy. Keep the original for ProRes editing.</p></details>
+  </section>
+  <section>
+    <h2>Related guides and tools</h2>
+    <ul>
+      <li><a href="/guides/hdr-to-sdr-iphone/">Convert HDR to SDR on iPhone</a></li>
+      <li><a href="/guides/hevc-to-mp4-iphone/">Convert HEVC to H.264 MP4 on iPhone</a></li>
+      <li><a href="/hdr-video-checker/">Check whether a video is HDR or SDR</a></li>
+    </ul>
+    <p><a href="/guides/">Browse all guides →</a></p>
+  </section>
+</article>
