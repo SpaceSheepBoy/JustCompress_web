@@ -71,9 +71,9 @@
     "video": "hPSxqqYMlK4",
     "steps": [
       "Check the destination requirements and confirm that it needs H.264 video in an MP4 file.",
-      "Open VideoFix, select the clip, and choose Convert HDR to SDR. This option also converts SDR HEVC input to H.264 MP4.",
-      "Set an output resolution and optional maximum file size appropriate for the destination.",
-      "Convert, save the MP4, and test that exported file in the destination."
+      "In VideoFix for iPhone, select the clip and choose Repair video color. This also converts SDR HEVC sources.",
+      "Check that the output says Universal MP4. Choose a resolution and, if needed, a size limit for the destination.",
+      "Convert. Use Share or Save to Photos to keep the new copy. Play it and try it in the receiving app before converting more."
     ],
     "sections": [
       [
@@ -107,7 +107,10 @@
       "/guides/hdr-to-sdr-iphone/",
       "/guides/compress-video-iphone/",
       "/hdr-video-checker/"
-    ]
+    ],
+    "modified": "2026-12-30",
+    "layout": "hevc-to-mp4-iphone.html",
+    "store_link": "https://apps.apple.com/us/app/videofix-hdr-video-converter/id6812821310?uo=4&utm_source=justcompress&utm_medium=guide&utm_campaign=tutorial-library"
   },
   {
     "slug": "batch-convert-hdr-videos-iphone",

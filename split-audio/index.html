@@ -41,7 +41,7 @@
   "step": [
     { "@type": "HowToStep", "position": 1, "name": "Choose an audio file", "text": "Pick an MP3, M4A, WAV, AAC, or voice memo. It stays on your device." },
     { "@type": "HowToStep", "position": 2, "name": "Choose the number of parts", "text": "Select 2, 3, 4, 5, or 10 parts." },
-    { "@type": "HowToStep", "position": 3, "name": "Download the parts", "text": "Click Split audio. The parts are created in your browser and downloaded as M4A files." }
+    { "@type": "HowToStep", "position": 3, "name": "Download the parts", "text": "Click Split audio. The tool creates M4A files in your browser and shows a download link for each part." }
   ]
 }
 </script>
@@ -50,7 +50,7 @@
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "Can I split audio into a specific number of parts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose 2, 3, 4, 5, or 10 parts. Just Compress cuts the recording into equal pieces." } },
+    { "@type": "Question", "name": "Can I split audio into a specific number of parts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Choose 2, 3, 4, 5, or 10 parts. Just Compress splits by time. AAC frames can shift a cut slightly, and a timed cut can land inside a word." } },
     { "@type": "Question", "name": "Is splitting audio the same as compressing audio?", "acceptedAnswer": { "@type": "Answer", "text": "No. Compression makes one file smaller. Splitting breaks one long file into several parts." } },
     { "@type": "Question", "name": "Are audio files uploaded?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your audio stays on your device." } }
   ]
@@ -80,7 +80,7 @@
 <label class="dropzone" id="drop">
 <input accept="audio/*,.m4a,.mp3,.wav,.aac,.caf,.aiff" id="file" type="file"/>
 <svg class="dz-ic" fill="none" viewbox="0 0 24 24"><path d="M3 12h2M7 8v8M11 4v16M15 7v10M19 10v4M21 12h0" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg>
-<div class="dz-title" id="dropLabel">Choose audio ,  or drop it here</div>
+<div class="dz-title" id="dropLabel">Choose audio or drop it here</div>
 <div class="dz-sub">MP3, M4A, WAV, AAC, and voice memos</div>
 </label>
 <div class="controls">
@@ -95,10 +95,24 @@
 </label>
 <button class="run" disabled="" id="go">Split audio</button>
 </div>
-<div class="morehint"><span><b>Need more?</b> Batch · Trim · Merge · Convert. <a href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener">Get the app -&gt;</a></span></div>
-<div class="status" id="status">Pick an audio file to begin.</div>
+<div class="morehint"><span><b>Need more?</b> Batch · Trim · Merge · Convert. <a href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="/assets/brand/app-store-badges/en.svg" alt="Download Audio Compressor MP3 Converter on the App Store" width="120" height="40" style="vertical-align:middle"/></a></span></div>
+<div aria-live="polite" class="status" id="status">Pick an audio file to begin.</div>
 <div class="progress" id="bar"><i id="barfill"></i></div>
 <div class="result" id="result"></div>
+<details id="split-example" style="margin-top:1rem">
+<summary>Try a 61-second recording</summary>
+<p><a href="/assets/samples/sixty-one-second-time-check.wav" download>Download the 61-second time check (WAV)</a>. Choose that file above, select <strong>3 parts</strong> and click <strong>Split audio</strong>. If your browser blocks automatic downloads, use the three links below the button.</p>
+<p>The sample uses synthetic speech. Play the M4A files in numbered order and listen for the end and start cues at each break. On other recordings a timed cut can land inside a word.</p>
+<h3>Measured cuts and downloads</h3>
+<p>Chrome 159 produced three AAC M4A files. The links appear in this order. The source cut times are approximate. AAC encoding adds a small amount of padding, so the file durations are slightly different.</p>
+<ol style="overflow-wrap:anywhere">
+<li>0.000–20.294 s in the source. 20.341 s file. <code>sixty-one-second-time-check-part-000.m4a</code>. Ends with “End of part one.”</li>
+<li>20.294–40.635 s in the source. 20.341 s file. <code>sixty-one-second-time-check-part-001.m4a</code>. Starts with “Twenty-one. Start of part two.”</li>
+<li>40.635–61.000 s in the source. 20.365 s file. <code>sixty-one-second-time-check-part-002.m4a</code>. Starts with “Forty-one. Start of part three.”</li>
+</ol>
+<p>All nine spoken cues played in order. Each cue occurred once, including the ones next to the cuts.</p>
+<p>Only need one section? <a href="/trim-audio/">Trim by start and end time</a>.</p>
+</details>
 </div>
 </section><aside class="visual-app"><img alt="" height="48" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/eb/0f/f2eb0f80-d939-c326-96aa-325fda9b5b19/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" width="48"/><div><b>Prefer an iPhone app?</b><p>Audio Compressor MP3 Converter</p></div><a href="/apps/#audio-compressor">See the app ↗</a></aside>
 <div class="sec-head"><span class="eyebrow">Related tools</span><h2>More audio pages</h2></div>
@@ -109,7 +123,7 @@
 <a class="mini-tool" href="/compress-video/"><b>Compress Video</b><span>Make short clips smaller.</span></a>
 </div>
 <details class="compact-details"><summary>❓ Quick answers</summary><div class="faq">
-<details class="faq-item" open=""><summary>Can I split audio into a specific number of parts?<span class="pm"></span></summary><div class="faq-body"><p>Yes. Choose 2, 3, 4, 5, or 10 parts. Just Compress cuts the recording into equal pieces.</p></div></details>
+<details class="faq-item" open=""><summary>Can I split audio into a specific number of parts?<span class="pm"></span></summary><div class="faq-body"><p>Yes. Choose 2, 3, 4, 5, or 10 parts. Just Compress splits by time. AAC frames can shift a cut slightly, and a timed cut can land inside a word.</p></div></details>
 <details class="faq-item"><summary>Is this the same as compressing audio?<span class="pm"></span></summary><div class="faq-body"><p>No. Compression makes one file smaller. Splitting breaks one long file into several parts.</p></div></details>
 <details class="faq-item"><summary>Can I quickly compress audio here?<span class="pm"></span></summary><div class="faq-body"><p>Yes. Use <a href="/compress-audio/">Compress Audio</a> to shrink one audio file without uploading it.</p></div></details>
 </div></details>
@@ -120,16 +134,23 @@ import { FFmpeg } from '/vendor/ffmpeg/index.js';
 import { fetchFile, toBlobURL } from '/vendor/util/index.js';
 const CORE = 'https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/esm';
 const $ = id => document.getElementById(id);
-const appCta = `<div class="result-cta"><img class="app-ic sm" src="/assets/apps/5980b2f82847a81e98.jpg" alt="" width="24" height="24"><div class="meta"><b>More on iPhone?</b><span>✅ Split · ✅ Batch compress · ✅ Trim · ✅ Merge · ✅ Convert · ✅ Size control.</span></div><a class="appstore" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download Audio Compressor MP3 Converter on the App Store"></a></div>`;
-let picked = null, ffmpeg = null, loaded = false;
+const appCta = `<div class="result-cta"><img class="app-ic sm" src="/assets/apps/5980b2f82847a81e98.jpg" alt="" width="24" height="24"><div class="meta"><b>More on iPhone?</b><span>✅ Split · ✅ Batch compress · ✅ Trim · ✅ Merge · ✅ Convert · ✅ Size control.</span></div><a class="appstore" href="https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659" rel="noopener"><img src="/assets/brand/app-store-badges/en.svg" alt="Download Audio Compressor MP3 Converter on the App Store"></a></div>`;
+let picked = null, ffmpeg = null, loaded = false, splitting = false;
+const downloadUrls = [];
+function clearDownloads() {
+  for (const url of downloadUrls) URL.revokeObjectURL(url);
+  downloadUrls.length = 0;
+  $('result').replaceChildren();
+  $('result').classList.remove('show');
+}
 const drop = $('drop'), input = $('file');
 function setFile(f){
-  if(!f){ return; }
+  if (!f || splitting) return;
   picked = f;
   $('dropLabel').textContent = f.name + '  ·  ' + (f.size/1e6).toFixed(2) + ' MB';
   $('go').disabled = false;
   $('status').textContent = 'Ready. Click “Split audio”.';
-  $('result').classList.remove('show');
+  clearDownloads();
 }
 input.addEventListener('change', e => setFile(e.target.files[0]));
 ['dragover','dragenter'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('drag'); }));
@@ -142,55 +163,99 @@ async function ensureLoaded(){
     const p = Math.max(0, Math.min(100, Math.round(progress * 100)));
     $('bar').classList.add('show'); $('barfill').style.width = p + '%';
   });
-  await ffmpeg.load({
-    coreURL: await toBlobURL(`${CORE}/ffmpeg-core.js`, 'text/javascript'),
-    wasmURL: await toBlobURL(`${CORE}/ffmpeg-core.wasm`, 'application/wasm'),
-  });
-  loaded = true;
+  const coreURL = await toBlobURL(`${CORE}/ffmpeg-core.js`, 'text/javascript');
+  let wasmURL;
+  try {
+    wasmURL = await toBlobURL(`${CORE}/ffmpeg-core.wasm`, 'application/wasm');
+    await ffmpeg.load({ coreURL, wasmURL });
+    loaded = true;
+  } catch (error) {
+    ffmpeg.terminate();
+    throw error;
+  } finally {
+    URL.revokeObjectURL(coreURL);
+    if (wasmURL) URL.revokeObjectURL(wasmURL);
+  }
 }
 $('go').addEventListener('click', async () => {
-  if(!picked) return;
-  $('go').disabled = true;
-  $('status').textContent = 'Splitting...';
-  try{
-    await ensureLoaded();
-    const ext = (picked.name.match(/\.([a-z0-9]+)$/i)?.[1] || 'audio').toLowerCase();
-    const inName = 'input.' + ext;
-    await ffmpeg.writeFile(inName, await fetchFile(picked));
+  if (!picked || splitting) return;
+  const file = picked;
+  const partSelect = $('partsCount');
+  const requestedParts = Number(partSelect.value);
+  const extension = file.name.match(/\.([a-z0-9]+)$/i)?.[1]?.toLowerCase() || 'audio';
+  const inName = 'input.' + extension;
+  splitting = true;
+  input.disabled = partSelect.disabled = $('go').disabled = true;
+  clearDownloads();
+  $('status').textContent = 'Reading the audio length…';
+  let inputWritten = false;
+  try {
+    const player = new Audio();
+    player.preload = 'metadata';
+    const inputUrl = URL.createObjectURL(file);
     const duration = await new Promise((resolve, reject) => {
-      const audio = document.createElement('audio');
-      audio.preload = 'metadata';
-      audio.onloadedmetadata = () => {
-        URL.revokeObjectURL(audio.src);
-        resolve(audio.duration);
-      };
-      audio.onerror = () => reject(new Error('Could not read the audio length.'));
-      audio.src = URL.createObjectURL(picked);
-    });
-    const requestedParts = parseInt($('partsCount').value, 10);
-    if(!Number.isFinite(duration) || duration <= 0){ throw new Error('Could not read the audio length.'); }
-    const segmentTime = Math.max(1, duration / requestedParts);
-    $('status').textContent = `Splitting into ${requestedParts} parts...`;
-    await ffmpeg.exec(['-i', inName, '-vn', '-c:a', 'aac', '-b:a', '128k', '-f', 'segment', '-segment_time', String(segmentTime), '-reset_timestamps', '1', 'part-%03d.m4a']);
+      player.onloadedmetadata = () => resolve(player.duration);
+      player.onerror = () => reject(new Error('Could not read the audio length.'));
+      player.src = inputUrl;
+    }).finally(() => URL.revokeObjectURL(inputUrl));
+    if (!Number.isFinite(duration) || duration <= 0) throw new Error('Could not read the audio length.');
+
+    // Finite cut points prevent AAC padding from creating an extra tail segment.
+    const cuts = Array.from({length: requestedParts - 1}, (_, index) =>
+      (duration * (index + 1) / requestedParts).toFixed(9));
+    $('status').textContent = `Splitting into ${requestedParts} parts…`;
+    await ensureLoaded();
+    await ffmpeg.writeFile(inName, await fetchFile(file));
+    inputWritten = true;
+    const exitCode = await ffmpeg.exec([
+      '-i', inName, '-vn', '-c:a', 'aac', '-b:a', '128k', '-f', 'segment',
+      '-segment_times', cuts.join(','), '-reset_timestamps', '1', 'part-%03d.m4a',
+    ]);
+    if (exitCode !== 0) throw new Error('Could not encode this audio. Try another file.');
     const entries = await ffmpeg.listDir('/');
-    const parts = entries.filter(e => /^part-\d+\.m4a$/.test(e.name)).map(e => e.name).sort();
-    for(const name of parts){
+    const parts = entries.filter(entry => /^part-\d+\.m4a$/.test(entry.name)).map(entry => entry.name).sort();
+    if (parts.length !== requestedParts) throw new Error('This audio is too short for that many parts. Try fewer parts or a longer file.');
+
+    const list = document.createElement('ol');
+    const baseName = file.name.replace(/\.[^.]+$/, '');
+    for (const [index, name] of parts.entries()) {
       const data = await ffmpeg.readFile(name);
-      const url = URL.createObjectURL(new Blob([data.buffer || data], { type: 'audio/mp4' }));
-      const a = document.createElement('a');
-      a.href = url; a.download = picked.name.replace(/\.[^.]+$/,'') + '-' + name; a.click();
-      URL.revokeObjectURL(url);
-      try{ await ffmpeg.deleteFile(name); }catch(e){}
+      const url = URL.createObjectURL(new Blob([data], {type: 'audio/mp4'}));
+      downloadUrls.push(url);
+      const link = document.createElement('a');
+      link.href = url;
+      link.download = baseName + '-' + name;
+      link.textContent = `Download part ${index + 1}`;
+      const item = document.createElement('li');
+      item.append(link);
+      list.append(item);
     }
-    try{ await ffmpeg.deleteFile(inName); }catch(e){}
-    $('result').className = 'result show';
-    $('result').innerHTML = `Done - <b>${parts.length}</b> part${parts.length>1?'s':''} created.${appCta}`;
+    const result = $('result');
+    result.innerHTML = `<p><b>${parts.length} parts created.</b> Use the links if your browser blocks automatic downloads.</p>`;
+    result.append(list);
+    result.insertAdjacentHTML('beforeend', appCta);
+    result.classList.add('show');
+    for (const link of list.querySelectorAll('a')) link.click();
     $('status').textContent = 'Ready again. No upload.';
-  }catch(err){
-    $('status').textContent = 'Something went wrong: ' + (err && err.message || err);
-  }finally{
-    $('bar').classList.remove('show'); $('barfill').style.width = '0';
-    $('go').disabled = false;
+  } catch (error) {
+    clearDownloads();
+    $('status').textContent = error.message || 'Could not split this audio.';
+  } finally {
+    try {
+      if (inputWritten) {
+        const entries = await ffmpeg.listDir('/');
+        for (const {name} of entries) {
+          if (name === inName || /^part-\d+\.m4a$/.test(name)) await ffmpeg.deleteFile(name);
+        }
+      }
+    } catch {
+      ffmpeg.terminate();
+      loaded = false;
+    }
+    splitting = false;
+    $('bar').classList.remove('show');
+    $('barfill').style.width = '0';
+    input.disabled = partSelect.disabled = $('go').disabled = false;
   }
 });
 </script>
