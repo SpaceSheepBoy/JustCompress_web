@@ -14339,41 +14339,41 @@
     "tag": "PRACTICAL GUIDE",
     "title": "Trim an iPhone Voice Memo and Keep the Original",
     "description": "Save a separate copy before trimming a Voice Memo. Use iPhone audio trimming to remove unwanted ends while keeping the complete source recording.",
-    "reviewed": "2026-12-01",
+    "reviewed": "2026-12-31",
     "published": "2026-12-01",
     "appId": "6769563659",
-    "direct": "Keep the complete Voice Memo in Voice Memos. Share a copy to Files, then trim that copy and export it with a new name.",
+    "direct": "Keep the full Voice Memo. Save a copy to Files, trim from 01:10 to 02:05, then give the 55-second excerpt its own name.",
     "cards": [
       {
         "id": "decision",
-        "heading": "Leave a little room",
-        "body": "Start the cut just before the first word or sound you want. End it just after the last sound has faded."
+        "heading": "Keep the source and excerpt in separate files",
+        "body": "Use a folder and two names you can recognize. Leave the full recording in Voice Memos and keep the exported excerpt in Files."
       }
     ],
     "steps": [
       {
         "id": "step-1",
-        "text": "In Voice Memos, open the recording’s sharing options and save a copy to Files. Play the copy before editing."
+        "text": "In Voice Memos, tap More beside the recording. Tap Share, then Save to Files. Choose a folder you can find again, such as On My iPhone → Interviews. For this exercise, use Garden-Interview-Full.m4a from the sample links below. The source recording stays in Voice Memos."
       },
       {
         "id": "step-2",
-        "text": "Import the copy into the trim tool in Audio Compressor MP3 Converter, an iPhone app from Space Sheep Studio. Move the start and end handles around the section you want."
+        "text": "In Audio Compressor MP3 Converter, open Trim and select the Files copy. Set Start to 01:10 and End to 02:05. Tap Play Start and Play End to preview both cuts. Select Keep selection, tap Trim, then choose Save audio."
       },
       {
         "id": "step-3",
-        "text": "Listen to both cut points. Save with a suffix such as short or excerpt. Play the saved clip and confirm the full recording still opens separately."
+        "text": "Save the export to your Interviews folder. In Files, touch and hold the export and tap Rename. Name it Garden-Interview-01m10s-02m05s.m4a. Open both recordings again before sharing the excerpt."
       }
     ],
     "sections": [
       {
         "id": "detail-1",
-        "heading": "Check the cut with headphones",
-        "body": "Listen for the start of the first word and the end of the last word. Leave a short pause if the cut sounds abrupt. Trim only the parts you can afford to lose from the excerpt."
+        "heading": "Check the first and last words",
+        "body": "The sample excerpt starts with “First harvest” and ends with “next spring.” The full practice interview runs 2:30. It starts with “Opening slate” and ends with “End of interview.” Open both samples below to hear the difference."
       },
       {
         "id": "detail-2",
-        "heading": "Keep the source for later edits",
-        "body": "If the shorter file misses something important, go back to the full recording and create a new excerpt. If the full recording has already been overwritten, check for another copy before making more changes."
+        "heading": "Where we tested the cut",
+        "body": "We exported 00:01:10 to 00:02:05 with the Audio Compressor 1.2.7 (build 38) trim engine on an iPhone 17 simulator running iOS 26.5. We reopened both files and checked that the 2:30 source stayed byte-for-byte identical. The excerpt runs 55 seconds. The garden interview uses synthetic voices. Apple documents the Voice Memos and Files steps."
       }
     ],
     "faqs": [
@@ -14390,8 +14390,28 @@
     ],
     "sources": [
       {
+        "id": "sample-full",
+        "label": "Listen to or download the full practice interview (M4A, 2:30)",
+        "url": "/assets/guides/voice-memo-trim/Garden-Interview-Full.m4a"
+      },
+      {
+        "id": "sample-excerpt",
+        "label": "Listen to or download the renamed excerpt (M4A, 0:55)",
+        "url": "/assets/guides/voice-memo-trim/Garden-Interview-01m10s-02m05s.m4a"
+      },
+      {
+        "id": "apple-share",
+        "label": "Apple: share a recording and save it to Files",
+        "url": "https://support.apple.com/guide/iphone/iph831c37815/ios"
+      },
+      {
+        "id": "apple-files",
+        "label": "Apple: rename files and folders on iPhone",
+        "url": "https://support.apple.com/guide/iphone/iphc61044c11/ios"
+      },
+      {
         "id": "reference",
-        "label": "Reference from support.apple.com",
+        "label": "Apple: edit a recording in Voice Memos",
         "url": "https://support.apple.com/guide/iphone/edit-or-delete-a-recording-iphc9bdaee83/ios"
       },
       {
@@ -14401,7 +14421,7 @@
       },
       {
         "id": "store",
-        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "label": "Audio Compressor MP3 Converter 1.2.7 on the App Store",
         "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
       }
     ],
@@ -14423,7 +14443,8 @@
       "id": "trim-voice-memo-keep-original-iphone",
       "ui": {
         "chooseHeading": "Quick check",
-        "stepsHeading": "Try it on iPhone"
+        "stepsHeading": "Save a copy, trim it and rename the excerpt",
+        "details": "Check both recordings"
       },
       "diagram": {},
       "photo": {

@@ -499,7 +499,7 @@
     "app": "6769563659",
     "kind": "knowledge",
     "published": "2026-10-24",
-    "modified": "2026-10-24",
+    "modified": "2026-12-31",
     "layout": "audio-bitrate-file-size.html",
     "sections": [],
     "faq": [],
@@ -520,7 +520,8 @@
         "Bitrate and VBR",
         "https://support.apple.com/en-ie/guide/itunes/itns2965/windows"
       ]
-    ]
+    ],
+    "store_link": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659"
   },
   {
     "slug": "hdr-vs-hevc-vs-mp4",
