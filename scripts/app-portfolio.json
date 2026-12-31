@@ -473,15 +473,15 @@
         "Choose apps to block and use app limits or schedules.",
         "Use memento mori reminders and a configurable life-grid view.",
         "Set daily notifications and collect reflection quotes.",
-        "The current update adds temporary unlocks from the block screen."
+        "Temporarily unlock apps from the block screen."
       ],
       "access": "Check the current App Store listing and in-app offer for access and purchase options.",
       "caveat": "Countdowns and grids are personal reflection tools. They are not predictions of an individual lifespan.",
-      "version": "2.3.4",
+      "version": "2.3.5",
       "minimum_os": "17.0",
-      "release_date": "2026-10-29",
-      "release_notes": "Updated App Store screenshots to show the app in use.",
-      "checked": "2026-12-18",
+      "release_date": "2026-12-30",
+      "release_notes": "The Lifetime offer shows the savings and when the price changes. Monthly is still available.",
+      "checked": "2026-12-31",
       "store_url": "https://apps.apple.com/us/app/dying-soon-screen-time-limit/id6758529772",
       "icon": {
         "src": "/assets/apps/476c562f4ebfd9a99a.jpg",
