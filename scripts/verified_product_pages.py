@@ -93,7 +93,7 @@ PRODUCTS = {
     "pacetwin": {
         "id": "6848159506",
         "name": "Compare Two Videos: PaceTwin",
-        "version": "1.1.1",
+        "version": "1.2",
         "category": "SportsApplication",
         "os": "iOS 18.0",
         "policy": "/apps/pacetwin/",

@@ -9,7 +9,7 @@
     "guide": "hdr-to-sdr-iphone",
     "label": "Check desktop playback",
     "platforms": {
-      "iPhone": "1.0.15",
+      "iPhone": "1.0.16",
       "Mac": "1.0.5"
     }
   },
@@ -261,7 +261,7 @@
     "guide": "",
     "label": "",
     "platforms": {
-      "iPhone": "1.1.1"
+      "iPhone": "1.2"
     }
   },
   {
