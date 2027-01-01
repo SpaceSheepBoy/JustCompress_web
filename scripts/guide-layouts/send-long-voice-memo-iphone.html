@@ -1,1 +1,33 @@
-<link rel="stylesheet" href="/assets/daily-visual.css?v=20261027"><header class="guide-heading"><p class="guide-eyebrow">IPHONE AUDIO · UPDATED {{DATE}}</p><h1>How to send a long voice memo on iPhone</h1><p class="guide-lede">A long recording will not attach? Choose a delivery method before cutting anything out.</p></header><article class="guide-article daily-visual"><p class="quick">Use AirDrop nearby, Mail Drop for a large email attachment, or a smaller audio copy when the destination has a file limit.</p><nav class="jumps" aria-label="In this guide"><a href="#share">Share the recording</a><a href="#smaller">Make a smaller copy</a></nav><figure><img src="/assets/guides/voice-memo-delivery/routes.svg?v=20261027" width="560" height="610" alt="Three delivery choices: AirDrop nearby, Mail Drop for large email, or compress a separate copy." fetchpriority="high"><figcaption>Delivery choices, not App screens. Recording length alone does not tell you its file size.</figcaption></figure><section id="share"><h2>Start in Voice Memos</h2><p>Select the recording, tap More, then Share. On versions with sharing Options, choose Rendered for a single M4A file. Choose your sharing destination.</p><div class="routes"><div class="route"><h3>Sending to someone nearby</h3><p>Choose AirDrop when both devices are available and discoverable.</p></div><div class="route"><h3>Email says the attachment is too large</h3><p>In Apple Mail, use Mail Drop if offered. Apple supports attachments up to 5GB; recipients have 30 days to download. This uses iCloud, so choose another route if cloud delivery is unsuitable.</p></div></div></section><section id="smaller"><h2>Need an ordinary attachment?</h2><p>Check the destination’s actual limit. Save the recording to Files, then use Audio Compressor MP3 Converter to <a href="/compress-audio-file-iphone/">compress a separate copy</a>. Keep the original.</p><p>Check the new file size and listen before sending. Lower settings can reduce clarity. Ask the recipient to confirm it opens and plays.</p>{{CTA}}<p>For speech settings, see our <a href="/guides/audio-bitrate-file-size/">audio bitrate guide</a>.</p></section><p class="source-note">Sources: <a href="https://support.apple.com/en-gb/guide/iphone/iph3d6dc359/ios">Apple’s sharing steps</a>, <a href="https://support.apple.com/en-us/108329">Mail Drop limits</a>, <a href="https://apps.apple.com/us/app/id6769563659">App features</a>. Checked October 27, 2026. Space Sheep Studio makes the App.</p></article>
+<link rel="stylesheet" href="/assets/daily-visual.css?v=20261027">
+<header class="guide-heading">
+  <p class="guide-eyebrow">IPHONE AUDIO · UPDATED {{DATE}}</p>
+  <h1>How to send a long voice memo on iPhone</h1>
+  <p class="guide-lede">Use AirDrop nearby, Mail Drop for a download link, or make a smaller copy when the recipient needs a direct attachment.</p>
+</header>
+<article class="guide-article daily-visual">
+  <nav class="jumps" aria-label="In this guide"><a href="#share">Choose how to send</a><a href="#smaller">Fit an attachment limit</a></nav>
+  <section id="share">
+    <h2>Start with what the recipient can use</h2>
+    <p>In Voice Memos, tap More beside the recording, then Share. If you see Options, choose Rendered to send a single M4A. To keep a file you can compress later, choose Save to Files.</p>
+    <div class="routes">
+      <div class="route"><h3>Nearby Apple device</h3><p>Choose AirDrop. Turn on Wi-Fi and Bluetooth on both devices, and check that the recipient can receive the file. Keep the original quality.</p></div>
+      <div class="route"><h3>Remote recipient who can use a link</h3><p>If Apple Mail offers Mail Drop, it can send through iCloud. Apple limits the message and attachments together to 5 GB. The recipient has 30 days to download.</p></div>
+      <div class="route"><h3>A direct file is required</h3><p>Check what the destination accepts, including its file type and size limit. If the recipient accepts M4A, make a smaller copy and keep the original.</p></div>
+    </div>
+  </section>
+  <section id="smaller">
+    <h2>Fit a 10-minute memo under a 5 MB limit</h2>
+    <p>Our 10-minute source file was 5,796,172 bytes. It exceeded the sample destination’s 5 MB file limit. Divide the limit in bytes by the length in seconds, then multiply by 8 and divide by 1,000. For 600 seconds, the result is about 67 kbps before file overhead. Try 64 kbps and measure the result. If your limit includes the whole message, leave room for the message and its encoding too.</p>
+    <p>In Audio Compressor MP3 Converter, open Compress Audio and choose your Files copy. Select M4A under Format. Open Advanced and set Bitrate to 64 kbps and Channels to Mono for speech. Tap Compress, then Save audio. In Files, check the exact size before attaching it.</p>
+    <ul>
+      <li><strong>128 kbps:</strong> 9,600,000 bytes estimated. <strong>9,707,403 bytes</strong> measured. Exceeds 5 MB.</li>
+      <li><strong>64 kbps:</strong> 4,800,000 bytes estimated. <strong>4,906,983 bytes</strong> measured. Fits with 93,017 bytes to spare.</li>
+    </ul>
+    <p>Both M4A files came from the same 10-minute recording with synthetic speech. We exported them using Audio Compressor 1.2.7 (build 38) on an iPhone 17 simulator. We downloaded and reopened both files in a fresh Chrome session. This checks playback after download. AirDrop and Mail Drop steps follow Apple’s documentation. Seek near 09:54 and listen for “silver sailboat sunrise” at the end.</p>
+    <audio controls preload="none" style="width:100%" aria-label="Play the 64 kbps voice memo" src="/assets/guides/voice-memo-delivery/voice-memo-test-64.m4a"></audio>
+    <p><a download href="/assets/guides/voice-memo-delivery/voice-memo-test-64.m4a">Download the 64 kbps M4A</a> · <a download href="/assets/guides/voice-memo-delivery/voice-memo-test-128.m4a">Download the 128 kbps M4A</a></p>
+    <p>Ask the recipient to open the saved copy and check the end. If your copy still exceeds the limit, try a lower bitrate or <a href="/guides/trim-voice-memo-keep-original-iphone/">trim an excerpt while keeping the original</a>. For a different limit, use the <a href="/guides/audio-bitrate-file-size/">audio bitrate formula</a> or follow the <a href="/compress-audio-file-iphone/">iPhone compression guide</a>.</p>
+    {{CTA}}
+  </section>
+  <p class="source-note">Checked January 1, 2027. <a href="https://support.apple.com/guide/iphone/iph3d6dc359/ios">Share a recording</a> · <a href="https://support.apple.com/guide/iphone/iph831c37815/ios">Save a recording to Files</a> · <a href="https://support.apple.com/en-us/guide/iphone/iphcd8b9f0af/ios">AirDrop</a> · <a href="https://support.apple.com/en-us/108329">Mail Drop</a>. Space Sheep Studio makes Audio Compressor.</p>
+</article>

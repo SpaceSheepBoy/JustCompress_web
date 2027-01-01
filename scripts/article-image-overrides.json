@@ -237,13 +237,13 @@
       ]
     },
     "guides/send-long-voice-memo-iphone/index.html": {
-      "src": "/assets/guides/editorial/voice-memo-delivery.webp",
-      "width": 1536,
-      "height": 1024,
-      "alt": "A long voice memo can use nearby sharing, an approved email link or a checked smaller audio copy.",
-      "caption": "AI-generated teaching illustration, not an App screen, measured export or display test.",
+      "src": "/assets/guides/voice-memo-delivery/three-ways-to-send.webp",
+      "width": 960,
+      "height": 640,
+      "alt": "Two nearby phones, an email download link, and an audio file sized to fit an envelope.",
+      "caption": "AI illustration of three delivery options. The steps below use Apple’s sharing menus.",
       "tool": "built-in imagegen",
-      "provenance": "Generated with the built-in imagegen tool on 2026-11-17. Prompt and original generation result are retained in growth/output/seo-agent/2026-11-17/all-article-images/. Conceptual educational artwork, not measured App behavior.",
+      "provenance": "Built-in ImageGen, January 1, 2027. Original and prompt in growth/output/seo-agent/2027-01-01/. Concept illustration.",
       "remove_sources": []
     },
     "compress-audio-file-iphone/index.html": {

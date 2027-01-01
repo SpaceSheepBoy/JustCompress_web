@@ -17590,43 +17590,48 @@
     "tag": "PRACTICAL GUIDE",
     "title": "Compress a Podcast MP3 for Upload on iPhone",
     "description": "Make a smaller podcast MP3 on iPhone. Check your host’s upload limit, estimate a bitrate budget, and listen to the finished copy before uploading.",
-    "reviewed": "2026-12-05",
+    "reviewed": "2027-01-01",
     "published": "2026-12-05",
     "appId": "6769563659",
-    "direct": "Export a smaller MP3 copy from your podcast master, then check its file size and sound before uploading it to your host.",
+    "direct": "Export a smaller MP3 from your podcast master. Compare three real sizes and listen to the same intro before you upload.",
     "cards": [
       {
         "id": "decision",
-        "heading": "Start with the upload limit",
-        "body": "Check which formats and bitrates your host accepts, and whether the limit applies to one file or to your monthly storage. A size limit and an audio specification are separate checks. Apple Podcasts accepts MP3 for RSS feed audio, but your hosting service can set its own upload rules."
+        "heading": "Check your plan before exporting",
+        "body": "Podbean Basic Free lists 100 MB per file and accepts MP3 or M4A. It lists 5 hours (500 MB) of total storage, which does not reset monthly. Check both the file limit and your remaining account space. Podbean lists 128 kbps stereo at 44.1 kHz for this plan."
       }
     ],
     "steps": [
       {
         "id": "step-1",
-        "text": "Keep the finished master. If you have a WAV and a compressed MP3, start with the WAV so you do not have to compress the same audio twice."
+        "text": "Start with your finished master. If you have the lossless WAV, use it for each export and keep it."
       },
       {
         "id": "step-2",
-        "text": "Open the master in Audio Compressor MP3 Converter on iPhone, select MP3 and use audio compression to export a smaller copy. Save it under a new name. Space Sheep Studio develops the app for iPhone and iPad."
+        "text": "Open Compress Audio in Audio Compressor MP3 Converter and select the master. Under Format, choose MP3. In Advanced, set Bitrate to 128 kbps and Channels to Stereo. Tap Compress, then Save audio with a new filename."
       },
       {
         "id": "step-3",
-        "text": "Check the saved copy in Files. Listen to the opening, a quiet speaker, and a section with music or overlapping voices. If the file is too big, export again from the master with stronger compression and repeat the check."
+        "text": "Open the saved MP3 in Files. Check the file size and listen to the intro, a quiet speaker, and the final words. Export again from the master only if you need a smaller copy and your host permits the new setting."
       }
     ],
     "sections": [
       {
         "id": "detail-1",
-        "heading": "Estimate the size before exporting",
-        "body": "For a 60-minute episode under a decimal 50 MB limit, the overall bitrate budget is about 111 kbps before tags or artwork. A 96 kbps audio stream would take about 43 MB for that hour. Use the estimate only if the host accepts that setting, then check the actual exported file. If the host requires a bitrate that exceeds the budget, check whether it permits a shorter episode or a larger upload."
+        "heading": "A 75-minute episode under a 100 MB limit",
+        "body": "Multiply bitrate in kbps by 1,000 and duration in seconds, then divide by 8 for bytes. For 75 minutes at 128 kbps, that gives 72 MB before tags or artwork. The 100 MB example allows about 178 kbps before overhead. The 128 kbps setting has room below that limit and matches the plan’s stated audio setting."
       }
     ],
     "faqs": [],
     "sources": [
       {
+        "id": "host-basic",
+        "label": "Podbean: Basic Free plan limits and formats",
+        "url": "https://help.podbean.com/support/solutions/articles/25000019893-basic-free-plan-features"
+      },
+      {
         "id": "reference",
-        "label": "Reference from podcasters.apple.com",
+        "label": "Apple Podcasts: RSS and subscriber audio requirements",
         "url": "https://podcasters.apple.com/support/893-audio-requirements"
       },
       {
@@ -17636,7 +17641,7 @@
       },
       {
         "id": "store",
-        "label": "Audio Compressor MP3 Converter 1.2.4 on the App Store",
+        "label": "Audio Compressor MP3 Converter on the App Store",
         "url": "https://apps.apple.com/us/app/audio-compressor-mp3-converter/id6769563659?uo=4"
       }
     ],
@@ -17647,6 +17652,11 @@
         "id": "related",
         "label": "Why MP3 files of the same length can differ in size",
         "url": "/guides/why-same-length-mp3-files-differ-size/"
+      },
+      {
+        "id": "bitrate",
+        "label": "Calculate audio file size from bitrate",
+        "url": "/guides/audio-bitrate-file-size/"
       }
     ],
     "figure": "/assets/guides/compress-podcast-mp3-for-upload-iphone.webp",
@@ -17658,7 +17668,8 @@
       "id": "compress-podcast-mp3-for-upload-iphone",
       "ui": {
         "chooseHeading": "Quick check",
-        "stepsHeading": "Try it on iPhone"
+        "stepsHeading": "Export and check the MP3 on iPhone",
+        "details": "Compare actual exports"
       },
       "diagram": {},
       "photo": {

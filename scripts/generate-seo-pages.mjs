@@ -89,6 +89,8 @@ function render(page) {
   const labels={jump:'In this guide',choose:'Choose the approach',steps:'Follow the checks',details:'Read the details',chooseHeading:'Choose the approach before changing the file',stepsHeading:'Three checks before you send',...page.i18n?.ui};
   const url = `${site}/${page.slug}/`, product = page.taskGuide ? {name:page.taskGuide.name, url:page.primaryCta} : products[page.appId];
   if (!fs.existsSync(path.join(root, 'assets/brand/app-store-badges/en.svg'))) throw new Error('Official English App Store badge is required');
+  const podcastExports = page.slug === 'guides/compress-podcast-mp3-for-upload-iphone'
+    ? fs.readFileSync(path.join(root, 'scripts/guide-layouts/podcast-upload-exports.html'), 'utf8') : '';
   // A 240px badge cap keeps quarter-height clear space below 21px; use 24px local spacing.
   const dpiGuide = page.slug === 'guides/change-72-to-300-dpi';
   let storeUrl = dpiGuide ? 'https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&ct=dpi-300-export-20261204&mt=8' : product.url;
@@ -125,7 +127,7 @@ ${page.video?`<section aria-label="Related video"><h2>${esc(page.video.title)}</
 <section id="choose"><h2>${esc(labels.chooseHeading)}</h2><div class="repair-cards">${page.cards.map(([h,b])=>`<div><h3>${esc(h)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
 ${page.omitWorkflow?'':`<figure id="workflow">${page.workflowHtml?workflow(page):`<img src="${page.figure}" alt="${esc(page.figureAlt)}" width="${page.figureWidth||640}" height="${page.figureHeight||580}">`}<figcaption>${esc(page.figureCaption)}</figcaption></figure>`}</section>
 <section id="steps"><h2>${esc(labels.stepsHeading)}</h2><ol>${page.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${page.workflowHtml?'':`<p><a class="guide-button" href="${page.primaryCta}">${esc(page.primaryCtaLabel||('Open the free '+(page.appId==='6769762323'?'PDF':'video')+' compressor'))} ↗</a></p>`}</section>
-${page.appScreen ? photographicExample(page) : ''}<section id="details">${page.sections.map(([h,b])=>`<h2>${esc(h)}</h2><p>${esc(b)}</p>`).join('')}</section>
+${page.appScreen ? photographicExample(page) : ''}<section id="details">${page.sections.map(([h,b])=>`<h2>${esc(h)}</h2><p>${esc(b)}</p>`).join('')}${podcastExports}</section>
 ${download}
 ${page.faqs.length?`<section class="guide-faq"><h2>Common questions</h2>${page.faqs.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`:''}
 <section><h2>Sources and scope</h2><p>Official help checked on ${page.reviewed}. Limits and interfaces may change. Read the relevant section for your platform and account.</p><ul>${page.sources.map(([n,u])=>`<li><a href="${esc(u)}">${esc(n)}</a></li>`).join('')}</ul></section>
