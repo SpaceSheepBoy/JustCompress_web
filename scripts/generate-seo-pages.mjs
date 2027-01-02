@@ -91,6 +91,8 @@ function render(page) {
   if (!fs.existsSync(path.join(root, 'assets/brand/app-store-badges/en.svg'))) throw new Error('Official English App Store badge is required');
   const podcastExports = page.slug === 'guides/compress-podcast-mp3-for-upload-iphone'
     ? fs.readFileSync(path.join(root, 'scripts/guide-layouts/podcast-upload-exports.html'), 'utf8') : '';
+  const listeningTest = page.slug === 'guides/aac-vs-mp3'
+    ? fs.readFileSync(path.join(root, 'scripts/guide-layouts/aac-mp3-listening-test.html'), 'utf8') : '';
   // A 240px badge cap keeps quarter-height clear space below 21px; use 24px local spacing.
   const dpiGuide = page.slug === 'guides/change-72-to-300-dpi';
   let storeUrl = dpiGuide ? 'https://apps.apple.com/app/apple-store/id6822865782?pt=128501272&ct=dpi-300-export-20261204&mt=8' : product.url;
@@ -124,7 +126,7 @@ ${page.workflowHtml?`<style>.diagnostic-flow{background:#eaf2fb;padding:16px;bor
 <article class="guide-article" data-maintained-article>
 ${dpiGuide ? fs.readFileSync(path.join(root, 'scripts/dpi-export-check.html'), 'utf8') : ''}${page.appScreen ? '' : photographicExample(page)}
 ${page.video?`<section aria-label="Related video"><h2>${esc(page.video.title)}</h2><a href="https://www.youtube.com/watch?v=${page.video.id}"><img style="display:block;width:100%;height:auto;border-radius:14px" src="${esc(page.video.poster)}" width="480" height="360" alt="${esc(page.video.title)} video preview" loading="lazy"><p>▶ Watch on YouTube</p></a></section>`:''}
-<section id="choose"><h2>${esc(labels.chooseHeading)}</h2><div class="repair-cards">${page.cards.map(([h,b])=>`<div><h3>${esc(h)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
+<section id="choose"><h2>${esc(labels.chooseHeading)}</h2>${listeningTest}<div class="repair-cards">${page.cards.map(([h,b])=>`<div><h3>${esc(h)}</h3><p>${esc(b)}</p></div>`).join('')}</div>
 ${page.omitWorkflow?'':`<figure id="workflow">${page.workflowHtml?workflow(page):`<img src="${page.figure}" alt="${esc(page.figureAlt)}" width="${page.figureWidth||640}" height="${page.figureHeight||580}">`}<figcaption>${esc(page.figureCaption)}</figcaption></figure>`}</section>
 <section id="steps"><h2>${esc(labels.stepsHeading)}</h2><ol>${page.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>${page.workflowHtml?'':`<p><a class="guide-button" href="${page.primaryCta}">${esc(page.primaryCtaLabel||('Open the free '+(page.appId==='6769762323'?'PDF':'video')+' compressor'))} ↗</a></p>`}</section>
 ${page.appScreen ? photographicExample(page) : ''}<section id="details">${page.sections.map(([h,b])=>`<h2>${esc(h)}</h2><p>${esc(b)}</p>`).join('')}${podcastExports}</section>

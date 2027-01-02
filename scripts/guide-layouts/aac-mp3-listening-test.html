@@ -1,0 +1,21 @@
+<div id="listening-test">
+  <h3>Listen to the same 15 seconds</h3>
+  <p>These two exports use the same lossless stereo WAV at 44.1 kHz. Both encoders had a 128 kbps target. The AAC encoder used less than the target on this clip.</p>
+  <div class="repair-cards">
+    <div>
+      <h4>AAC-LC in M4A</h4>
+      <p>185,811 bytes · 15.00 seconds</p>
+      <audio controls preload="none" style="width:100%" aria-label="Play the AAC sample" src="/assets/guides/aac-mp3/same-source.m4a"></audio>
+      <p><a download href="/assets/guides/aac-mp3/same-source.m4a">Download the M4A sample</a></p>
+    </div>
+    <div>
+      <h4>MP3</h4>
+      <p>241,205 bytes · 15.05 seconds with padding</p>
+      <audio controls preload="none" style="width:100%" aria-label="Play the MP3 sample" src="/assets/guides/aac-mp3/same-source.mp3"></audio>
+      <p><a download href="/assets/guides/aac-mp3/same-source.mp3">Download the MP3 sample</a></p>
+    </div>
+  </div>
+  <p>Both played in Chrome on Mac and imported into a 10-second edit with macOS AVFoundation. Check your own device or editor before you send.</p>
+  <p>With a 200,000-byte limit, this M4A fits and this MP3 exceeds the limit. If MP3 is required, shorten the clip or use a lower bitrate and check the new export.</p>
+  <p><a download href="/assets/guides/aac-mp3/source.wav">Download the lossless source WAV</a>. Space Sheep Studio sample. Encoded with FFmpeg AAC and LAME MP3.</p>
+</div>
