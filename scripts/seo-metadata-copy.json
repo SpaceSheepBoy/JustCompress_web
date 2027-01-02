@@ -57,6 +57,8 @@
     "/watermark-pdf/": "Add a Text Watermark to a PDF Online | Just Compress"
   },
   "descriptions": {
+    "/apps/battenmap/privacy/": "Read how BattenMap stores wall measurements on your iPhone or iPad, prepares PDFs you choose to share, and handles App Store purchases.",
+    "/apps/battenmap/support/": "Get help with BattenMap layout, batten spacing, outlet clearance, cutting plans, saved projects, PDF export and restoring Pro.",
     "/apps/camrecorder/privacy/": "Read how CamRecorder for Mac handles screen, camera and audio captures, local background blur, app permissions, purchases and support requests.",
     "/apps/camrecorder/support/": "Get help with CamRecorder on Mac, from screen and microphone permissions to camera overlays, saved recordings, audio and purchases.",
     "/apps/cinomi/privacy/": "See how Cinomi handles device location, saved films and preferences, cinema schedule requests, purchase data and advertising when enabled.",
