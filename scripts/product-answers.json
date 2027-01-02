@@ -209,7 +209,7 @@
     "guide": "iphone-video-audio-drifts-out-of-sync",
     "label": "Check an audio timing problem",
     "platforms": {
-      "iPhone": "1.2.1"
+      "iPhone": "1.2.3"
     }
   },
   {
